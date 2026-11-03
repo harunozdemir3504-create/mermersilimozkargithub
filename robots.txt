@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
 
-# Sitemap
-Sitemap: https://izmiryolservis.com.tr/sitemap.xml
+Sitemap: https://harunozdemir3504-create.github.io/mermersilimozkargithub/sitemap.xml

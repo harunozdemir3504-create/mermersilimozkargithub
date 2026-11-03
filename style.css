@@ -1,316 +1,516 @@
-/* ===================================================================
-   İzmir Yol Yardım & Eve Gelen Mobil Tamir Servisi
-   Yusuf Musab Özdemir Usta | Tel: 0536 429 08 61
-   Custom Styling & Visual Enhancements
-   =================================================================== */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+ 
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #000000;
+    color: #333;
+}
+ 
+ 
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    background-color: rgb(0, 0, 0);
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+ 
+.logo { font-size: 24px; font-weight: bold; text-decoration: none; color: #333; }
+.logo span { color: #3737d4; }
+ 
+.menu { list-style: none; display: flex; gap: 20px; align-items: center; }
+.menu a { text-decoration: none; color: #555; font-weight: 500; transition: 0.3s; }
+.menu a:hover { color: #d4af37; }
+ 
+ 
+.btn-iletisim {
+    background-color: #333; color: white !important;
+    padding: 8px 20px; border-radius: 5px;
+}
+ 
+.hero {
+    height: 60vh;
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('images.jpg');
+    background-size: cover; background-position: center;
+    display: flex; align-items: center; justify-content: center;
+    text-align: center; color: white;
+}
+ 
+ 
+.hero h1 { font-size: 48px; margin-bottom: 10px; }
+.btn-hero {
+    display: inline-block; margin-top: 20px; padding: 12px 30px;
+    background-color: #d4af37; color: white; text-decoration: none;
+    border-radius: 5px; font-weight: bold; transition: 0.3s;
+}
+.btn-hero:hover { background-color: #b59021; transform: scale(1.05); }
+ 
+ 
+.urunler { padding: 50px 20px; text-align: center; }
+.urunler h2 { margin-bottom: 30px; font-size: 32px; color: #444; }
+ 
+.galeri {
+    display: flex; justify-content: center; flex-wrap: wrap; gap: 30px;
+}
+ 
+.kart {
+    background: rgb(255, 255, 255); width: 300px;
+    border-radius: 10px; overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+ 
+ 
+.kart:hover { transform: translateY(-10px); }
+ 
+.resim-alani img { width: 100%; height: 200px; object-fit: cover; }
+ 
+.kart h3 { margin: 15px 0 5px; color: #222; }
+.kart p { padding: 0 15px 20px; color: #666; font-size: 14px; }
+ 
+footer { background: #222; color: white; text-align: center; padding: 20px; margin-top: 50px; }
 
-@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
-
-:root {
-  --primary-orange: #f97316;
-  --primary-amber: #f59e0b;
-  --primary-dark: #0f172a;
-  --secondary-dark: #1e293b;
-  --surface-dark: #111827;
-  --accent-red: #ef4444;
-  --accent-green: #22c55e;
-  --text-muted: #94a3b8;
-  --border-glass: rgba(255, 255, 255, 0.08);
-}
-
-* {
-  font-family: 'Plus Jakarta Sans', sans-serif;
-  scroll-behavior: smooth;
-}
-
-h1, h2, h3, h4, h5, h6, .font-heading {
-  font-family: 'Outfit', sans-serif;
-}
-
-/* Custom Scrollbar */
-::-webkit-scrollbar {
-  width: 8px;
-}
-::-webkit-scrollbar-track {
-  background: #0b0f19;
-}
-::-webkit-scrollbar-thumb {
-  background: #f97316;
-  border-radius: 4px;
-}
-::-webkit-scrollbar-thumb:hover {
-  background: #ea580c;
-}
-
-/* Glassmorphism Classes */
-.glass-panel {
-  background: rgba(17, 24, 39, 0.75);
-  backdrop-filter: blur(16px);
-  -webkit-backdrop-filter: blur(16px);
-  border: 1px solid rgba(255, 255, 255, 0.08);
-}
-
-.glass-nav {
-  background: rgba(11, 15, 25, 0.85);
-  backdrop-filter: blur(20px);
-  -webkit-backdrop-filter: blur(20px);
-  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
-}
-
-.glass-card {
-  background: linear-gradient(135deg, rgba(30, 41, 59, 0.7) 0%, rgba(15, 23, 42, 0.8) 100%);
-  backdrop-filter: blur(12px);
-  border: 1px solid rgba(255, 255, 255, 0.06);
-  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-}
-
-.glass-card:hover {
-  border-color: rgba(249, 115, 22, 0.4);
-  transform: translateY(-4px);
-  box-shadow: 0 20px 35px -10px rgba(249, 115, 22, 0.15);
-}
-
-/* Emergency Pulse Effect */
-@keyframes pulse-ring {
-  0% {
-    transform: scale(0.95);
-    box-shadow: 0 0 0 0 rgba(239, 68, 68, 0.7);
-  }
-  70% {
-    transform: scale(1);
-    box-shadow: 0 0 0 16px rgba(239, 68, 68, 0);
-  }
-  100% {
-    transform: scale(0.95);
-    box-shadow: 0 0 0 0 rgba(239, 68, 68, 0);
-  }
+/* Genel Koyu Tema Ayarları */
+body {
+    background-color: #0a0a0a; /* Çok koyu gri/siyah */
+    color: #ffffff;
 }
 
-.pulse-emergency {
-  animation: pulse-ring 2s infinite cubic-bezier(0.4, 0, 0.6, 1);
+/* Hakkımızda Bölümü ve Arka Plan Fotoğrafı */
+.hakkimizda-bolumu {
+    padding: 100px 10%;
+    min-height: 90vh;
+    display: flex;
+    align-items: center;
+    /* Buradaki 'mermer-arka.jpg' yerine kendi arka plan resmini yaz */
+    background: linear-gradient(rgba(0, 0, 0, 0.85), rgba(0, 0, 0, 0.85)), url('mermer-arka.jpg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed; /* Paralaks efekti */
 }
 
-@keyframes pulse-green {
-  0% {
-    transform: scale(0.95);
-    box-shadow: 0 0 0 0 rgba(34, 197, 94, 0.7);
-  }
-  70% {
-    transform: scale(1);
-    box-shadow: 0 0 0 14px rgba(34, 197, 94, 0);
-  }
-  100% {
-    transform: scale(0.95);
-    box-shadow: 0 0 0 0 rgba(34, 197, 94, 0);
-  }
+.hakkimizda-icerik {
+    display: flex;
+    gap: 50px;
+    align-items: center;
+    width: 100%;
 }
 
-.pulse-whatsapp {
-  animation: pulse-green 2.2s infinite cubic-bezier(0.4, 0, 0.6, 1);
+/* Metin Tasarımı */
+.hakkimizda-metin {
+    flex: 1;
 }
 
-@keyframes radar-ping {
-  0% {
-    transform: scale(1);
-    opacity: 0.9;
-  }
-  100% {
-    transform: scale(2.4);
-    opacity: 0;
-  }
+.ust-baslik {
+    color: #a38655;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    font-size: 0.9rem;
+    font-weight: bold;
 }
 
-.radar-dot::after {
-  content: '';
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  border-radius: 9999px;
-  background-color: inherit;
-  animation: radar-ping 1.8s cubic-bezier(0, 0, 0.2, 1) infinite;
+.hakkimizda-metin h2 {
+    font-size: 3rem;
+    margin: 10px 0;
 }
 
-/* Hero Background Lighting */
-.hero-glow {
-  position: absolute;
-  width: 500px;
-  height: 500px;
-  border-radius: 50%;
-  filter: blur(120px);
-  pointer-events: none;
-  opacity: 0.25;
+.cizgi {
+    width: 80px;
+    height: 4px;
+    background: #a38655;
+    margin-bottom: 25px;
 }
 
-.glow-orange {
-  background: radial-gradient(circle, #f97316 0%, transparent 70%);
+.hakkimizda-metin p {
+    font-size: 1.1rem;
+    color: #cccccc;
+    line-height: 1.8;
+    margin-bottom: 20px;
 }
 
-.glow-blue {
-  background: radial-gradient(circle, #3b82f6 0%, transparent 70%);
+/* Özellik Kartları (Ekran görüntündeki gibi) */
+.ozellikler-listesi {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+    margin-top: 30px;
 }
 
-/* Badge Styles */
-.badge-certified {
-  background: linear-gradient(135deg, rgba(245, 158, 11, 0.2) 0%, rgba(217, 119, 6, 0.1) 100%);
-  border: 1px solid rgba(245, 158, 11, 0.35);
-  color: #fbbf24;
+.ozellik-kart {
+    background: rgba(255, 255, 255, 0.05);
+    padding: 15px 20px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    border: 1px solid rgba(163, 134, 85, 0.3);
+    transition: 0.3s;
 }
 
-.badge-live {
-  background: rgba(34, 197, 94, 0.15);
-  border: 1px solid rgba(34, 197, 94, 0.3);
-  color: #4ade80;
+.ozellik-kart:hover {
+    background: rgba(163, 134, 85, 0.15);
+    transform: translateY(-5px);
 }
 
-/* Gradient Borders */
-.gradient-border-orange {
-  position: relative;
-  background: #111827;
-  border-radius: 1rem;
-}
-.gradient-border-orange::before {
-  content: "";
-  position: absolute;
-  inset: -1px;
-  border-radius: 1rem;
-  padding: 1px;
-  background: linear-gradient(135deg, #f97316, #eab308, transparent, #f97316);
-  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
-  -webkit-mask-composite: xor;
-  mask-composite: exclude;
-  pointer-events: none;
+.ozellik-kart .ikon {
+    color: #a38655;
+    font-weight: bold;
 }
 
-/* Image Hover Zoom */
-.gallery-item {
-  overflow: hidden;
-  position: relative;
-  border-radius: 1rem;
+/* Görsel Tasarımı */
+.hakkimizda-gorsel {
+    flex: 1;
+    display: flex;
+    justify-content: center;
 }
 
-.gallery-item img {
-  transition: transform 0.6s cubic-bezier(0.25, 1, 0.5, 1);
+.cerceve {
+    position: relative;
+    padding: 15px;
+    border: 2px solid #a38655;
+    border-radius: 20px;
 }
 
-.gallery-item:hover img {
-  transform: scale(1.08);
+.cerceve img {
+    width: 100%;
+    max-width: 500px;
+    border-radius: 10px;
+    display: block;
+    filter: grayscale(30%); /* Hafif siyah-beyaz efekti lüks durur */
 }
 
-.gallery-overlay {
-  transition: opacity 0.3s ease;
-  background: linear-gradient(to top, rgba(15, 23, 42, 0.95) 0%, rgba(15, 23, 42, 0.4) 60%, transparent 100%);
+/* Footer Düzenlemesi */
+footer {
+    background: #000;
+    padding: 30px;
+    text-align: center;
+    border-top: 1px solid #222;
 }
 
-/* Mobile Sticky Bottom Bar */
-.mobile-sticky-bar {
+footer p {
+    color: #a38655;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+/* Aktif Sayfa Belirteci */
+.active-link {
+    color: #a38655 !important;
+    border-bottom: 2px solid #a38655;
+}
+
+/* Anasayfa Koyu Tema Düzenlemeleri */
+.urunler {
+    background-color: #0a0a0a; /* Koyu arka plan */
+    padding: 80px 10%;
+    color: white;
+}
+
+.baslik-alani {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.baslik-alani h2 {
+    font-size: 2.5rem;
+    color: #a38655; /* Altın sarısı başlık */
+}
+
+.alt-cizgi {
+    width: 70px;
+    height: 3px;
+    background: #a38655;
+    margin: 15px auto;
+}
+
+/* Ürün Kartları Değişimi */
+.kart {
+    background: #111; /* Koyu kart zemin */
+    border: 1px solid #222;
+    border-radius: 15px;
+    overflow: hidden;
+    transition: 0.4s;
+}
+
+.kart:hover {
+    border-color: #a38655;
+    transform: translateY(-10px);
+}
+
+.kart h3 {
+    color: #a38655;
+    margin-top: 15px;
+}
+
+.kart p {
+    color: #ccc;
+    padding: 10px 15px 20px;
+}
+
+/* Hero Alanı Arka Planı İçin */
+.hero {
+    background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('pexels.jpg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+/* İletişim Sayfası Tasarımı */
+.iletisim-bolumu {
+    padding: 100px 10%;
+    min-height: 90vh;
+    background: linear-gradient(rgba(0, 0, 0, 0.9), rgba(0, 0, 0, 0.9)), url('arkaplan.jpg'); /* Resim adını kontrol et */
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    color: white;
+}
+
+.iletisim-baslik {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.ust-yazi {
+    color: #a38655;
+    letter-spacing: 4px;
+    font-size: 0.8rem;
+    font-weight: bold;
+}
+
+.iletisim-baslik h2 {
+    font-size: 2.5rem;
+    margin: 10px 0;
+}
+
+.alt-cizgi {
+    width: 60px;
+    height: 3px;
+    background: #a38655;
+    margin: 0 auto;
+}
+
+.iletisim-konteynir {
+    display: flex;
+    gap: 50px;
+    align-items: flex-start;
+}
+
+/* İletişim Kartları */
+.iletisim-bilgi-taraf {
+    flex: 1;
+}
+
+.iletisim-kart {
+    display: flex;
+    align-items: center;
+    background: rgba(255, 255, 255, 0.05);
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+    border: 1px solid rgba(163, 134, 85, 0.1);
+    transition: 0.3s;
+}
+
+.iletisim-kart:hover {
+    border-color: #a38655;
+    transform: translateX(10px);
+    background: rgba(163, 134, 85, 0.1);
+}
+
+.kart-ikon {
+    font-size: 1.8rem;
+    background: #a38655;
+    width: 50px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    margin-right: 20px;
+}
+
+.kart-yazi h4 {
+    color: #a38655;
+    margin-bottom: 5px;
+}
+
+/* Form Alanı */
+.iletisim-form-taraf {
+    flex: 1.5;
+    background: #111;
+    padding: 40px;
+    border-radius: 20px;
+    border: 1px solid #222;
+}
+
+.form-grup {
+    margin-bottom: 20px;
+}
+
+.form-grup label {
+    display: block;
+    color: #a38655;
+    margin-bottom: 8px;
+    font-size: 0.9rem;
+}
+
+.form-grup input, .form-grup textarea {
+    width: 100%;
+    padding: 12px;
+    background: #1a1a1a;
+    border: 1px solid #333;
+    color: white;
+    border-radius: 8px;
+    outline: none;
+}
+
+.form-grup input:focus, .form-grup textarea:focus {
+    border-color: #a38655;
+}
+
+.gonder-butonu {
+    width: 100%;
+    padding: 15px;
+    background: #a38655;
+    border: none;
+    color: white;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.gonder-butonu:hover {
+    background: #866d44;
+}
+
+.active-sayfa {
+    background: #866d44 !important;
+}
+
+@media (max-width: 968px) {
+    .iletisim-konteynir {
+        flex-direction: column;
+    }
+}
+
+html {
+    scroll-behavior: smooth;
+}
+.modal {
+  display: none; 
   position: fixed;
-  bottom: 0;
-  left: 0;
-  right: 0;
-  z-index: 999;
-  background: rgba(11, 15, 25, 0.95);
-  backdrop-filter: blur(16px);
-  border-top: 1px solid rgba(255, 255, 255, 0.12);
-  padding: 0.65rem 1rem;
-  box-shadow: 0 -10px 25px rgba(0, 0, 0, 0.5);
+  z-index: 1000;
+  padding-top: 50px;
+  left: 0; top: 0;
+  width: 100%; height: 100%;
+  background-color: rgba(0,0,0,0.9);
 }
-
-@media (min-width: 1024px) {
-  .mobile-sticky-bar {
-    display: none;
-  }
+.modal-icerik {
+  margin: auto;
+  display: block;
+  max-width: 80%;
+  max-height: 80%;
 }
-
-/* Accordion Transition */
-.accordion-content {
-  max-height: 0;
-  overflow: hidden;
-  transition: max-height 0.35s ease-out, opacity 0.3s ease-out;
-  opacity: 0;
-}
-
-.accordion-content.active {
-  max-height: 400px;
-  opacity: 1;
-}
-
-.accordion-icon {
-  transition: transform 0.3s ease;
-}
-
-.accordion-icon.active {
-  transform: rotate(180deg);
-}
-
-/* Form Styling */
-.form-input {
-  background: rgba(17, 24, 39, 0.8);
-  border: 1px solid rgba(255, 255, 255, 0.1);
-  color: #f8fafc;
-  transition: all 0.2s ease;
-}
-.form-input:focus {
-  border-color: #f97316;
-  outline: none;
-  box-shadow: 0 0 0 3px rgba(249, 115, 22, 0.2);
-}
-
-/* Shining Banner Animation */
-@keyframes shine {
-  0% { transform: translateX(-100%); }
-  100% { transform: translateX(200%); }
-}
-
-.shine-effect {
-  position: relative;
-  overflow: hidden;
-}
-.shine-effect::after {
-  content: '';
+.kapat {
   position: absolute;
-  top: 0;
-  left: 0;
-  width: 50%;
-  height: 100%;
-  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
-  transform: skewX(-25deg);
-  animation: shine 4s infinite ease-in-out;
-}
-
-/* Mobile Typography & Overflow Safety */
-@media (max-width: 640px) {
-  body {
-    overflow-x: hidden;
-  }
-  h1, h2, h3 {
-    word-break: break-word;
-    overflow-wrap: break-word;
-  }
-  .glass-nav {
-    backdrop-filter: blur(12px);
-    -webkit-backdrop-filter: blur(12px);
-  }
-}
-
-/* Ken Burns Subtle Movement for Background Slides */
-@keyframes kenburns {
-  0% { transform: scale(1); }
-  50% { transform: scale(1.06); }
-  100% { transform: scale(1); }
-}
-
-.animate-kenburns {
-  animation: kenburns 18s ease-in-out infinite alternate;
-}
-
-/* Hero Carousel Slide Transitions */
-.hero-carousel-slide {
-  transition: opacity 0.7s cubic-bezier(0.4, 0, 0.2, 1), transform 0.7s cubic-bezier(0.4, 0, 0.2, 1);
-}
-.hero-bg-slide {
-  transition: opacity 1.2s cubic-bezier(0.4, 0, 0.2, 1);
+  top: 15px; right: 35px;
+  color: #fff;
+  font-size: 40px;
+  cursor: pointer;
 }
 
 
+
+
+    .menu a {
+        font-size: 14px;
+        padding: 5px 10px;
+    }
+
+    /* 2. Hero Alanı (Giriş Yazıları) */
+    .hero h1 {
+        font-size: 28px; /* Yazı boyutunu telefona göre küçültür */
+        padding: 0 10px;
+    
+
+   
+    
+
+    .hakkimizda-metin h2, 
+    .iletisim-baslik h2 {
+        font-size: 2rem;
+    }
+
+    /* 4. Resim ve Kart Ayarları */
+    .kart {
+        width: 100%; /* Kartların ekranı tam kaplamasını sağlar */
+        max-width: 350px;
+    }
+
+    .cerceve img {
+        width: 100%;
+        height: auto;
+  
+}
+
+
+    .menu li, .menu a {
+        width: 100%;
+        text-align: center;
+    }
+
+    .btn-iletisim {
+        display: block;
+        width: 100%;
+    }
+
+
+
+/* --- ÖZKAR MERMER LOGO VE MENÜ DÜZENLEMESİ --- */
+
+/* Bilgisayar görünümü için logo ve menü */
+.navbar {
+    flex-direction: row !important; /* Logo ve menüyü yan yana tutar */
+    justify-content: space-between;
+}
+
+.logo { 
+    font-size: 36px !important; /* Logoyu belirgin şekilde büyüttük */
+    font-weight: 800;
+    color: #ffffff; 
+    flex-shrink: 0; /* Logonun küçülmesini engeller */
+}
+
+.menu { 
+    display: flex !important;
+    flex-direction: row !important; /* Butonları yan yana tutar */
+    gap: 20px;
+    margin-left: auto;
+}
+
+/* Telefon görünümü için ince ayar */
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column !important; /* Mobilde logo üstte, menü altta kalsın */
+        align-items: center;
+        gap: 15px;
+    }
+
+    .logo {
+        font-size: 32px !important; /* Mobilde de büyük ama ekrana sığacak boyutta */
+        text-align: center;
+    }
+
+    .menu {
+        justify-content: center;
+        width: 100%;
+        gap: 10px; /* Butonlar arası boşluk */
+    }
+
+    .menu a {
+        font-size: 14px; /* Buton yazılarını bir tık küçülttük ki yan yana sığsınlar */
+    }
+
+}
