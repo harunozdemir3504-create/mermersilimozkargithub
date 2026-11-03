@@ -1,884 +1,1992 @@
 <!DOCTYPE html>
-<html lang="tr">
+<html lang="tr" class="scroll-smooth">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Özkar Mermer | İzmir Mermer Silim ve Parlatma Hizmetleri</title>
-    <link rel="canonical" href="https://harunozdemir3504-create.github.io/mermersilimozkargithub/" />
-    <meta name="description" content="Mermer, traverten ve granit yüzeyleriniz için profesyonel silim, parlatma ve bakım hizmetleri. Özkar Mermer ile zeminlerinizi ilk günkü parlaklığına kavuşturun.">
-    <meta name="keywords" content="izmir mermer silim, mermer parlatma izmir, mermer temizleme, özkar mermer, mermer restorasyon">
-    <link rel="stylesheet" href="style.css">
-    
-    <style>
-    /* --- NAVBAR VE ORTALANMIŞ RENKLİ LOGO STİLLERİ --- */
-    .navbar {
-        display: flex !important;
-        flex-direction: row !important;
-        justify-content: space-between;
-        align-items: center;
-        position: relative;
-        padding: 15px 20px;
-    }
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>İzmir Yol Servis & Yol Yardım | Eve Gelen Tamir Ustası Yusuf Musab Özdemir | 0536 429 08 61</title>
+  
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="İzmir Yol Servis & 7/24 acil yol yardım, oto çekici, akü takviye ve İZMİR'DE EVE GELEN BELGELİ TAMİR USTASI Yusuf Musab Özdemir. Yetkili servis tecrübesiyle kapınızda bakım ve tamir. Hemen Ara: 0536 429 08 61.">
+  <meta name="keywords" content="izmir yol servis, izmir yol yardım, izmir oto servis, eve gelen tamir ustası izmir, mobil oto tamirci, izmir oto çekici, kapıda periyodik bakım, oto kurtarma izmir, akü takviye izmir, yusuf musab özdemir, 05364290861">
+  <meta name="author" content="Yusuf Musab Özdemir - İzmir Yol Servis & Mobil Yardım">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://izmiryolservis.com.tr/">
+  <link rel="sitemap" type="application/xml" title="Sitemap" href="/sitemap.xml">
 
-    .dropdown-menu-container {
-        position: relative;
-        display: inline-block;
-        flex: 1;
-    }
+  <!-- Geo Meta Tags for Google Maps and Local Search -->
+  <meta name="geo.region" content="TR-35">
+  <meta name="geo.placename" content="İzmir">
+  <meta name="geo.position" content="38.4237;27.1428">
+  <meta name="ICBM" content="38.4237, 27.1428">
 
-    .menu-toggle {
-        display: flex;
-        align-items: center;
-        gap: 8px;
-        font-size: 15px;
-        color: #d4af37;
-        cursor: pointer;
-        background: rgba(255, 255, 255, 0.08);
-        padding: 8px 12px;
-        border-radius: 4px;
-        transition: background 0.3s;
-        width: fit-content;
-        white-space: nowrap;
-    }
+  <!-- Open Graph / Facebook / WhatsApp -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://izmiryolservis.com.tr/">
+  <meta property="og:title" content="İzmir Yol Servis & Yol Yardım - Eve Gelen Tamir Ustası Yusuf Musab Özdemir">
+  <meta property="og:description" content="İzmir Yol Servis: 7/24 Acil Çekici & İzmir'de Eve/Kapıya Gelen Belgeli Tamir Ustası. Yetkili servis kalitesiyle yerinde periyodik bakım ve arıza onarımı. Tel: 0536 429 08 61">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?auto=format&fit=crop&w=1200&q=80">
 
-    .menu-toggle:hover {
-        background: rgba(255, 255, 255, 0.15);
-    }
-
-    .dropdown-content {
-        display: none;
-        position: absolute;
-        top: 120%;
-        left: 0;
-        background-color: #1a1a1a;
-        min-width: 280px;
-        max-height: 400px;
-        overflow-y: auto;
-        box-shadow: 0px 8px 16px rgba(0,0,0,0.4);
-        border-radius: 5px;
-        z-index: 1001;
-        border: 1px solid #333;
-    }
-
-    .dropdown-content::-webkit-scrollbar {
-        width: 6px;
-    }
-    .dropdown-content::-webkit-scrollbar-thumb {
-        background: #d4af37;
-        border-radius: 3px;
-    }
-
-    .dropdown-content a {
-        color: #fff;
-        padding: 10px 15px;
-        text-decoration: none;
-        display: block;
-        font-size: 13.5px;
-        transition: background 0.3s, color 0.3s;
-        border-bottom: 1px solid #2a2a2a;
-    }
-
-    .dropdown-content a:hover {
-        background-color: #d4af37;
-        color: #000;
-    }
-
-    .show {
-        display: block;
-    }
-
-    /* Tam Ortalı ve Renkli Logo Stili */
-    .logo { 
-        font-size: 32px !important;
-        font-weight: 800;
-        color: #ffffff; 
-        text-align: center;
-        flex: 1;
-        display: flex;
-        justify-content: center;
-        text-decoration: none;
-        white-space: nowrap;
-    }
-
-    .logo span {
-        color: #d4af37;
-        margin-left: 4px;
-    }
-
-    .menu { 
-        display: flex !important;
-        flex-direction: row !important;
-        gap: 15px;
-        align-items: center;
-        flex: 1;
-        justify-content: flex-end;
-        list-style: none;
-        margin: 0;
-        padding: 0;
-    }
-
-    .menu a {
-        color: #fff;
-        text-decoration: none;
-        font-size: 15px;
-    }
-
-    /* --- MÜKEMMEL MOBİL UYUM (768px Altı) --- */
-    @media (max-width: 768px) {
-        .navbar {
-            flex-direction: column !important;
-            align-items: center !important;
-            gap: 12px;
-            padding: 15px 10px;
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              orange: '#f97316',
+              amber: '#f59e0b',
+              red: '#ef4444',
+              dark: '#0b0f19',
+              slate: '#111827',
+              card: '#1e293b'
+            }
+          }
         }
-        .dropdown-menu-container {
-            width: 100%;
-            display: flex;
-            justify-content: center;
-            flex: none;
-        }
-        .menu-toggle {
-            width: 100%;
-            justify-content: center;
-        }
-        .logo {
-            flex: none;
-            font-size: 28px !important;
-        }
-        .menu {
-            justify-content: center;
-            width: 100%;
-            gap: 12px;
-            flex-wrap: wrap;
-            flex: none;
-        }
-        .menu a {
-            font-size: 14px;
-        }
-        .mermer-kiyaslama-kutusu {
-            max-width: 92% !important;
-            margin: 0 auto;
-        }
-        .resim-sonrasi {
-            height: 260px !important;
-        }
+      }
     }
+  </script>
 
-    /* --- ÖNCESİ / SONRASI KIYASLAMA KUTUSU --- */
-    .mermer-kiyaslama-kutusu {
-      position: relative;
-      width: 100%;
-      max-width: 1000px;
-      margin: 0 auto;
-      border-radius: 12px;
-      box-shadow: 0 10px 30px rgba(0,0,0,0.12);
-      overflow: hidden;
-      background: #000;
-    }
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
 
-    .resim-sonrasi {
-      display: block;
-      width: 100%;
-      height: 480px;
-      object-fit: cover;
-    }
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="style.css">
 
-    .resim-oncesi {
-      position: absolute;
-      top: 0;
-      left: 0;
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      clip-path: polygon(0 0, 50% 0, 50% 100%, 0 100%);
+  <!-- Schema.org Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "AutoRepair",
+    "name": "İzmir Yol Servis & Yol Yardım - Yusuf Musab Özdemir",
+    "alternateName": [
+      "İzmir Yol Servis",
+      "İzmir Yol Yardım",
+      "İzmir Mobil Oto Servis",
+      "İzmir Eve Gelen Oto Tamirci"
+    ],
+    "image": "https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?auto=format&fit=crop&w=1200&q=80",
+    "telephone": "+905364290861",
+    "url": "https://izmiryolservis.com.tr/",
+    "hasMap": "https://www.google.com/maps?q=38.4237,27.1428",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "İzmir",
+      "addressRegion": "İzmir",
+      "addressCountry": "TR"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 38.4237,
+      "longitude": 27.1428
+    },
+    "areaServed": [
+      "İzmir", "Bornova", "Karşıyaka", "Konak", "Buca", "Çiğli", "Bayraklı", 
+      "Gaziemir", "Balçova", "Narlıdere", "Güzelbahçe", "Urla", "Çeşme", 
+      "Alaçatı", "Menemen", "Aliağa", "Torbalı", "Kemalpaşa", "Menderes", "Seferihisar"
+    ],
+    "openingHoursSpecification": {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+      "opens": "00:00",
+      "closes": "23:59"
+    },
+    "priceRange": "$$",
+    "employee": {
+      "@type": "Person",
+      "name": "Yusuf Musab Özdemir",
+      "jobTitle": "Yetkili Servis Tecrübeli Belgeli Baş Mekaniker & Mobil Servis Uzmanı"
     }
-
-    .kiyaslama-etiket {
-      position: absolute;
-      top: 15px;
-      padding: 5px 12px;
-      font-size: 0.85rem;
-      font-weight: bold;
-      border-radius: 4px;
-      z-index: 5;
-      letter-spacing: 1px;
-      pointer-events: none;
-      box-shadow: 0 2px 6px rgba(0,0,0,0.3);
-    }
-    .etiket-oncesi {
-      left: 15px;
-      background-color: rgba(220, 53, 69, 0.85);
-      color: #fff;
-    }
-    .etiket-sonrasi {
-      right: 15px;
-      background-color: rgba(40, 167, 69, 0.85);
-      color: #fff;
-    }
-
-    .kaydirici {
-      position: absolute;
-      top: 0;
-      left: 0;
-      width: 100%;
-      height: 100%;
-      background: transparent;
-      appearance: none;
-      -webkit-appearance: none;
-      margin: 0;
-      outline: none;
-      cursor: ew-resize;
-      z-index: 10;
-    }
-
-    .kaydirici::-webkit-slider-thumb {
-      -webkit-appearance: none;
-      appearance: none;
-      width: 44px;
-      height: 44px;
-      background-color: white;
-      border: 3px solid #b08d57;
-      border-radius: 50%;
-      cursor: ew-resize;
-      box-shadow: 0 0 12px rgba(0,0,0,0.6);
-      background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"><path fill="%23b08d57" d="M8 5v14l-7-7 7-7zm8 0v14l7-7-7-7z"/></svg>');
-      background-position: center;
-      background-repeat: no-repeat;
-    }
-
-    .galeri {
-        display: grid !important;
-        grid-template-columns: repeat(3, 1fr) !important;
-        gap: 30px !important;
-        align-items: start !important;
-        width: 100%;
-        max-width: 1200px;
-        margin: 0 auto;
-        padding: 0 15px;
-        box-sizing: border-box;
-    }
-
-    .kart {
-        width: 100% !important;
-        max-width: 100% !important;
-        margin: 0 !important;
-    }
-
-    @media (max-width: 992px) {
-        .galeri { grid-template-columns: repeat(2, 1fr) !important; }
-        .resim-sonrasi { height: 380px; }
-    }
-    @media (max-width: 768px) {
-        .galeri { grid-template-columns: 1fr !important; }
-    }
-
-    .ozkar-silim-container {
-        background: #ffffff;
-        padding: 40px 20px;
-        max-width: 1000px;
-        margin: 40px auto;
-        border-radius: 20px;
-        box-shadow: 0 15px 35px rgba(0,0,0,0.08);
-        border-top: 5px solid #1a1a1a;
-        box-sizing: border-box;
-    }
-
-    .ozkar-logo-baslik {
-        font-family: 'Times New Roman', serif;
-        color: #1a1a1a;
-        font-size: 2.4rem;
-        text-align: center;
-        margin: 0 auto;
-        letter-spacing: 4px;
-        display: block;
-        width: 100%;
-    }
-
-    .hizmet-alt-baslik {
-        color: #b08d57;
-        font-size: 1.1rem;
-        text-align: center;
-        margin-top: 5px;
-        font-weight: 300;
-        text-transform: uppercase;
-        letter-spacing: 2px;
-    }
-
-    .ozkar-ayrac {
-        width: 120px;
-        height: 2px;
-        background: linear-gradient(to right, transparent, #b08d57, transparent);
-        margin: 20px auto 40px;
-    }
-
-    .ozkar-metin-alani p {
-        text-align: center;
-        color: #555;
-        font-size: 1.1rem;
-        line-height: 1.8;
-        margin-bottom: 40px;
-    }
-
-    .ozkar-ozellikler {
-        display: grid;
-        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-        gap: 25px;
-        margin-bottom: 40px;
-    }
-
-    .ozkar-madde {
-        background: #fdfdfd;
-        padding: 20px;
-        border-radius: 12px;
-        border: 1px solid #f0f0f0;
-        display: flex;
-        align-items: flex-start;
-        transition: 0.3s;
-    }
-
-    .ozkar-madde:hover {
-        background: #fff;
-        box-shadow: 0 5px 15px rgba(176, 141, 87, 0.15);
-        border-color: #b08d57;
-    }
-
-    .ozkar-ikon {
-        font-size: 1.8rem;
-        margin-right: 15px;
-    }
-
-    .ozkar-madde-metin {
-        color: #444;
-        font-size: 0.95rem;
-        line-height: 1.5;
-    }
-
-    .ozkar-madde-metin strong {
-        display: block;
-        color: #1a1a1a;
-        margin-bottom: 5px;
-        font-size: 1.1rem;
-    }
-
-    .ozkar-slogan {
-        text-align: center;
-        font-size: 1.2rem;
-        font-style: italic;
-        color: #b08d57;
-        margin-top: 40px;
-        padding-top: 30px;
-        border-top: 1px solid #eee;
-        font-weight: 500;
-    }
-
-    .tehlike-bilgi-container {
-        max-width: 1000px;
-        margin: 50px auto;
-        padding: 30px 20px;
-        background: #fff;
-        border-radius: 12px;
-        box-shadow: 0 10px 30px rgba(0,0,0,0.08);
-        font-family: Arial, sans-serif;
-        box-sizing: border-box;
-    }
-
-    .tehlike-baslik-alani {
-        text-align: center;
-        margin-bottom: 40px;
-    }
-
-    .tehlike-baslik {
-        font-size: 2rem;
-        color: #b08d57;
-        margin-bottom: 15px;
-        font-weight: 700;
-    }
-
-    .tehlike-ayrac {
-        width: 100px;
-        height: 3px;
-        background: #1a1a1a;
-        margin: 0 auto 20px;
-    }
-
-    .tehlike-giris {
-        font-size: 1.1rem;
-        color: #555;
-        line-height: 1.7;
-        margin-bottom: 30px;
-    }
-
-    .tehlike-icerik-grid {
-        display: grid;
-        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-        gap: 30px;
-    }
-
-    .tehlike-madde {
-        background: #f9f9f9;
-        padding: 25px;
-        border-radius: 10px;
-        box-shadow: 0 5px 15px rgba(0,0,0,0.05);
-        border-left: 5px solid #b08d57;
-    }
-
-    .madde-baslik {
-        font-size: 1.4rem;
-        color: #1a1a1a;
-        margin-top: 0;
-        margin-bottom: 15px;
-        border-bottom: 1px solid #eee;
-        padding-bottom: 10px;
-    }
-
-    .tehlike-madde p {
-        font-size: 0.95rem;
-        color: #666;
-        line-height: 1.6;
-        margin-bottom: 15px;
-    }
-
-    .tehlike-madde p strong {
-        color: #1a1a1a;
-    }
-
-    .resim-yerlesimi {
-        margin-top: 25px;
-        text-align: center;
-    }
-
-    .resim-yerlesimi img {
-        width: 100%;
-        max-width: 400px;
-        height: auto;
-        border-radius: 8px;
-        border: 1px solid #ddd;
-        box-shadow: 0 3px 8px rgba(0,0,0,0.1);
-    }
-
-    .resim-aciklama {
-        font-size: 0.85rem;
-        color: #888;
-        margin-top: 10px;
-        font-style: italic;
-    }
-
-    .tehlike-son-cagri {
-        text-align: center;
-        font-size: 1.1rem;
-        color: #1a1a1a;
-        margin-top: 40px;
-        padding-top: 25px;
-        border-top: 1px dashed #ddd;
-        font-weight: 600;
-    }
-
-    .tehlike-son-cagri strong {
-        color: #b08d57;
-    }
-
-    .kart img {
-        width: 100%;
-        height: 220px;
-        object-fit: cover;
-        border-radius: 8px 8px 0 0;
-        display: block;
-    }
-
-    .whatsapp-float {
-        position: fixed;
-        height: 55px;
-        padding: 0 18px;
-        bottom: 25px;
-        right: 25px;
-        background-color: #25d366;
-        color: #FFF;
-        border-radius: 50px;
-        text-decoration: none;
-        display: flex;
-        align-items: center;
-        gap: 10px;
-        box-shadow: 2px 2px 10px rgba(0,0,0,0.2);
-        z-index: 9999;
-        transition: all 0.3s ease;
-    }
-
-    .whatsapp-float:hover {
-        transform: scale(1.05);
-        background-color: #1ebe57;
-    }
-
-    .whatsapp-text {
-        font-family: Arial, sans-serif;
-        font-weight: bold;
-        font-size: 15px;
-        white-space: nowrap;
-    }
-
-    .whatsapp-icon {
-        width: 28px;
-        height: 28px;
-        fill: white;
-    }
-    
-    .mermer-rehberi {
-        font-family: Arial, sans-serif;
-        background-color: #ffffff;
-        border-radius: 12px;
-        padding: 35px 20px;
-        max-width: 1000px;
-        margin: 50px auto;
-        box-shadow: 0 10px 30px rgba(0,0,0,0.08);
-        color: #333;
-        box-sizing: border-box;
-    }
-    .mermer-rehberi .rehberi-baslik-alani {
-        text-align: center;
-        margin-bottom: 30px;
-    }
-    .mermer-rehberi h2 {
-        font-size: 2rem;
-        color: #b08d57;
-        margin-bottom: 15px;
-        font-weight: 700;
-        border-bottom: none;
-        padding-bottom: 0;
-    }
-    .mermer-rehberi .rehberi-ayrac {
-        width: 100px;
-        height: 3px;
-        background: #1a1a1a;
-        margin: 0 auto 20px;
-    }
-    .mermer-rehberi h3 {
-        color: #1a1a1a;
-        font-size: 1.4rem;
-        margin-top: 30px;
-        margin-bottom: 15px;
-    }
-    .mermer-rehberi p {
-        line-height: 1.7;
-        font-size: 1.05rem;
-        color: #555;
-        margin-bottom: 20px;
-    }
-    .mermer-adimlari {
-        list-style-type: none;
-        padding: 0;
-    }
-    .mermer-adimlari li {
-        background: #f9f9f9;
-        margin-bottom: 15px;
-        padding: 20px;
-        border-left: 5px solid #b08d57;
-        border-radius: 8px;
-        box-shadow: 0 5px 15px rgba(0,0,0,0.05);
-    }
-    .mermer-adimlari li strong {
-        color: #1a1a1a;
-        font-size: 1.1rem;
-        display: block;
-        margin-bottom: 8px;
-    }
-    .mermer-cta {
-        background-color: #fcf9f2;
-        border: 1px solid #f0e6d2;
-        padding: 25px 15px;
-        text-align: center;
-        border-radius: 10px;
-        margin-top: 40px;
-    }
-    .mermer-cta h3 {
-        margin-top: 0;
-        color: #b08d57;
-    }
-    .mermer-btn {
-        display: inline-block;
-        background-color: #1a1a1a;
-        color: #fff;
-        padding: 12px 28px;
-        text-decoration: none;
-        font-weight: bold;
-        border-radius: 6px;
-        transition: background 0.3s;
-        margin-top: 15px;
-    }
-    .mermer-btn:hover {
-        background-color: #b08d57;
-        color: #000;
-    }
-    </style>
+  }
+  </script>
 </head>
-<body>
+<body class="bg-[#0b0f19] text-slate-100 antialiased selection:bg-orange-500 selection:text-white">
 
-    <nav class="navbar">
-        <!-- SOL ÜST 3 ÇİZGİ HİZMET BÖLGELERİ MENÜSÜ -->
-        <div class="dropdown-menu-container">
-            <div class="menu-toggle" onclick="toggleSilimMenu()">
-                <i class="fas fa-bars"></i> <span>Mermer Silim Bölgeleri</span>
-            </div>
-            <div id="silimDropdown" class="dropdown-content">
-                <a href="#izmir-merkez" onclick="toggleSilimMenu()">📍 İzmir Merkez Mermer Silim</a>
-                <a href="#ege-mermer-silim" onclick="toggleSilimMenu()">✨ Ege Mermer Silim</a>
-                <a href="#konak-silim" onclick="toggleSilimMenu()">Konak Mermer Silim</a>
-                <a href="#karsiyaka-silim" onclick="toggleSilimMenu()">Karşıyaka Mermer Silim</a>
-                <a href="#bornova-silim" onclick="toggleSilimMenu()">Bornova Mermer Silim</a>
-                <a href="#bayrakli-silim" onclick="toggleSilimMenu()">Bayraklı Mermer Silim</a>
-                <a href="#buca-silim" onclick="toggleSilimMenu()">Buca Mermer Silim</a>
-                <a href="#cigli-silim" onclick="toggleSilimMenu()">Çiğli Mermer Silim</a>
-                <a href="#gaziemir-silim" onclick="toggleSilimMenu()">Gaziemir Mermer Silim</a>
-                <a href="#narlidere-balcova-silim" onclick="toggleSilimMenu()">Narlıdere & Balçova Mermer Silim</a>
-                <a href="#guzelbahce-silim" onclick="toggleSilimMenu()">Güzelbahçe Mermer Silim</a>
-                <a href="#cesme-silim" onclick="toggleSilimMenu()">🌊 Çeşme Mermer Silim</a>
-                <a href="#urla-silim" onclick="toggleSilimMenu()">Urla Mermer Silim</a>
-                <a href="#seferihisar-silim" onclick="toggleSilimMenu()">Seferihisar Mermer Silim</a>
-                <a href="#foca-silim" onclick="toggleSilimMenu()">Foça Mermer Silim</a>
-                <a href="#menderes-silim" onclick="toggleSilimMenu()">Menderes Mermer Silim</a>
-                <a href="#torbali-silim" onclick="toggleSilimMenu()">Torbalı Mermer Silim</a>
-                <a href="#menemen-silim" onclick="toggleSilimMenu()">Menemen Mermer Silim</a>
-                <a href="#kemalpasa-silim" onclick="toggleSilimMenu()">Kemalpaşa Mermer Silim</a>
-                <a href="#komsu-iller-silim" onclick="toggleSilimMenu()">🗺️ Komşu İller Mermer Silim</a>
-                <a href="#aydin-silim" onclick="toggleSilimMenu()">✨ Aydın Mermer Silim</a>
-                <a href="#manisa-silim" onclick="toggleSilimMenu()">Manisa Mermer Silim</a>
-                <a href="#kusadasi-didim-silim" onclick="toggleSilimMenu()">Kuşadası & Didim Mermer Silim</a>
-                <a href="#ayvalik-silim" onclick="toggleSilimMenu()">Ayvalık & Edremit Mermer Silim</a>
-                <a href="#bodrum-silim" onclick="toggleSilimMenu()">Bodrum Mermer Silim</a>
-                <a href="#istanbul-silim" onclick="toggleSilimMenu()">İstanbul Mermer Silim</a>
-            </div>
-        </div>
-
-        <!-- ORTALANMIŞ VE RENKLİ ÖZKAR MERMER LOGOSU -->
-        <a href="index.html" class="logo">ÖZKAR<span>MERMER</span></a>
-
-        <ul class="menu">
-            <li><a href="index.html" class="active">Anasayfa</a></li>
-            <li><a href="koleksiyon.html">Koleksiyon</a></li>
-            <li><a href="hakkimizda.html">Hakkımızda</a></li>
-            <li><a href="iletisim.html" class="btn-iletisim">İletişim</a></li>
-        </ul>
-    </nav>
-
-    <header class="hero">
-        <div class="hero-yazi">
-            <span class="ust-etiket">Profesyonel Hizmet</span>
-            <h1>İzmir Mermer Silim Ustası</h1>
-            <p>Evinize doğal bir dokunuş: 1. sınıf işçilik ve kaliteli taşın buluşma noktası.</p>
-            <a href="#koleksiyon" class="btn-hero">Koleksiyonu Keşfet</a>
-        </div>
-    </header>
-
-    <section id="koleksiyon" class="urunler">
-        <div class="baslik-alani">
-            <h2>Özel Koleksiyonumuz</h2>
-            <div class="alt-cizgi"></div>
+  <!-- ================= UNIFIED STICKY NAVBAR CONTAINER (ZERO OVERLAP ON MOBILE) ================= -->
+  <div class="sticky top-0 z-50 shadow-xl w-full">
+    <!-- Top Emergency Bar -->
+    <div class="bg-gradient-to-r from-red-600 via-orange-600 to-amber-600 text-white text-[11px] sm:text-xs md:text-sm py-1.5 sm:py-2 px-3 sm:px-4 shadow-sm">
+      <div class="max-w-7xl mx-auto flex items-center justify-between gap-2">
+        <div class="flex items-center space-x-2 min-w-0">
+          <span class="relative flex h-2 w-2 sm:h-2.5 sm:w-2.5 flex-shrink-0">
+            <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-white opacity-75"></span>
+            <span class="relative inline-flex rounded-full h-2 w-2 sm:h-2.5 sm:w-2.5 bg-white"></span>
+          </span>
+          <span class="font-bold tracking-wide uppercase truncate text-[11px] sm:text-xs">
+            7/24 Acil Yol Yardım & Eve Gelen Usta
+          </span>
         </div>
         
-        <div class="galeri">
-            <div class="kart">
-                <div class="resim-alani">
-                    <img src="traven.jpg" alt="İzmir mermer silim - Dolgulu ve Cilalı Traverten">
-                </div>
-                <h3>Dolgulu ve Cilalı Traverten</h3>
-                <p>Travertenin doğal zarafetini, pürüzsüz ve cam gibi bir yüzeyle buluşturuyoruz.</p>
-            </div>
-
-            <div class="kart">
-                <div class="resim-alani">
-                    <img src="reno.jpg" alt="İzmir mermer silim - Nero Marquina">
-                </div>
-                <h3>Nero Marquina</h3>
-                <p>Koyu tonların asaleti.</p>
-            </div>
-
-            <div class="kart">
-                <div class="resim-alani">
-                    <img src="karma.jpg" alt="İzmir mermer silim - Lüks Doğal Taş Kaplamalar">
-                </div>
-                <h3>Lüks Doğal Taş Kaplamalar</h3>
-                <p>Tüm doğal yüzeylerde cam gibi şeffaf bir parlaklık.</p>
-            </div>
-
-            <div class="kart">
-                <div class="resim-alani">
-                    <img src="parlakmermer.jpg" alt="İzmir mermer silim - Havuz Kenarı Traverten ve Mermer Silimi">
-                </div>
-                <h3>Havuz Kenarı Traverten ve Mermer Silimi</h3>
-                <p>Dış mekan ve havuz çevresindeki doğal taşlarınızı dış etkenlere karşı koruyor, pürüzsüz ve ayna parlaklığında yüzeylere dönüştürüyoruz.</p>
-            </div>  
-            <div class="kart">
-                <img src="after2.jpeg" alt="Yeni Mermer Projesi">
-                <h3 class="hizmet-alt-baslik">mermeriniz bu işimiz gibi cam gibi olucak</h3>
-                <p>Cam gibi parlaklık ve kusursuz yüzeyler</p>
-            </div>
-            <!-- EKLENEN 6. KART -->
-            <div class="kart">
-                <img src="ekimmermer3.jpeg" alt="Yeni Mermer Projesi">
-                <h3 class="hizmet-alt-baslik">mermeriniz bu işimiz gibi cam gibi olucak</h3>
-                <p>Cam gibi parlaklık ve kusursuz yüzeyler</p>
-            </div>
+        <div class="flex items-center space-x-2 sm:space-x-3 flex-shrink-0">
+          <div class="hidden md:flex items-center space-x-1.5 text-[11px] bg-black/20 px-2 py-0.5 rounded-full">
+            <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 inline-block animate-pulse"></span>
+            <span id="liveStatusText">Şu An Açık • 7/24 Sahadayız</span>
+          </div>
+          <a href="tel:05364290861" class="flex items-center gap-1 font-extrabold text-white bg-black/40 hover:bg-black/60 px-2.5 py-1 rounded-full transition shadow text-[11px] sm:text-xs tracking-wider">
+            <i data-lucide="phone-call" class="w-3 h-3 text-yellow-300"></i>
+            <span>0536 429 08 61</span>
+          </a>
         </div>
-    </section>
-
-    <div style="text-align: center; margin-bottom: 30px; margin-top: 40px;">
-        <h2 class="ozkar-logo-baslik" style="font-size: 2.2rem;">Öncesi ve Sonrası</h2>
-        <div class="ozkar-ayrac"></div>
-        <p style="color: #b08d57; font-size: 1.1rem; letter-spacing: 1px; text-transform: uppercase;">Özkar Mermer Farkını Kendi Gözlerinizle Görün</p>
+      </div>
     </div>
 
-    <!-- 1. Öncesi / Sonrası Kıyaslama Kutusu -->
-    <div class="mermer-kiyaslama-kutusu">
-      <span class="kiyaslama-etiket etiket-oncesi">ÖNCESİ</span>
-      <span class="kiyaslama-etiket etiket-sonrasi">SONRASI</span>
-      <img src="after1.jpeg" alt="Mermer Silim Sonrası" class="resim-sonrasi">
-      <img src="before.jpeg" alt="Mermer Silim Öncesi" class="resim-oncesi">
-      <input type="range" min="0" max="100" value="50" class="kaydirici" id="mermerKaydirici">
+    <!-- Main Navigation Header -->
+    <header class="glass-nav border-b border-white/10">
+      <div class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8">
+        <div class="flex items-center justify-between h-16 sm:h-20">
+          <!-- Logo -->
+          <a href="#" class="flex items-center space-x-2 sm:space-x-3 group min-w-0">
+            <div class="w-10 h-10 sm:w-12 sm:h-12 rounded-xl bg-gradient-to-br from-orange-500 to-amber-500 p-0.5 shadow-lg shadow-orange-500/20 group-hover:scale-105 transition-transform duration-300 flex-shrink-0">
+              <div class="w-full h-full bg-[#0b0f19] rounded-[10px] flex items-center justify-center">
+                <i data-lucide="wrench" class="w-5 h-5 sm:w-6 sm:h-6 text-orange-400 transform -rotate-12 group-hover:rotate-0 transition-transform"></i>
+              </div>
+            </div>
+            <div class="min-w-0">
+              <div class="flex items-center gap-1.5">
+                <span class="font-heading font-black text-base sm:text-2xl text-white tracking-tight truncate">
+                  İZMİR <span class="text-orange-500">YOL SERVİS</span>
+                </span>
+                <span class="text-[9px] sm:text-[10px] uppercase font-bold bg-amber-500/20 text-amber-400 border border-amber-500/30 px-1 py-0.2 rounded flex-shrink-0">
+                  7/24
+                </span>
+              </div>
+              <div class="text-[10px] sm:text-xs text-slate-400 font-medium tracking-tight truncate flex items-center gap-1">
+                <span class="text-amber-400 font-bold">Yol Yardım & Usta:</span>
+                <span class="text-white font-semibold">Yusuf Musab Özdemir</span>
+                <span class="hidden md:inline text-slate-500">• Belgeli</span>
+              </div>
+            </div>
+          </a>
+
+          <!-- Desktop Navigation Links -->
+          <nav class="hidden lg:flex items-center space-x-6 xl:space-x-7 text-sm font-semibold text-slate-200">
+            <a href="#eve-gelen-tamirci" class="hover:text-orange-400 transition flex items-center gap-1.5 text-amber-400">
+              <i data-lucide="home" class="w-4 h-4 text-orange-500"></i> Eve Gelen Usta
+            </a>
+            <a href="#hizmetler" class="hover:text-orange-400 transition flex items-center gap-1">
+              <i data-lucide="truck" class="w-4 h-4 text-slate-400"></i> Hizmetlerimiz
+            </a>
+            <a href="#yusuf-usta" class="hover:text-orange-400 transition flex items-center gap-1">
+              <i data-lucide="award" class="w-4 h-4 text-slate-400"></i> Yusuf Usta Kimdir?
+            </a>
+            <a href="#talep-robotu" class="hover:text-orange-400 transition flex items-center gap-1">
+              <i data-lucide="calculator" class="w-4 h-4 text-slate-400"></i> Hızlı Talep / Fiyat
+            </a>
+            <a href="#galeri" class="hover:text-orange-400 transition">Galeri</a>
+            <a href="#bolgeler" class="hover:text-orange-400 transition">Hizmet Bölgeleri</a>
+            <a href="#konum" class="hover:text-orange-400 transition flex items-center gap-1 text-amber-400">
+              <i data-lucide="map-pin" class="w-4 h-4 text-orange-500"></i> Harita & Konum
+            </a>
+            <a href="#iletisim" class="hover:text-orange-400 transition">İletişim</a>
+          </nav>
+
+          <!-- Right Quick Action CTAs -->
+          <div class="hidden sm:flex items-center space-x-3">
+            <a href="https://wa.me/905364290861?text=Merhaba%20Yusuf%20Usta,%20İzmir%20yol%20yardım%20veya%20eve%20gelen%20tamir%20hizmeti%20için%20yazıyorum." target="_blank" class="flex items-center gap-2 bg-emerald-600/90 hover:bg-emerald-500 text-white text-xs font-bold py-2.5 px-3.5 rounded-xl shadow-md shadow-emerald-900/30 transition transform hover:-translate-y-0.5">
+              <i data-lucide="message-circle" class="w-4 h-4"></i>
+              <span>WhatsApp</span>
+            </a>
+            <a href="tel:05364290861" class="flex items-center gap-2 bg-gradient-to-r from-orange-500 to-amber-500 hover:from-orange-600 hover:to-amber-600 text-white text-xs sm:text-sm font-extrabold py-2.5 px-4 rounded-xl shadow-lg shadow-orange-500/25 transition transform hover:-translate-y-0.5">
+              <i data-lucide="phone" class="w-4 h-4 animate-bounce"></i>
+              <span>0536 429 08 61</span>
+            </a>
+          </div>
+
+          <!-- Mobile Action Buttons -->
+          <div class="flex lg:hidden items-center space-x-2 flex-shrink-0">
+            <a href="tel:05364290861" class="bg-orange-500 hover:bg-orange-600 text-white p-2 sm:p-2.5 rounded-lg transition" aria-label="Hemen Ara: 0536 429 08 61">
+              <i data-lucide="phone-call" class="w-4 h-4 sm:w-5 sm:h-5"></i>
+            </a>
+            <button id="mobileMenuBtn" aria-label="Menüyü Aç" class="text-slate-200 hover:text-white p-2 sm:p-2.5 rounded-lg bg-slate-800 transition">
+              <i data-lucide="menu" class="w-5 h-5 sm:w-6 sm:h-6"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Mobile Dropdown Menu -->
+        <div id="mobileMenu" class="hidden lg:hidden border-t border-slate-800 py-3 space-y-2 bg-[#0f172a]/95 backdrop-blur-xl px-2 rounded-b-2xl shadow-2xl max-h-[75vh] overflow-y-auto">
+          <a href="#eve-gelen-tamirci" class="mobile-nav-link flex items-center justify-between px-3 py-2 rounded-lg text-amber-400 font-bold bg-amber-500/10">
+            <span class="flex items-center gap-2 text-xs sm:text-sm"><i data-lucide="home" class="w-4 h-4"></i> Eve Gelen Tamir Ustası (Özel Servis)</span>
+            <span class="text-[10px] bg-amber-500 text-black font-extrabold px-1.5 py-0.5 rounded">VIP</span>
+          </a>
+          <a href="#hizmetler" class="mobile-nav-link flex items-center gap-2 px-3 py-2 rounded-lg text-slate-200 hover:bg-slate-800 font-medium text-xs sm:text-sm">
+            <i data-lucide="truck" class="w-4 h-4 text-orange-400"></i> Çekici & Yol Yardım
+          </a>
+          <a href="#yusuf-usta" class="mobile-nav-link flex items-center gap-2 px-3 py-2 rounded-lg text-slate-200 hover:bg-slate-800 font-medium text-xs sm:text-sm">
+            <i data-lucide="award" class="w-4 h-4 text-orange-400"></i> Yusuf Musab Usta Belge & Özgeçmiş
+          </a>
+          <a href="#talep-robotu" class="mobile-nav-link flex items-center gap-2 px-3 py-2 rounded-lg text-slate-200 hover:bg-slate-800 font-medium text-xs sm:text-sm">
+            <i data-lucide="calculator" class="w-4 h-4 text-orange-400"></i> Hızlı Talep & Fiyat Al
+          </a>
+          <a href="#galeri" class="mobile-nav-link flex items-center gap-2 px-3 py-2 rounded-lg text-slate-200 hover:bg-slate-800 font-medium text-xs sm:text-sm">
+            <i data-lucide="image" class="w-4 h-4 text-orange-400"></i> Gerçek Fotoğraflar
+          </a>
+          <a href="#bolgeler" class="mobile-nav-link flex items-center gap-2 px-3 py-2 rounded-lg text-slate-200 hover:bg-slate-800 font-medium text-xs sm:text-sm">
+            <i data-lucide="map-pin" class="w-4 h-4 text-orange-400"></i> İzmir Hizmet İlçeleri
+          </a>
+          <a href="#konum" class="mobile-nav-link flex items-center gap-2 px-3 py-2 rounded-lg text-amber-400 hover:bg-slate-800 font-bold text-xs sm:text-sm">
+            <i data-lucide="navigation" class="w-4 h-4 text-amber-400"></i> Harita & Canlı Konum
+          </a>
+          <a href="#yorumlar" class="mobile-nav-link flex items-center gap-2 px-3 py-2 rounded-lg text-slate-200 hover:bg-slate-800 font-medium text-xs sm:text-sm">
+            <i data-lucide="star" class="w-4 h-4 text-orange-400"></i> Müşteri Yorumları
+          </a>
+          <a href="#iletisim" class="mobile-nav-link flex items-center gap-2 px-3 py-2 rounded-lg text-slate-200 hover:bg-slate-800 font-medium text-xs sm:text-sm">
+            <i data-lucide="phone" class="w-4 h-4 text-orange-400"></i> İletişim & Konum
+          </a>
+
+          <div class="pt-2 border-t border-slate-700/60 grid grid-cols-2 gap-2">
+            <a href="tel:05364290861" class="flex items-center justify-center gap-1.5 bg-orange-600 text-white py-2.5 rounded-xl font-bold text-xs sm:text-sm">
+              <i data-lucide="phone-call" class="w-4 h-4"></i> 0536 429 08 61
+            </a>
+            <a href="https://wa.me/905364290861" target="_blank" class="flex items-center justify-center gap-1.5 bg-emerald-600 text-white py-2.5 rounded-xl font-bold text-xs sm:text-sm">
+              <i data-lucide="message-circle" class="w-4 h-4"></i> WhatsApp
+            </a>
+          </div>
+        </div>
+      </div>
+    </header>
+  </div>
+
+  <!-- ================= HERO SECTION ================= -->
+  <section class="relative pt-6 pb-16 sm:pt-10 sm:pb-24 lg:pt-14 lg:pb-28 overflow-hidden">
+    
+    <!-- Real Roadside Assistance Background Crossfading Slideshow (100% Real Authentic Photography) -->
+    <div class="absolute inset-0 z-0 overflow-hidden pointer-events-none">
+      <div id="heroBgSlider" class="absolute inset-0">
+        <!-- Slide 1: Real Flatbed Tow Truck Towing a Car on Highway -->
+        <div class="hero-bg-slide absolute inset-0 bg-cover bg-center opacity-100 scale-100 animate-kenburns"
+             style="background-image: url('https://images.unsplash.com/photo-1730514785075-b065c757b653?auto=format&fit=crop&w=1920&q=80');"></div>
+        <!-- Slide 2: Real Mechanic Hands with Wrench Working on Car Engine -->
+        <div class="hero-bg-slide absolute inset-0 bg-cover bg-center opacity-0 scale-100 animate-kenburns"
+             style="background-image: url('https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?auto=format&fit=crop&w=1920&q=80');"></div>
+        <!-- Slide 3: Real Certified Master Mechanic Smiling by Car in Workshop -->
+        <div class="hero-bg-slide absolute inset-0 bg-cover bg-center opacity-0 scale-100 animate-kenburns"
+             style="background-image: url('https://images.unsplash.com/photo-1578844251758-2f71da64c96f?auto=format&fit=crop&w=1920&q=80');"></div>
+        <!-- Slide 4: Real Tow Truck / Roadside Recovery Assistance Vehicle -->
+        <div class="hero-bg-slide absolute inset-0 bg-cover bg-center opacity-0 scale-100 animate-kenburns"
+             style="background-image: url('https://images.unsplash.com/photo-1742069029240-0590b008553a?auto=format&fit=crop&w=1920&q=80');"></div>
+      </div>
+
+      <!-- Cinema-Grade Gradient Overlays: Text on left is crystal-clear, stunning photos on right shine through -->
+      <div class="absolute inset-0 bg-gradient-to-r from-[#0b0f19] via-[#0b0f19]/88 to-[#0b0f19]/45"></div>
+      <div class="absolute inset-0 bg-gradient-to-t from-[#0b0f19] via-transparent to-[#0b0f19]/80"></div>
+
+      <!-- Ambient Background Glows -->
+      <div class="hero-glow glow-orange -top-20 -left-20 opacity-60"></div>
+      <div class="hero-glow glow-blue top-1/3 -right-20 opacity-40"></div>
     </div>
 
-    <!-- 2. Öncesi / Sonrası Kıyaslama Kutusu (ekimmermer1 ve ekimmermer3) -->
-    <div class="mermer-kiyaslama-kutusu" style="margin-top: 30px;">
-      <span class="kiyaslama-etiket etiket-oncesi">ÖNCESİ</span>
-      <span class="kiyaslama-etiket etiket-sonrasi">SONRASI</span>
-      <img src="ekimmermer3.jpeg" alt="Mermer Silim Sonrası" class="resim-sonrasi">
-      <img src="ekimmermer1.jpeg" alt="Mermer Silim Öncesi" class="resim-oncesi" id="oncesi2">
-      <input type="range" min="0" max="100" value="50" class="kaydirici" id="kaydirici2">
-    </div>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+        
+        <!-- Left Content -->
+        <div class="lg:col-span-7 space-y-5 sm:space-y-6 text-center lg:text-left relative z-10">
+          
+          <!-- Trust Badges Bar -->
+          <div class="flex flex-wrap items-center justify-center lg:justify-start gap-2">
+            <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full badge-certified text-xs sm:text-sm font-semibold shadow-md">
+              <i data-lucide="shield-check" class="w-4 h-4 text-amber-400"></i>
+              <span>Yetkili Servis Belgeli Usta • Yusuf Musab Özdemir</span>
+            </div>
+            <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-500/20 text-emerald-300 border border-emerald-500/40 text-xs font-bold shadow-sm">
+              <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+              <span>İzmir 7/24 Sahada & Nöbetçi</span>
+            </div>
+          </div>
 
-    <div class="ozkar-silim-container">
-        <div class="ozkar-icerik">
-            <h1 class="ozkar-logo-baslik">ÖZKAR MERMER</h1>
-            <h2 class="hizmet-alt-baslik">Profesyonel Yüzey Silim ve Restorasyon</h2>
-            <div class="ozkar-ayrac"></div>
+          <!-- Main Top Title -->
+          <h1 class="font-heading font-black text-2xl sm:text-4xl md:text-5xl lg:text-6xl text-white leading-tight sm:leading-[1.12] tracking-tight">
+            İzmir Yol Servis & <span class="text-transparent bg-clip-text bg-gradient-to-r from-orange-400 via-amber-400 to-yellow-300">7/24 Acil Yol Yardım</span>
+          </h1>
+
+          <!-- HUGE & EYE-CATCHING: EVE GELEN USTA VIP HIGHLIGHT BOX -->
+          <div class="relative p-5 sm:p-7 rounded-3xl bg-gradient-to-br from-amber-500/25 via-orange-600/20 to-slate-900/95 border-2 border-amber-400/70 shadow-2xl shadow-amber-500/25 text-left overflow-hidden group">
+            <div class="absolute -right-12 -bottom-12 w-48 h-48 bg-amber-500/20 rounded-full blur-3xl pointer-events-none"></div>
             
-            <div class="ozkar-metin-alani">
-                <p><strong>Zeminlerinize Değer Katıyoruz:</strong> Özkar Mermer olarak, matlaşmış ve canlılığını yitirmiş doğal taşlarınızı modern italyan teknolojisi ve ustalıkla yeniden hayata döndürüyoruz.</p>
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-2.5">
+              <span class="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-gradient-to-r from-amber-500 to-yellow-400 text-black text-xs sm:text-sm font-black uppercase tracking-wider shadow-lg">
+                <i data-lucide="home" class="w-4 h-4 text-black"></i> VIP ÖZEL SERVİS
+              </span>
+              <span class="text-amber-300 text-xs sm:text-sm font-black flex items-center gap-1.5">
+                <i data-lucide="sparkles" class="w-4 h-4 text-yellow-300"></i> Sanayide Sıra Beklemeye Son!
+              </span>
+            </div>
+
+            <!-- Big Prominent Headline -->
+            <div class="font-heading font-black text-2xl sm:text-3xl md:text-4xl lg:text-5xl text-white tracking-tight leading-tight">
+              EVE & KAPINIZA GELEN <br>
+              <span class="text-transparent bg-clip-text bg-gradient-to-r from-yellow-300 via-amber-300 to-orange-400">
+                BELGELİ TAMİR USTASI
+              </span>
+            </div>
+
+            <p class="text-slate-100 text-xs sm:text-base font-medium mt-3 leading-relaxed">
+              Aracınız kapınızda mı kaldı ya da periyodik bakım zamanı mı geldi? <strong class="text-amber-300 font-bold">Yetkili Servis tecrübeli Yusuf Musab Özdemir Usta</strong> tam donanımlı mobil servis aracıyla kapınıza gelir; periyodik bakım, fren balatası, akü ve motor onarımını gözünüzün önünde garantili yapar!
+            </p>
+
+            <!-- 3 Feature Pills -->
+            <div class="mt-4 pt-3.5 border-t border-amber-500/30 grid grid-cols-1 sm:grid-cols-3 gap-2 text-xs sm:text-sm font-bold">
+              <div class="flex items-center gap-2 text-emerald-300 bg-black/30 p-2 rounded-xl">
+                <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-400 flex-shrink-0"></i>
+                <span>Kapıda Yağ & Filtre</span>
+              </div>
+              <div class="flex items-center gap-2 text-amber-200 bg-black/30 p-2 rounded-xl">
+                <i data-lucide="check-circle-2" class="w-4 h-4 text-amber-400 flex-shrink-0"></i>
+                <span>Bilgisayarlı OBD Teşhis</span>
+              </div>
+              <div class="flex items-center gap-2 text-orange-200 bg-black/30 p-2 rounded-xl">
+                <i data-lucide="check-circle-2" class="w-4 h-4 text-orange-400 flex-shrink-0"></i>
+                <span>Sıfır Çekici Masrafı</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Description -->
+          <p class="text-slate-300 text-sm sm:text-base leading-relaxed max-w-2xl mx-auto lg:mx-0 font-normal">
+            İzmir otoyolları, çevre yolu ve 30 ilçenin tamamında <strong class="text-orange-400 font-semibold">15-25 dakikada</strong> en yakın çekici veya mobil usta ekibimiz konuma yönlendirilir.
+          </p>
+
+          <!-- 3 Quick Action CTAs with Bigger "Eve Usta Çağır" -->
+          <div class="flex flex-col sm:flex-row gap-3 pt-1 justify-center lg:justify-start">
+            <!-- Call Button -->
+            <a href="tel:05364290861" class="pulse-emergency flex items-center justify-center gap-2.5 sm:gap-3 bg-gradient-to-r from-red-600 to-orange-600 hover:from-red-500 hover:to-orange-500 text-white font-black text-base sm:text-lg py-3.5 sm:py-4 px-6 sm:px-7 rounded-2xl shadow-xl shadow-red-600/30 transition transform hover:-translate-y-1">
+              <i data-lucide="phone-call" class="w-5 h-5 sm:w-6 sm:h-6 animate-pulse"></i>
+              <span>0536 429 08 61'i Ara</span>
+            </a>
+
+            <!-- Home Mechanic Prominent Button -->
+            <a href="#eve-gelen-tamirci" class="flex items-center justify-center gap-2.5 bg-gradient-to-r from-amber-500 to-orange-500 hover:from-amber-400 hover:to-orange-400 text-black font-black text-sm sm:text-base py-3.5 sm:py-4 px-6 rounded-2xl shadow-xl shadow-amber-500/25 transition transform hover:-translate-y-1">
+              <i data-lucide="home" class="w-5 h-5 text-black"></i>
+              <span>EVE USTA ÇAĞIR</span>
+            </a>
+
+            <!-- WhatsApp Location Button -->
+            <a href="https://wa.me/905364290861?text=Merhaba%20Yusuf%20Usta,%20acil%20yol%20yardıma%20ihtiyacım%20var.%20Konumumu%20paylaşıyorum." target="_blank" class="pulse-whatsapp flex items-center justify-center gap-2 bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-sm sm:text-base py-3.5 sm:py-4 px-5 sm:px-6 rounded-2xl shadow-xl shadow-emerald-700/25 transition transform hover:-translate-y-1">
+              <i data-lucide="map-pin" class="w-4 h-4 sm:w-5 sm:h-5 text-emerald-200"></i>
+              <span>Konum Gönder</span>
+            </a>
+          </div>
+
+          <!-- Feature Bullets -->
+          <div class="pt-2 grid grid-cols-2 sm:grid-cols-4 gap-2.5 sm:gap-3 text-left">
+            <div class="bg-slate-900/80 border border-slate-800 p-2.5 sm:p-3 rounded-xl flex items-center space-x-2">
+              <i data-lucide="clock" class="w-4 h-4 sm:w-5 sm:h-5 text-orange-400 flex-shrink-0"></i>
+              <div>
+                <div class="text-[11px] text-slate-400">Hızlı Müdahale</div>
+                <div class="text-xs font-bold text-slate-200">15-25 Dk Varış</div>
+              </div>
+            </div>
+
+            <div class="bg-slate-900/80 border border-slate-800 p-2.5 sm:p-3 rounded-xl flex items-center space-x-2">
+              <i data-lucide="user-check" class="w-4 h-4 sm:w-5 sm:h-5 text-amber-400 flex-shrink-0"></i>
+              <div>
+                <div class="text-[11px] text-slate-400">Belgeli Usta</div>
+                <div class="text-xs font-bold text-slate-200">Yusuf M. Özdemir</div>
+              </div>
+            </div>
+
+            <div class="bg-slate-900/80 border border-slate-800 p-2.5 sm:p-3 rounded-xl flex items-center space-x-2">
+              <i data-lucide="truck" class="w-4 h-4 sm:w-5 sm:h-5 text-red-400 flex-shrink-0"></i>
+              <div>
+                <div class="text-[11px] text-slate-400">Oto Çekici</div>
+                <div class="text-xs font-bold text-slate-200">Kayar Kasa 7/24</div>
+              </div>
+            </div>
+
+            <div class="bg-slate-900/80 border border-slate-800 p-2.5 sm:p-3 rounded-xl flex items-center space-x-2">
+              <i data-lucide="credit-card" class="w-4 h-4 sm:w-5 sm:h-5 text-blue-400 flex-shrink-0"></i>
+              <div>
+                <div class="text-[11px] text-slate-400">Ödeme Kolaylığı</div>
+                <div class="text-xs font-bold text-slate-200">Nakit / Kart / POS</div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Right Hero Visual Card with Real Tow Truck & Mechanic Carousel -->
+        <div class="lg:col-span-5 relative z-10">
+          <div class="relative">
+            <!-- Glow background -->
+            <div class="absolute -inset-1.5 bg-gradient-to-r from-orange-500 to-amber-500 rounded-3xl blur-xl opacity-35 animate-pulse"></div>
+
+            <div class="relative bg-slate-900/95 border border-slate-700/80 rounded-3xl overflow-hidden shadow-2xl p-4 sm:p-5">
+              
+              <!-- Real Photo Carousel Container (16:9 Widescreen Aspect Ratio) -->
+              <div id="heroPhotoCarousel" class="relative aspect-video rounded-2xl overflow-hidden mb-3 group shadow-2xl bg-black border border-white/10">
                 
-                <div class="ozkar-ozellikler">
-                    <div class="ozkar-madde">
-                        <span class="ozkar-ikon">💎</span>
-                        <div class="ozkar-madde-metin">
-                            <strong>Kusursuz Silim:</strong> İtalyan makineler ve elmas pedler kullanarak yüzeydeki çizikleri ve pürüzleri moleküler düzeyde yok ediyoruz.
-                        </div>
+                <!-- Slide 0: Real Flatbed Tow Truck (Çekici & Kurtarıcı) -->
+                <div class="hero-carousel-item absolute inset-0 transition-opacity duration-700 ease-in-out opacity-100" data-index="0">
+                  <img src="https://images.unsplash.com/photo-1730514785075-b065c757b653?auto=format&fit=crop&w=1200&q=85" 
+                       alt="İzmir 7/24 Gerçek Oto Çekici ve Kurtarıcı Hizmeti - Kayar Kasa Yol Yardım 0536 429 08 61" 
+                       title="İzmir Çekici & Kurtarıcı - Yusuf Musab Özdemir (0536 429 08 61)" 
+                       class="w-full h-full object-cover group-hover:scale-105 transition duration-700">
+                  <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/30 to-transparent"></div>
+                  
+                  <div class="absolute top-3 left-3 bg-red-600 text-white text-[10px] sm:text-xs font-black px-3 py-1.5 rounded-full flex items-center gap-1.5 shadow-lg border border-red-400/40">
+                    <span class="w-2 h-2 rounded-full bg-white animate-ping"></span>
+                    🚨 7/24 OTO ÇEKİCİ & KURTARICI
+                  </div>
+
+                  <div class="absolute bottom-2.5 left-3 right-3 text-white">
+                    <span class="text-[10px] sm:text-xs text-amber-400 font-extrabold uppercase tracking-wider block">Kayar Kasa • Hasarsız Taşıma</span>
+                    <h3 class="text-xs sm:text-base font-black leading-snug">Otoyol, Şehir İçi ve Tüm İzmir Geneli Çekici</h3>
+                  </div>
+                </div>
+
+                <!-- Slide 1: Eve Gelen Usta (Kapıda Motor & Bakım) -->
+                <div class="hero-carousel-item absolute inset-0 transition-opacity duration-700 ease-in-out opacity-0 pointer-events-none" data-index="1">
+                  <img src="https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?auto=format&fit=crop&w=1200&q=85" 
+                       alt="İzmir Eve Gelen Oto Tamir Ustası Kapıda Periyodik Bakım - Yusuf Musab Özdemir" 
+                       title="Kapıda Tamir & Bakım - Yusuf Musab Özdemir" 
+                       class="w-full h-full object-cover group-hover:scale-105 transition duration-700">
+                  <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/30 to-transparent"></div>
+                  
+                  <div class="absolute top-3 left-3 bg-amber-500 text-black text-[10px] sm:text-xs font-black px-3 py-1.5 rounded-full flex items-center gap-1.5 shadow-lg border border-yellow-300">
+                    <i data-lucide="home" class="w-3.5 h-3.5"></i>
+                    EVE GELEN TAMİR USTASI
+                  </div>
+
+                  <div class="absolute bottom-2.5 left-3 right-3 text-white">
+                    <span class="text-[10px] sm:text-xs text-amber-300 font-extrabold uppercase tracking-wider block">Gözünüzün Önünde Bakım</span>
+                    <h3 class="text-xs sm:text-base font-black leading-snug">Evinizin Önünde Periyodik Bakım & Motor Onarımı</h3>
+                  </div>
+                </div>
+
+                <!-- Slide 2: Master Mechanic & Mobile Service Van -->
+                <div class="hero-carousel-item absolute inset-0 transition-opacity duration-700 ease-in-out opacity-0 pointer-events-none" data-index="2">
+                  <img src="https://images.unsplash.com/photo-1578844251758-2f71da64c96f?auto=format&fit=crop&w=1200&q=85" 
+                       alt="Yusuf Musab Özdemir Usta - Yetkili Servis Belgeli Baş Mekaniker" 
+                       title="Yetkili Servis Belgeli Usta - Yusuf Musab Özdemir" 
+                       class="w-full h-full object-cover group-hover:scale-105 transition duration-700">
+                  <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/30 to-transparent"></div>
+                  
+                  <div class="absolute top-3 left-3 bg-blue-600 text-white text-[10px] sm:text-xs font-black px-3 py-1.5 rounded-full flex items-center gap-1.5 shadow-lg border border-blue-400/40">
+                    <i data-lucide="award" class="w-3.5 h-3.5"></i>
+                    BELGELİ BAŞ MEKANİKER
+                  </div>
+
+                  <div class="absolute bottom-2.5 left-3 right-3 text-white">
+                    <span class="text-[10px] sm:text-xs text-blue-300 font-extrabold uppercase tracking-wider block">Yusuf Musab Özdemir Usta</span>
+                    <h3 class="text-xs sm:text-base font-black leading-snug">Yetkili Servis Tecrübeli Belgeli Usta</h3>
+                  </div>
+                </div>
+
+                <!-- Slide 3: Night Roadside Assistance with Warning Cones -->
+                <div class="hero-carousel-item absolute inset-0 transition-opacity duration-700 ease-in-out opacity-0 pointer-events-none" data-index="3">
+                  <img src="https://images.unsplash.com/photo-1563720223185-11003d516935?auto=format&fit=crop&w=1200&q=85" 
+                       alt="İzmir Acil Yol Yardım ve Bilgisayarlı OBD Teşhisi 7/24 - 0536 429 08 61" 
+                       title="7/24 Nöbetçi Yol Yardım (0536 429 08 61)" 
+                       class="w-full h-full object-cover group-hover:scale-105 transition duration-700">
+                  <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/30 to-transparent"></div>
+                  
+                  <div class="absolute top-3 left-3 bg-orange-600 text-white text-[10px] sm:text-xs font-black px-3 py-1.5 rounded-full flex items-center gap-1.5 shadow-lg border border-orange-400/40">
+                    <i data-lucide="zap" class="w-3.5 h-3.5"></i>
+                    7/24 NÖBETÇİ YOL SERVİSİ
+                  </div>
+
+                  <div class="absolute bottom-2.5 left-3 right-3 text-white">
+                    <span class="text-[10px] sm:text-xs text-orange-300 font-extrabold uppercase tracking-wider block">Akü • Lastik • Çekici • Tamir</span>
+                    <h3 class="text-xs sm:text-base font-black leading-snug">İzmir Çevre Yolu & Otobanlarda 15-25 Dk Varış</h3>
+                  </div>
+                </div>
+
+                <!-- Carousel Controls: Prev / Next Buttons -->
+                <button id="heroCarouselPrev" aria-label="Önceki Fotoğraf" class="absolute left-2.5 top-1/2 -translate-y-1/2 w-8 h-8 rounded-full bg-black/65 hover:bg-black/90 text-white flex items-center justify-center transition border border-white/20 z-20 shadow-lg">
+                  <i data-lucide="chevron-left" class="w-5 h-5"></i>
+                </button>
+                <button id="heroCarouselNext" aria-label="Sonraki Fotoğraf" class="absolute right-2.5 top-1/2 -translate-y-1/2 w-8 h-8 rounded-full bg-black/65 hover:bg-black/90 text-white flex items-center justify-center transition border border-white/20 z-20 shadow-lg">
+                  <i data-lucide="chevron-right" class="w-5 h-5"></i>
+                </button>
+
+                <!-- Dots Pagination -->
+                <div class="absolute bottom-2.5 right-3 flex items-center space-x-1.5 z-20">
+                  <button class="hero-dot w-5 h-2 rounded-full bg-white transition-all" data-slide="0"></button>
+                  <button class="hero-dot w-2 h-2 rounded-full bg-white/40 hover:bg-white/70 transition-all" data-slide="1"></button>
+                  <button class="hero-dot w-2 h-2 rounded-full bg-white/40 hover:bg-white/70 transition-all" data-slide="2"></button>
+                  <button class="hero-dot w-2 h-2 rounded-full bg-white/40 hover:bg-white/70 transition-all" data-slide="3"></button>
+                </div>
+              </div>
+
+              <!-- Interactive Quick Selection Tabs -->
+              <div class="grid grid-cols-4 gap-1.5 mb-3.5">
+                <button class="hero-tab-btn px-1.5 py-1.5 rounded-lg text-[10px] sm:text-xs font-bold bg-amber-500 text-black transition text-center truncate shadow" data-tab="0">
+                  🚨 Çekici
+                </button>
+                <button class="hero-tab-btn px-1.5 py-1.5 rounded-lg text-[10px] sm:text-xs font-bold bg-slate-800 text-slate-300 hover:text-white transition text-center truncate" data-tab="1">
+                  🏠 Eve Usta
+                </button>
+                <button class="hero-tab-btn px-1.5 py-1.5 rounded-lg text-[10px] sm:text-xs font-bold bg-slate-800 text-slate-300 hover:text-white transition text-center truncate" data-tab="2">
+                  👨‍🔧 Usta
+                </button>
+                <button class="hero-tab-btn px-1.5 py-1.5 rounded-lg text-[10px] sm:text-xs font-bold bg-slate-800 text-slate-300 hover:text-white transition text-center truncate" data-tab="3">
+                  ⚡ 7/24 Yol
+                </button>
+              </div>
+
+              <!-- Quick Mini Action List -->
+              <div class="space-y-2.5">
+                <a href="tel:05364290861" class="flex items-center justify-between p-3 rounded-xl bg-slate-800/80 hover:bg-slate-800 border border-slate-700/60 transition group">
+                  <div class="flex items-center space-x-3 min-w-0">
+                    <div class="w-9 h-9 rounded-lg bg-red-500/20 text-red-400 flex items-center justify-center flex-shrink-0">
+                      <i data-lucide="truck" class="w-5 h-5"></i>
                     </div>
-                    <div class="ozkar-madde">
-                        <span class="ozkar-ikon">✨</span>
-                        <div class="ozkar-madde-metin">
-                            <strong>Kristalize Cila:</strong> Mermerin kendi doğal ışıltısını ortaya çıkaran, uzun ömürlü ve cam parlaklığında yüzeyler sunuyoruz.
-                        </div>
+                    <div class="min-w-0">
+                      <div class="text-xs font-bold text-white group-hover:text-red-400 transition truncate">Acil Oto Çekici & Kurtarıcı</div>
+                      <div class="text-[11px] text-slate-400 truncate">Kayar kasa, hasarsız taşıma garantisi</div>
                     </div>
-                    <div class="ozkar-madde">
-                        <span class="ozkar-ikon">🛡️</span>
-                        <div class="ozkar-madde-metin">
-                            <strong>Tam Koruma:</strong> Uygulama sonrası özel koruyucu kalkanlar ile taşınızı sıvı emilimine ve lekelere karşı dirençli kılıyoruz.
-                        </div>
+                  </div>
+                  <span class="text-xs font-bold text-red-400 group-hover:translate-x-1 transition flex-shrink-0 ml-2">Hemen Ara →</span>
+                </a>
+
+                <a href="#eve-gelen-tamirci" class="flex items-center justify-between p-3 rounded-xl bg-amber-500/15 hover:bg-amber-500/25 border-2 border-amber-500/40 transition group">
+                  <div class="flex items-center space-x-3 min-w-0">
+                    <div class="w-9 h-9 rounded-lg bg-amber-500/25 text-amber-300 flex items-center justify-center flex-shrink-0">
+                      <i data-lucide="home" class="w-5 h-5"></i>
                     </div>
-                </div>
+                    <div class="min-w-0">
+                      <div class="text-xs font-black text-amber-300 truncate">Eve Gelen Tamirci & Bakım</div>
+                      <div class="text-[11px] text-slate-300 truncate">Evinizde / Otoparkınızda yerinde servis</div>
+                    </div>
+                  </div>
+                  <span class="text-xs font-black text-amber-300 group-hover:translate-x-1 transition flex-shrink-0 ml-2">Usta Çağır →</span>
+                </a>
 
-                <div class="ozkar-slogan">
-                    "Mermerin doğal ruhu, Özkar Mermer'in profesyonel dokunuşuyla parlar."
-                </div>
+                <a href="https://wa.me/905364290861?text=Akü%20takviyesi%20veya%20değişimi%20için%20yazıyorum." target="_blank" class="flex items-center justify-between p-3 rounded-xl bg-slate-800/80 hover:bg-slate-800 border border-slate-700/60 transition group">
+                  <div class="flex items-center space-x-3 min-w-0">
+                    <div class="w-9 h-9 rounded-lg bg-emerald-500/20 text-emerald-400 flex items-center justify-center flex-shrink-0">
+                      <i data-lucide="battery-charging" class="w-5 h-5"></i>
+                    </div>
+                    <div class="min-w-0">
+                      <div class="text-xs font-bold text-white group-hover:text-emerald-400 transition truncate">Akü Takviye & Sıfır Akü Değişimi</div>
+                      <div class="text-[11px] text-slate-400 truncate">12V/24V booster ve garantili aküler</div>
+                    </div>
+                  </div>
+                  <span class="text-xs font-bold text-emerald-400 group-hover:translate-x-1 transition flex-shrink-0 ml-2">Konum At →</span>
+                </a>
+              </div>
+
+              <!-- Direct Hotline Callout inside card -->
+              <div class="mt-4 pt-3 border-t border-slate-800 flex items-center justify-between text-xs">
+                <span class="text-slate-400">7/24 Kesintisiz Hat:</span>
+                <a href="tel:05364290861" class="font-extrabold text-amber-400 hover:text-amber-300 text-sm tracking-wider flex items-center gap-1">
+                  <i data-lucide="phone" class="w-3.5 h-3.5"></i> 0536 429 08 61
+                </a>
+              </div>
+
             </div>
-        </div>
-    </div>
-
-    <div class="tehlike-bilgi-container">
-        <div class="tehlike-baslik-alani">
-            <h2 class="tehlike-baslik">Mermer Temizliğinde Uzman Eller Neden Gerekli?</h2>
-            <div class="tehlike-ayrac"></div>
-            <p class="tehlike-giris">Ev tipi temizleyicilerin cazibesine kapılmak, mermer zeminleriniz için geri dönüşü olmayan hasarlara yol açabilir. Profesyonel dokunuşun önemi burada başlar.</p>
+          </div>
         </div>
 
-        <div class="tehlike-icerik-grid">
-            <div class="tehlike-madde">
-                <h3 class="madde-baslik">Yanlış Ürünlerin Tahribatı</h3>
-                <p>Market raflarındaki çoğu genel temizlik ürünü, mermerin hassas kalsiyum karbonat yapısını aşındıran asitler (limon, sirke) veya güçlü kimyasallar içerir. Bu ürünler anlık temizlik hissi verse de, uzun vadede mermer yüzeyinizde matlaşmaya, renk değişimine ve kalıcı lekelere neden olur.</p>
-                <p><strong>Özkar Mermer</strong> olarak, taşınızın türüne uygun pH dengeli ve özel formüle edilmiş ürünler kullanırız. Bu, mermerinize zarar vermeden, derinlemesine temizlik ve parlaklık sağlarız.</p>
-                <div class="resim-yerlesimi">
-                    <img src="yanik.jpg" alt="İzmir mermer silim - Yanlış ürünlerle aşınmış mermer">
-                    <p class="resim-aciklama">Yanlış kimyasallar sonucu matlaşmış ve delik delik olmuş bir mermer yüzeyi.</p>
-                </div>
-            </div>
-
-            <div class="tehlike-madde">
-                <h3 class="madde-baslik">Aşındırıcı Uygulamaların Riskleri</h3>
-                <p>Mermer yüzeyindeki çizik veya inatçı lekeleri gidermek için zımpara kağıdı, sert fırçalar veya amatör parlatma makineleri kullanmak, mermerin koruyucu tabakasını tamamen yok edebilir. Bu tür aşındırıcı uygulamalar, yüzeyde derin çiziklere, doku kaybına ve geri dönülmez hasarlara yol açar.</p>
-                <p>Özkar Mermer'in profesyonel silim ekipmanları ve tecrübeli ekibi, her aşamada mermerinizin doğal dokusunu koruyarak, kademeli ve kontrollü bir silim işlemi uygular. Bu sayede taşınızın ömrü uzar ve ilk günkü estetiğine kavuşur.</p>
-                <div class="resim-yerlesimi">
-                    <img src="cizik.jpg" alt="İzmir mermer silim - Aşındırıcı uygulamayla çizilmiş mermer">
-                    <p class="resim-aciklama">Amatör uygulamalar sonrası yüzeyde oluşan derin çizikler ve doku kayıpları.</p>
-                </div>
-            </div>
-        </div>
-        <p class="tehlike-son-cagri">Mermeriniz değerlidir ve özel ilgi gerektirir. Riski değil, kaliteyi tercih edin. <strong>Özkar Mermer</strong> ile iletişime geçerek, taşlarınıza hak ettiği profesyonel bakımı sağlayın.</p>
-    </div>
-
-    <div class="mermer-rehberi">
-      <div class="rehberi-baslik-alani">
-          <h2>Mermer Nasıl Silinir ve Parlatılır?</h2>
-          <div class="rehberi-ayrac"></div>
-          <p>Zamanla kullanıma bağlı olarak mermer yüzeyler matlaşabilir, çizilebilir ve ilk günkü ışıltısını kaybedebilir. Doğru silim ve parlatma teknikleriyle mermerlerinizi yenilemek mümkündür.</p>
       </div>
+    </div>
+  </section>
+
+  <!-- ================= SPECIAL SERVICE: EVE GELEN TAMİR USTASI ================= -->
+  <section id="eve-gelen-tamirci" class="py-14 sm:py-20 lg:py-24 bg-gradient-to-b from-[#0b0f19] via-[#111827] to-[#0b0f19] relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       
-      <h3>Adım Adım Mermer Parlatma</h3>
-      <ul class="mermer-adimlari">
-        <li>
-          <strong>1. Yüzeyin Temizlenmesi</strong>
-          İşleme başlamadan önce mermerin üzeri toz, kir ve eski cila kalıntılarından özel solüsyonlarla tamamen arındırılır.
-        </li>
-        <li>
-          <strong>2. Elmas Pedlerle Silim (Zımparalama)</strong>
-          Mermer yüzeyindeki çizikleri ve aşınmaları yok etmek için farklı kalınlıktaki elmas pedler kullanılarak sulu silim işlemi yapılır. Bu adım, yüzeyi pürüzsüzleştirir.
-        </li>
-        <li>
-          <strong>3. Cila ve Parlatma Aşaması</strong>
-          Pürüzsüzleşen yüzeye özel mermer cilası (kristalize cila vb.) uygulanır. Polisaj makineleri ile cila yüzeye yedirilerek mermerin ayna parlaklığına kavuşması sağlanır.
-        </li>
-      </ul>
+      <!-- Section Header -->
+      <div class="text-center max-w-3xl mx-auto mb-10 sm:mb-14 space-y-3">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-500/20 text-amber-400 border border-amber-500/30 text-xs font-bold uppercase tracking-wider">
+          <i data-lucide="sparkles" class="w-4 h-4"></i> İZMİR'DE BİR İLK: VIP MOBİL SERVİS
+        </div>
+        <h2 class="font-heading font-black text-2xl sm:text-4xl lg:text-5xl text-white leading-tight">
+          Sanayiye Gitmeye Son! <br>
+          <span class="text-transparent bg-clip-text bg-gradient-to-r from-orange-400 to-amber-400">
+            Eve & Kapınıza Gelen Belgeli Tamir Ustası
+          </span>
+        </h2>
+        <p class="text-slate-300 text-sm sm:text-base lg:text-lg">
+          Aracınız evinizin otoparkında çalışmadı mı? Ya da iş yoğunluğundan sanayiye gidecek vaktiniz yok mu? 
+          <strong>Yetkili Servis tecrübeli Yusuf Musab Özdemir Usta</strong>, tüm ekipmanlarıyla kapınıza gelir; periyodik bakımınızı ve tamirinizi gözünüzün önünde yapar.
+        </p>
+      </div>
 
-      <div class="mermer-cta">
-        <h3>Mermerleriniz İlk Günkü Gibi Parlasın!</h3>
-        <p>Profesyonel ekipmanlar ve uzman kadromuzla mermer silim ve parlatma hizmeti sunuyoruz.</p>
-        <a href="iletisim.html" class="mermer-btn">Fiyat Teklifi Alın</a>
+      <!-- Main Showcase Grid -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center mb-12 sm:mb-16">
+        
+        <!-- Left: Real Photo with Badge (Fixed: NEVER overlaps on Mobile) -->
+        <div class="lg:col-span-6 relative mb-4 sm:mb-0">
+          <div class="relative rounded-3xl overflow-hidden border-2 border-amber-500/50 shadow-2xl group">
+            <img src="https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?auto=format&fit=crop&w=1200&q=85" 
+                 alt="İzmir Eve Gelen Oto Tamir Ustası Kapıda Periyodik Bakım ve Motor Onarımı - Yusuf Musab Özdemir" 
+                 title="İzmir Kapıda Periyodik Bakım ve Motor Tamiri - Belgeli Usta Yusuf Musab Özdemir" 
+                 class="w-full h-[320px] sm:h-[420px] object-cover group-hover:scale-105 transition duration-500">
+            <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/25 to-transparent"></div>
+            
+            <div class="absolute bottom-4 left-4 right-4 sm:bottom-6 sm:left-6 sm:right-6 text-white">
+              <div class="flex items-center gap-2 mb-1.5 sm:mb-2">
+                <span class="bg-amber-500 text-black font-extrabold text-[10px] sm:text-xs px-2.5 py-1 rounded">BELGELİ BAŞ MEKANİKER</span>
+                <span class="text-[11px] sm:text-xs text-amber-300 font-semibold">Yetkili Servis Kalitesi</span>
+              </div>
+              <h3 class="text-lg sm:text-2xl font-black leading-snug">Kapınızda & Gözünüzün Önünde Şeffaf Tamir</h3>
+              <p class="text-xs sm:text-sm text-slate-200 mt-1 font-medium">Evinizin önünde kahvenizi yudumlarken Yusuf Usta aracınızın periyodik bakımını ve arızasını gözünüzün önünde çözer.</p>
+            </div>
+          </div>
+
+          <!-- Floating Badge (Fixed for Mobile: Relative on Mobile, Absolute on SM+) -->
+          <div class="mt-3 sm:mt-0 sm:absolute sm:-bottom-6 sm:right-6 bg-slate-900 border-2 border-amber-500/80 p-3 sm:p-4 rounded-2xl shadow-xl flex items-center space-x-3">
+            <div class="w-10 h-10 sm:w-12 sm:h-12 rounded-xl bg-amber-500/20 text-amber-400 flex items-center justify-center font-black text-lg sm:text-xl flex-shrink-0">
+              %0
+            </div>
+            <div>
+              <div class="text-xs font-bold text-white">Sıfır Çekici Masrafı</div>
+              <div class="text-[11px] text-slate-400">Çekiciye para ödemeden kapıda çözüm</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: What Services Are Done at Home? -->
+        <div class="lg:col-span-6 space-y-4">
+          <h3 class="font-heading font-extrabold text-xl sm:text-2xl text-white">
+            Eve Gelen Yusuf Usta <span class="text-orange-400">Kapınızda Neler Yapar?</span>
+          </h3>
+          <p class="text-xs sm:text-sm text-slate-300">
+            Özel donanımlı mobil servis aracımızda yetkili servis arıza tespit cihazları, orijinal filtreler, kaliteli motor yağları ve profesyonel mekanik el aletleri mevcuttur.
+          </p>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2">
+            
+            <div class="p-3.5 sm:p-4 rounded-2xl bg-slate-900/80 border border-slate-800 hover:border-amber-500/40 transition">
+              <div class="w-8 h-8 sm:w-9 sm:h-9 rounded-xl bg-orange-500/20 text-orange-400 flex items-center justify-center mb-2">
+                <i data-lucide="droplet" class="w-4 h-4 sm:w-5 sm:h-5"></i>
+              </div>
+              <h4 class="font-bold text-white text-xs sm:text-sm">Yerinde Periyodik Bakım</h4>
+              <p class="text-[11px] sm:text-xs text-slate-400 mt-1">Motor yağı, yağ, hava, polen ve yakıt filtreleri değişimi. Orijinal garantili ürünler.</p>
+            </div>
+
+            <div class="p-3.5 sm:p-4 rounded-2xl bg-slate-900/80 border border-slate-800 hover:border-amber-500/40 transition">
+              <div class="w-8 h-8 sm:w-9 sm:h-9 rounded-xl bg-blue-500/20 text-blue-400 flex items-center justify-center mb-2">
+                <i data-lucide="cpu" class="w-4 h-4 sm:w-5 sm:h-5"></i>
+              </div>
+              <h4 class="font-bold text-white text-xs sm:text-sm">Bilgisayarlı Arıza Tespiti</h4>
+              <p class="text-[11px] sm:text-xs text-slate-400 mt-1">OBD cihazı ile motor arıza lambası söndürme, sensör ölçümleri ve live data analizi.</p>
+            </div>
+
+            <div class="p-3.5 sm:p-4 rounded-2xl bg-slate-900/80 border border-slate-800 hover:border-amber-500/40 transition">
+              <div class="w-8 h-8 sm:w-9 sm:h-9 rounded-xl bg-red-500/20 text-red-400 flex items-center justify-center mb-2">
+                <i data-lucide="disc" class="w-4 h-4 sm:w-5 sm:h-5"></i>
+              </div>
+              <h4 class="font-bold text-white text-xs sm:text-sm">Fren Balatası & Disk Değişimi</h4>
+              <p class="text-[11px] sm:text-xs text-slate-400 mt-1">Ön ve arka fren balatalarının yerinde sökülüp sıfır parçalarla montajı ve fren testi.</p>
+            </div>
+
+            <div class="p-3.5 sm:p-4 rounded-2xl bg-slate-900/80 border border-slate-800 hover:border-amber-500/40 transition">
+              <div class="w-8 h-8 sm:w-9 sm:h-9 rounded-xl bg-amber-500/20 text-amber-400 flex items-center justify-center mb-2">
+                <i data-lucide="zap" class="w-4 h-4 sm:w-5 sm:h-5"></i>
+              </div>
+              <h4 class="font-bold text-white text-xs sm:text-sm">Marş & Şarj Dinamosu Tamiri</h4>
+              <p class="text-[11px] sm:text-xs text-slate-400 mt-1">Marş basmayan, aküyü şarj etmeyen araçlarda yerinde kablo ve dinamo müdahalesi.</p>
+            </div>
+
+            <div class="p-3.5 sm:p-4 rounded-2xl bg-slate-900/80 border border-slate-800 hover:border-amber-500/40 transition">
+              <div class="w-8 h-8 sm:w-9 sm:h-9 rounded-xl bg-emerald-500/20 text-emerald-400 flex items-center justify-center mb-2">
+                <i data-lucide="battery" class="w-4 h-4 sm:w-5 sm:h-5"></i>
+              </div>
+              <h4 class="font-bold text-white text-xs sm:text-sm">Yerinde Sıfır Akü Montajı</h4>
+              <p class="text-[11px] sm:text-xs text-slate-400 mt-1">Test cihazıyla ölçüm, 2 yıl garantili sıfır akü temini ve eski akünün alınması.</p>
+            </div>
+
+            <div class="p-3.5 sm:p-4 rounded-2xl bg-slate-900/80 border border-slate-800 hover:border-amber-500/40 transition">
+              <div class="w-8 h-8 sm:w-9 sm:h-9 rounded-xl bg-purple-500/20 text-purple-400 flex items-center justify-center mb-2">
+                <i data-lucide="flame" class="w-4 h-4 sm:w-5 sm:h-5"></i>
+              </div>
+              <h4 class="font-bold text-white text-xs sm:text-sm">Buji & Ateşleme Bobini</h4>
+              <p class="text-[11px] sm:text-xs text-slate-400 mt-1">Tekeleyen, sarsıntılı çalışan araçlarda ateşleme sisteminin yerinde revizyonu.</p>
+            </div>
+
+          </div>
+
+          <!-- Call to Action Banner -->
+          <div class="pt-3 flex flex-col sm:flex-row items-center gap-3">
+            <a href="tel:05364290861" class="w-full sm:w-auto flex items-center justify-center gap-2 bg-gradient-to-r from-amber-500 to-orange-500 text-slate-950 font-black text-xs sm:text-sm py-3 sm:py-3.5 px-6 rounded-xl shadow-lg shadow-amber-500/20 hover:scale-105 transition">
+              <i data-lucide="phone-call" class="w-4 h-4"></i>
+              <span>Eve Usta Çağır: 0536 429 08 61</span>
+            </a>
+            <a href="https://wa.me/905364290861?text=Merhaba%20Yusuf%20Usta,%20kapıda%20aracıma%20bakım/tamir%20için%20bilgi%20almak%20istiyorum." target="_blank" class="w-full sm:w-auto flex items-center justify-center gap-2 bg-slate-800 hover:bg-slate-700 text-emerald-400 border border-emerald-500/30 font-bold text-xs sm:text-sm py-3 sm:py-3.5 px-6 rounded-xl transition">
+              <i data-lucide="message-circle" class="w-4 h-4"></i>
+              <span>WhatsApp'tan Yaz</span>
+            </a>
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- COMPARISON TABLE: Sanayi vs Eve Gelen Usta (Horizontal Scroll Safe for Mobile) -->
+      <div class="bg-slate-900/70 border border-slate-800 rounded-3xl p-4 sm:p-8 mt-8">
+        <h3 class="font-heading font-black text-lg sm:text-2xl text-white text-center mb-4 sm:mb-6">
+          Neden Eve Gelen Tamirci Tercih Edilmeli?
+        </h3>
+
+        <div class="overflow-x-auto -mx-2 px-2 sm:mx-0 sm:px-0">
+          <table class="w-full text-left text-xs sm:text-sm min-w-[500px]">
+            <thead>
+              <tr class="border-b border-slate-800 text-[11px] sm:text-xs uppercase tracking-wider text-slate-400">
+                <th class="py-3 px-3 sm:px-4">Kriter</th>
+                <th class="py-3 px-3 sm:px-4 text-red-400 bg-red-950/20 rounded-t-lg">Geleneksel Sanayi / Servis</th>
+                <th class="py-3 px-3 sm:px-4 text-emerald-400 bg-emerald-950/20 rounded-t-lg font-bold">Eve Gelen Yusuf Usta</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-slate-800/60 text-slate-300">
+              <tr>
+                <td class="py-3 px-3 sm:px-4 font-semibold text-white">Çekici Masrafı</td>
+                <td class="py-3 px-3 sm:px-4 text-red-300 bg-red-950/10">1.500 - 3.500 TL Çekici Ücreti Ödenir</td>
+                <td class="py-3 px-3 sm:px-4 text-emerald-300 bg-emerald-950/10 font-bold">0 TL (Usta kapınıza gelir)</td>
+              </tr>
+              <tr>
+                <td class="py-3 px-3 sm:px-4 font-semibold text-white">Zaman Kaybı</td>
+                <td class="py-3 px-3 sm:px-4 text-red-300 bg-red-950/10">Trafik, sanayi arayışı, günlerce sıra bekleme</td>
+                <td class="py-3 px-3 sm:px-4 text-emerald-300 bg-emerald-950/10 font-bold">Evinizde kahvenizi içerken 1 saatte biter</td>
+              </tr>
+              <tr>
+                <td class="py-3 px-3 sm:px-4 font-semibold text-white">İşçilik Şeffaflığı</td>
+                <td class="py-3 px-3 sm:px-4 text-red-300 bg-red-950/10">Aracın başında duramazsınız, ne yapıldığı belirsiz</td>
+                <td class="py-3 px-3 sm:px-4 text-emerald-300 bg-emerald-950/10 font-bold">%100 Gözünüzün önünde orijinal parçalar açılır</td>
+              </tr>
+              <tr>
+                <td class="py-3 px-3 sm:px-4 font-semibold text-white">Usta Yetkinliği</td>
+                <td class="py-3 px-3 sm:px-4 text-red-300 bg-red-950/10">Çırağa veya tecrübesiz personele bırakılabilir</td>
+                <td class="py-3 px-3 sm:px-4 text-emerald-300 bg-emerald-950/10 font-bold">Bizzat Yetkili Servis Belgeli Yusuf Usta ilgilenir</td>
+              </tr>
+              <tr>
+                <td class="py-3 px-3 sm:px-4 font-semibold text-white">Fiyatlandırma</td>
+                <td class="py-3 px-3 sm:px-4 text-red-300 bg-red-950/10">Sürpriz ek maliyetler çıkabilir</td>
+                <td class="py-3 px-3 sm:px-4 text-emerald-300 bg-emerald-950/10 font-bold">İşe başlamadan net fiyat konuşulur, onayınız alınır</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ================= MASTER PROFILE: YUSUF MUSAB ÖZDEMİR ================= -->
+  <section id="yusuf-usta" class="py-14 sm:py-20 lg:py-24 bg-[#0b0f19] relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="relative bg-gradient-to-br from-slate-900 via-slate-800/80 to-slate-900 border border-slate-700/80 rounded-3xl p-5 sm:p-10 lg:p-12 shadow-2xl overflow-hidden">
+        
+        <!-- Background graphics -->
+        <div class="absolute -right-24 -top-24 w-96 h-96 bg-orange-500/10 rounded-full blur-3xl pointer-events-none"></div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
+          
+          <!-- Master Photo with Credentials Badges (Fixed: Clean container, no outside badge overlap) -->
+          <div class="lg:col-span-5 relative mb-4 lg:mb-0">
+            <div class="relative mx-auto max-w-sm rounded-2xl overflow-hidden border-2 border-amber-500/60 shadow-2xl shadow-orange-500/20">
+              <img src="https://images.unsplash.com/photo-1578844251758-2f71da64c96f?auto=format&fit=crop&w=800&q=80" 
+                   alt="Yusuf Musab Özdemir Usta - İzmir Yetkili Servis Belgeli Baş Mekaniker ve Mobil Arıza Teşhis Uzmanı" 
+                   title="Yusuf Musab Özdemir - Mesleki Yeterlilik Belgeli Oto Tamir ve Yol Yardım Ustası" 
+                   class="w-full h-[380px] sm:h-[450px] object-cover object-top">
+              <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-transparent to-transparent"></div>
+              
+              <!-- Cleanly Positioned Experience Badge -->
+              <div class="absolute top-3 left-3 bg-gradient-to-r from-red-600 to-orange-600 text-white text-[11px] sm:text-xs font-black px-3 py-1 rounded-full shadow-lg border border-white/20">
+                15+ YIL TECRÜBE
+              </div>
+
+              <!-- Badge overlay -->
+              <div class="absolute bottom-4 left-3 right-3 sm:left-4 sm:right-4 bg-slate-900/90 backdrop-blur-md border border-amber-500/40 p-3 rounded-xl text-center">
+                <div class="text-amber-400 font-extrabold text-sm sm:text-base tracking-wide flex items-center justify-center gap-1.5">
+                  <i data-lucide="check-circle-2" class="w-4 h-4 sm:w-5 sm:h-5 text-emerald-400"></i>
+                  Yusuf Musab Özdemir
+                </div>
+                <div class="text-[11px] sm:text-xs text-slate-300 font-medium">Yetkili Servis Geçmişli Baş Usta</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Bio & Credentials Details -->
+          <div class="lg:col-span-7 space-y-5 sm:space-y-6">
+            
+            <div class="space-y-2">
+              <div class="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-amber-400 bg-amber-500/10 px-3 py-1 rounded-md border border-amber-500/20">
+                <i data-lucide="award" class="w-4 h-4"></i> UZMANLIK VE YETKİNLİK
+              </div>
+              <h2 class="font-heading font-black text-2xl sm:text-4xl text-white leading-tight">
+                Yetkili Servis Disiplini, <br class="hidden sm:inline">
+                <span class="text-transparent bg-clip-text bg-gradient-to-r from-orange-400 to-amber-400">
+                  Esnaf Samimiyeti & Şeffaf Ustalık
+                </span>
+              </h2>
+            </div>
+
+            <p class="text-slate-300 text-xs sm:text-base leading-relaxed">
+              Merhaba, ben <strong>Yusuf Musab Özdemir</strong>. Otomotiv sektöründe uzun yıllar yetkili servislerde (Audi, Volkswagen grubu, BMW, Mercedes ve modern binek/hafif ticari araçlar) baş mekaniker ve diagnostik uzmanı olarak görev yaptım.
+            </p>
+
+            <p class="text-slate-300 text-xs sm:text-base leading-relaxed">
+              Mesleki Yeterlilik Kurumu (MYK) onaylı usta belgem ve arıza tespit sertifikalarımla; İzmir'in neresinde olursanız olun aracınızın hem yolda kurtarılmasını hem de kapınızda yetkili servis titizliğinde onarılmasını sağlıyorum.
+            </p>
+
+            <!-- Certified Checklist -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 sm:gap-3 pt-2">
+              <div class="flex items-start space-x-2.5">
+                <i data-lucide="check" class="w-4 h-4 sm:w-5 sm:h-5 text-emerald-400 mt-0.5 flex-shrink-0"></i>
+                <span class="text-xs sm:text-sm text-slate-200"><strong>MYK Onaylı</strong> Otomotiv Mekanikeri Belgesi</span>
+              </div>
+              <div class="flex items-start space-x-2.5">
+                <i data-lucide="check" class="w-4 h-4 sm:w-5 sm:h-5 text-emerald-400 mt-0.5 flex-shrink-0"></i>
+                <span class="text-xs sm:text-sm text-slate-200">Yetkili Servis Diagnostik Cihazları</span>
+              </div>
+              <div class="flex items-start space-x-2.5">
+                <i data-lucide="check" class="w-4 h-4 sm:w-5 sm:h-5 text-emerald-400 mt-0.5 flex-shrink-0"></i>
+                <span class="text-xs sm:text-sm text-slate-200">Orijinal & Garantili Yedek Parça</span>
+              </div>
+              <div class="flex items-start space-x-2.5">
+                <i data-lucide="check" class="w-4 h-4 sm:w-5 sm:h-5 text-emerald-400 mt-0.5 flex-shrink-0"></i>
+                <span class="text-xs sm:text-sm text-slate-200">İş Teslimi Öncesi Birlikte Yol Testi</span>
+              </div>
+              <div class="flex items-start space-x-2.5">
+                <i data-lucide="check" class="w-4 h-4 sm:w-5 sm:h-5 text-emerald-400 mt-0.5 flex-shrink-0"></i>
+                <span class="text-xs sm:text-sm text-slate-200">Alman, Japon, Fransız Araç Uzmanlığı</span>
+              </div>
+              <div class="flex items-start space-x-2.5">
+                <i data-lucide="check" class="w-4 h-4 sm:w-5 sm:h-5 text-emerald-400 mt-0.5 flex-shrink-0"></i>
+                <span class="text-xs sm:text-sm text-slate-200">Şeffaf ve Önceden Belirlenen Fiyat</span>
+              </div>
+            </div>
+
+            <!-- Direct Contact Card -->
+            <div class="bg-slate-950/70 border border-slate-800 p-4 rounded-2xl flex flex-col sm:flex-row items-center justify-between gap-4 mt-4">
+              <div class="text-center sm:text-left">
+                <div class="text-xs text-slate-400">Doğrudan Yusuf Usta İle Görüşün:</div>
+                <div class="text-base sm:text-lg font-black text-amber-400 tracking-wider">0536 429 08 61</div>
+              </div>
+              <div class="flex items-center space-x-2 w-full sm:w-auto">
+                <a href="tel:05364290861" class="flex-1 sm:flex-none flex items-center justify-center gap-1.5 bg-orange-600 hover:bg-orange-500 text-white font-bold text-xs py-2.5 px-4 rounded-xl transition">
+                  <i data-lucide="phone-call" class="w-4 h-4"></i> Hemen Ara
+                </a>
+                <a href="https://wa.me/905364290861" target="_blank" class="flex-1 sm:flex-none flex items-center justify-center gap-1.5 bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-xs py-2.5 px-4 rounded-xl transition">
+                  <i data-lucide="message-circle" class="w-4 h-4"></i> WhatsApp
+                </a>
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ================= ALL SERVICES SECTION ================= -->
+  <section id="hizmetler" class="py-14 sm:py-20 lg:py-24 bg-[#0e1424] relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center max-w-3xl mx-auto mb-10 sm:mb-14 space-y-3">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-orange-500/20 text-orange-400 border border-orange-500/30 text-xs font-bold uppercase tracking-wider">
+          <i data-lucide="wrench" class="w-4 h-4"></i> EKSİKSİZ VE 7/24 YOL ÇÖZÜMLERİ
+        </div>
+        <h2 class="font-heading font-black text-2xl sm:text-4xl text-white">
+          İzmir Yol Yardım & Mobil Mekanik Hizmetlerimiz
+        </h2>
+        <p class="text-slate-400 text-xs sm:text-base">
+          Yolda kaldığınızda ya da evinizin önünde aracınız arızalandığında ihtiyacınız olan her türlü teknik destek için yanınızdayız.
+        </p>
+      </div>
+
+      <!-- Services 6-Grid with Search-Optimized Image Alt/Title Tags -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        
+        <!-- Service 1: 7/24 Oto Kurtarıcı & Çekici -->
+        <div class="glass-card rounded-2xl overflow-hidden border border-slate-800 flex flex-col group">
+          <div class="h-48 overflow-hidden relative">
+            <img src="https://images.unsplash.com/photo-1542282088-72c9c27ed0cd?auto=format&fit=crop&w=800&q=80" 
+                 alt="İzmir 7/24 Oto Kurtarıcı ve Hasarsız Çekici Hizmeti - Otoyol ve Çevre Yolu En Yakın Çekici 0536 429 08 61" 
+                 title="İzmir 7/24 Oto Kurtarma & Çekici - Yusuf Musab Özdemir" 
+                 class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+            <div class="absolute top-3 left-3 bg-red-600 text-white text-[11px] font-bold px-2.5 py-0.5 rounded-full">
+              7/24 Acil Çekici
+            </div>
+          </div>
+          <div class="p-5 sm:p-6 flex-1 flex flex-col justify-between space-y-4">
+            <div>
+              <h3 class="font-heading font-bold text-lg sm:text-xl text-white group-hover:text-orange-400 transition">
+                7/24 Oto Çekici & Kurtarma
+              </h3>
+              <p class="text-xs sm:text-sm text-slate-300 mt-2 leading-relaxed">
+                Kayar kasa ve ahtapot vinçli son model araçlarımızla hasarsız çekici hizmeti. Kazalı, yürümeyen, şanzıman kilitli binek ve hafif ticari araçlar güvenle taşınır.
+              </p>
+            </div>
+            <div class="pt-2 border-t border-slate-800 flex items-center justify-between">
+              <span class="text-xs text-amber-400 font-semibold">İzmir ve Çevre Yolu</span>
+              <a href="tel:05364290861" class="text-xs font-bold bg-orange-500 hover:bg-orange-600 text-white px-3 py-1.5 rounded-lg transition">Çekici Çağır</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Service 2: Eve Gelen Mobil Periyodik Bakım -->
+        <div class="glass-card rounded-2xl overflow-hidden border border-amber-500/40 flex flex-col group relative">
+          <div class="absolute top-3 right-3 z-10 bg-amber-500 text-black text-[10px] font-extrabold px-2.5 py-1 rounded-full uppercase tracking-wider shadow">
+            ÖZEL HİZMET
+          </div>
+          <div class="h-48 overflow-hidden relative">
+            <img src="https://images.unsplash.com/photo-1508974239320-0a029497e820?auto=format&fit=crop&w=800&q=80" 
+                 alt="İzmir Kapıda Periyodik Bakım Yağ ve Filtre Değişimi - Eve Gelen Tamir Ustası Yusuf Musab Özdemir" 
+                 title="İzmir Yerinde Periyodik Bakım ve Sıvı Kontrolleri" 
+                 class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+            <div class="absolute top-3 left-3 bg-amber-600 text-white text-[11px] font-bold px-2.5 py-0.5 rounded-full">
+              Kapıda Bakım
+            </div>
+          </div>
+          <div class="p-5 sm:p-6 flex-1 flex flex-col justify-between space-y-4">
+            <div>
+              <h3 class="font-heading font-bold text-lg sm:text-xl text-white group-hover:text-amber-400 transition">
+                Eve Gelen Periyodik Bakım
+              </h3>
+              <p class="text-xs sm:text-sm text-slate-300 mt-2 leading-relaxed">
+                Yusuf Musab Usta kapınıza gelir. Motor yağı değişimi, yağ, hava, polen ve yakıt filtreleri değişimi, tüm sıvı kontrolleri gözünüzün önünde yapılır.
+              </p>
+            </div>
+            <div class="pt-2 border-t border-slate-800 flex items-center justify-between">
+              <span class="text-xs text-amber-400 font-semibold">Yetkili Servis Kalitesi</span>
+              <a href="#eve-gelen-tamirci" class="text-xs font-bold bg-amber-500 hover:bg-amber-600 text-black px-3 py-1.5 rounded-lg transition">Randevu Al</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Service 3: Bilgisayarlı Arıza Tespiti & Diagnostik -->
+        <div class="glass-card rounded-2xl overflow-hidden border border-slate-800 flex flex-col group">
+          <div class="h-48 overflow-hidden relative">
+            <img src="https://images.unsplash.com/photo-1563720223185-11003d516935?auto=format&fit=crop&w=800&q=80" 
+                 alt="İzmir Bilgisayarlı OBD Arıza Tespiti ve Motor Arıza Lambası Söndürme - Mobil Teşhis Cihazı" 
+                 title="İzmir Yerinde Bilgisayarlı Arıza Tespiti & Diagnostik" 
+                 class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+            <div class="absolute top-3 left-3 bg-blue-600 text-white text-[11px] font-bold px-2.5 py-0.5 rounded-full">
+              Diagnostik OBD
+            </div>
+          </div>
+          <div class="p-5 sm:p-6 flex-1 flex flex-col justify-between space-y-4">
+            <div>
+              <h3 class="font-heading font-bold text-lg sm:text-xl text-white group-hover:text-orange-400 transition">
+                Bilgisayarlı Arıza Tespiti
+              </h3>
+              <p class="text-xs sm:text-sm text-slate-300 mt-2 leading-relaxed">
+                Motor arıza lambası söndürme, beyin okuma, turbo, enjektör, ABS/ESP hata kodlarının lisanslı cihazlarla okunması ve nokta atışı tespit.
+              </p>
+            </div>
+            <div class="pt-2 border-t border-slate-800 flex items-center justify-between">
+              <span class="text-xs text-slate-400">Tüm Marka & Modeller</span>
+              <a href="tel:05364290861" class="text-xs font-bold bg-slate-800 hover:bg-slate-700 text-orange-400 border border-orange-500/30 px-3 py-1.5 rounded-lg transition">Arıza Sorgula</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Service 4: Akü Takviye & Sıfır Akü Değişimi -->
+        <div class="glass-card rounded-2xl overflow-hidden border border-slate-800 flex flex-col group">
+          <div class="h-48 overflow-hidden relative">
+            <img src="https://images.unsplash.com/photo-1617814076367-b759c7d7e738?auto=format&fit=crop&w=800&q=80" 
+                 alt="İzmir 7/24 Akü Takviye ve Yerinde Sıfır Akü Değişimi - Bornova Karşıyaka Çiğli Konak Buca" 
+                 title="İzmir 7/24 Akü Takviye & Sıfır Akü Montajı - 0536 429 08 61" 
+                 class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+            <div class="absolute top-3 left-3 bg-emerald-600 text-white text-[11px] font-bold px-2.5 py-0.5 rounded-full">
+              Akü Servisi
+            </div>
+          </div>
+          <div class="p-5 sm:p-6 flex-1 flex flex-col justify-between space-y-4">
+            <div>
+              <h3 class="font-heading font-bold text-lg sm:text-xl text-white group-hover:text-orange-400 transition">
+                Akü Takviye & Yerinde Montaj
+              </h3>
+              <p class="text-xs sm:text-sm text-slate-300 mt-2 leading-relaxed">
+                Akü bitmesi durumunda profesyonel booster takviye cihazı ile anında çalıştırma. İhtiyaç halinde garantili Varta, Mutlu, İnci akü yerinde montaj.
+              </p>
+            </div>
+            <div class="pt-2 border-t border-slate-800 flex items-center justify-between">
+              <span class="text-xs text-slate-400">12V / 24V Desteği</span>
+              <a href="tel:05364290861" class="text-xs font-bold bg-orange-500 hover:bg-orange-600 text-white px-3 py-1.5 rounded-lg transition">Akü İste</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Service 5: Yerinde Lastik Yol Yardım & Stepne -->
+        <div class="glass-card rounded-2xl overflow-hidden border border-slate-800 flex flex-col group">
+          <div class="h-48 overflow-hidden relative">
+            <img src="https://images.unsplash.com/photo-1625047509168-a7026f36de04?auto=format&fit=crop&w=800&q=80" 
+                 alt="İzmir Yerinde Mobil Lastikçi ve Kapıda Fren Balatası Disk Değişimi - Yusuf Musab Usta" 
+                 title="İzmir Mobil Lastik Tamiri & Fren Balatası Değişimi" 
+                 class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+            <div class="absolute top-3 left-3 bg-purple-600 text-white text-[11px] font-bold px-2.5 py-0.5 rounded-full">
+              Mobil Lastik & Fren
+            </div>
+          </div>
+          <div class="p-5 sm:p-6 flex-1 flex flex-col justify-between space-y-4">
+            <div>
+              <h3 class="font-heading font-bold text-lg sm:text-xl text-white group-hover:text-orange-400 transition">
+                Lastik Yol Yardım & Fren Tamiri
+              </h3>
+              <p class="text-xs sm:text-sm text-slate-300 mt-2 leading-relaxed">
+                Patlayan lastik tamiri, yerinde fitil atma, stepne değişimi, hava takviyesi ve kapınızda ön/arka fren balata ve disk değişimi.
+              </p>
+            </div>
+            <div class="pt-2 border-t border-slate-800 flex items-center justify-between">
+              <span class="text-xs text-slate-400">Yerinde Montaj</span>
+              <a href="tel:05364290861" class="text-xs font-bold bg-slate-800 hover:bg-slate-700 text-orange-400 border border-orange-500/30 px-3 py-1.5 rounded-lg transition">Lastikçi Çağır</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Service 6: Yakıt & Çilingir & Genel Mekanik -->
+        <div class="glass-card rounded-2xl overflow-hidden border border-slate-800 flex flex-col group">
+          <div class="h-48 overflow-hidden relative">
+            <img src="https://images.unsplash.com/photo-1613214149922-f1809c99b414?auto=format&fit=crop&w=800&q=80" 
+                 alt="İzmir Yolda Kalan Araca Yakıt Takviyesi Oto Çilingir ve Acil Mekanik Destek" 
+                 title="İzmir 7/24 Acil Yol Yardım ve Mekanik Müdahale" 
+                 class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+            <div class="absolute top-3 left-3 bg-yellow-600 text-white text-[11px] font-bold px-2.5 py-0.5 rounded-full">
+              Acil Destek
+            </div>
+          </div>
+          <div class="p-5 sm:p-6 flex-1 flex flex-col justify-between space-y-4">
+            <div>
+              <h3 class="font-heading font-bold text-lg sm:text-xl text-white group-hover:text-orange-400 transition">
+                Yakıt İkmali, Çilingir & Mekanik
+              </h3>
+              <p class="text-xs sm:text-sm text-slate-300 mt-2 leading-relaxed">
+                Yolda benzin/dizel bitmesi halinde bidonla yakıt getirme, kilitli kalan araç kapılarını hasarsız açma, kopan kayış ve su hortumu tamiri.
+              </p>
+            </div>
+            <div class="pt-2 border-t border-slate-800 flex items-center justify-between">
+              <span class="text-xs text-slate-400">Zararsız Açım</span>
+              <a href="tel:05364290861" class="text-xs font-bold bg-orange-500 hover:bg-orange-600 text-white px-3 py-1.5 rounded-lg transition">Acil Ulaş</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ================= INTERACTIVE REQUEST & PRICE ESTIMATOR ROBOT ================= -->
+  <section id="talep-robotu" class="py-14 sm:py-20 lg:py-24 bg-gradient-to-b from-[#0e1424] via-[#0b0f19] to-[#0e1424] relative">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center space-y-3 mb-8 sm:mb-10">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/20 text-emerald-400 border border-emerald-500/30 text-xs font-bold uppercase tracking-wider">
+          <i data-lucide="zap" class="w-4 h-4"></i> ANINDA TEKLİF & HIZLI İLETİŞİM
+        </div>
+        <h2 class="font-heading font-black text-2xl sm:text-4xl text-white">
+          Akıllı Yol Yardım & Eve Usta Çağırma Robotu
+        </h2>
+        <p class="text-slate-300 text-xs sm:text-base">
+          Hizmet türünü ve ilçenizi seçin; Yusuf Musab Usta'ya doğrudan detaylı WhatsApp mesajı gönderin veya hemen arayın!
+        </p>
+      </div>
+
+      <!-- Interactive Form Card -->
+      <div class="bg-slate-900 border border-slate-800 rounded-3xl p-5 sm:p-10 shadow-2xl relative">
+        <form id="smartRequestForm" class="space-y-5 sm:space-y-6">
+          
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-6">
+            
+            <!-- Service Selection -->
+            <div>
+              <label for="serviceTypeSelect" class="block text-xs font-bold text-slate-300 uppercase tracking-wider mb-2">
+                Hangi Hizmete İhtiyacınız Var? *
+              </label>
+              <select id="serviceTypeSelect" class="form-input w-full p-3 sm:p-3.5 rounded-xl text-xs sm:text-sm bg-slate-800 border-slate-700 font-medium cursor-pointer">
+                <option value="Eve Gelen Tamirci & Periyodik Bakım">🏠 Eve / Kapıya Gelen Tamir Ustası & Bakım (Özel)</option>
+                <option value="Acil Çekici / Oto Kurtarma">🚨 Acil Oto Çekici & Kurtarıcı (Yolda Kaldım)</option>
+                <option value="Akü Takviye & Sıfır Akü Değişimi">🔋 Akü Takviye / Akü Bitti / Yeni Akü</option>
+                <option value="Mobil Lastik Yol Yardım">🚗 Lastik Patladı / Stepne Değişimi</option>
+                <option value="Bilgisayarlı OBD Arıza Tespiti">💻 Bilgisayarlı Arıza Tespiti (Arıza Lambası)</option>
+                <option value="Fren Balatası & Disk Değişimi">🛑 Fren Balatası / Disk Değişimi (Kapıda)</option>
+                <option value="Marş / Şarj Dinamosu Tamiri">⚡ Marş Basmıyor / Dinamo Arızası</option>
+                <option value="Yakıt Desteği / Çilingir">🔑 Yakıt Bitti / Kapı Kilitli Kaldı</option>
+                <option value="Diğer Genel Arıza">🔧 Diğer Motor & Mekanik Arıza</option>
+              </select>
+            </div>
+
+            <!-- District Selection -->
+            <div>
+              <label for="districtSelect" class="block text-xs font-bold text-slate-300 uppercase tracking-wider mb-2">
+                Bulunduğunuz İlçe / Bölge *
+              </label>
+              <select id="districtSelect" class="form-input w-full p-3 sm:p-3.5 rounded-xl text-xs sm:text-sm bg-slate-800 border-slate-700 font-medium cursor-pointer">
+                <option value="">İlçe Seçiniz...</option>
+                <option value="bornova">Bornova</option>
+                <option value="karsiyaka">Karşıyaka</option>
+                <option value="cigli">Çiğli</option>
+                <option value="bayrakli">Bayraklı</option>
+                <option value="konak">Konak (Alsancak / Çankaya)</option>
+                <option value="buca">Buca</option>
+                <option value="karabaglar">Karabağlar</option>
+                <option value="gaziemir">Gaziemir / ADB Havalimanı</option>
+                <option value="balcova">Balçova</option>
+                <option value="narlidere">Narlıdere</option>
+                <option value="guzelbahce">Güzelbahçe</option>
+                <option value="urla">Urla</option>
+                <option value="cesme">Çeşme / Alaçatı (Otoyol)</option>
+                <option value="menemen">Menemen</option>
+                <option value="aliaga">Aliağa</option>
+                <option value="torbali">Torbalı</option>
+                <option value="menderes">Menderes</option>
+                <option value="kemalpasa">Kemalpaşa</option>
+                <option value="seferihisar">Seferihisar</option>
+                <option value="diger">Diğer Çevre Yolu / Köy</option>
+              </select>
+            </div>
+
+          </div>
+
+          <!-- Dynamic Estimated Arrival Badge -->
+          <div id="estimatedTimeBadge" class="hidden bg-emerald-950/40 border border-emerald-500/40 p-3 sm:p-3.5 rounded-xl flex items-center justify-between transition-all">
+            <div class="flex items-center space-x-2 text-xs sm:text-sm text-emerald-300 font-bold">
+              <i data-lucide="navigation" class="w-4 h-4 text-emerald-400"></i>
+              <span>Tahmini Ekiplerimizin Ulaşım Süresi:</span>
+            </div>
+            <span id="estimatedTimeVal" class="text-xs sm:text-sm font-black text-emerald-400 bg-emerald-500/20 px-2.5 sm:px-3 py-1 rounded-md">15 - 25 Dk</span>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-6">
+            
+            <!-- Car Brand/Model -->
+            <div>
+              <label for="carBrandInput" class="block text-xs font-bold text-slate-300 uppercase tracking-wider mb-2">
+                Araç Marka & Model (Örn: Renault Megane, VW Golf)
+              </label>
+              <input type="text" id="carBrandInput" placeholder="Örn: 2018 Ford Focus Dizel" class="form-input w-full p-3 sm:p-3.5 rounded-xl text-xs sm:text-sm bg-slate-800 border-slate-700">
+            </div>
+
+            <!-- Phone Number -->
+            <div>
+              <label for="userPhoneInput" class="block text-xs font-bold text-slate-300 uppercase tracking-wider mb-2">
+                Telefon Numaranız
+              </label>
+              <input type="tel" id="userPhoneInput" placeholder="05XX XXX XX XX" class="form-input w-full p-3 sm:p-3.5 rounded-xl text-xs sm:text-sm bg-slate-800 border-slate-700">
+            </div>
+
+          </div>
+
+          <!-- Notes -->
+          <div>
+            <label for="userNotesInput" class="block text-xs font-bold text-slate-300 uppercase tracking-wider mb-2">
+              Arıza Belirtisi / Adres veya Konum Detayı
+            </label>
+            <textarea id="userNotesInput" rows="2" placeholder="Örn: Evimin otoparkında akü basmıyor, ya da Çeşme otobanında hararet yükseldi sağa çektim..." class="form-input w-full p-3 rounded-xl text-xs sm:text-sm bg-slate-800 border-slate-700"></textarea>
+          </div>
+
+          <!-- Buttons -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 sm:gap-4 pt-2">
+            <button type="submit" class="flex items-center justify-center gap-2 bg-emerald-600 hover:bg-emerald-500 text-white font-extrabold text-sm sm:text-base py-3.5 sm:py-4 px-5 sm:px-6 rounded-2xl shadow-xl shadow-emerald-700/25 transition">
+              <i data-lucide="message-square" class="w-5 h-5"></i>
+              <span>WhatsApp ile Yusuf Usta'ya Gönder</span>
+            </button>
+
+            <a href="tel:05364290861" class="flex items-center justify-center gap-2 bg-gradient-to-r from-orange-500 to-amber-500 hover:from-orange-600 hover:to-amber-600 text-white font-extrabold text-sm sm:text-base py-3.5 sm:py-4 px-5 sm:px-6 rounded-2xl shadow-xl shadow-orange-500/25 transition">
+              <i data-lucide="phone-call" class="w-5 h-5"></i>
+              <span>Doğrudan Ara (0536 429 08 61)</span>
+            </a>
+          </div>
+
+          <div class="text-center text-[11px] sm:text-xs text-slate-400">
+            🔒 Bilgileriniz yalnızca yol yardım ve usta talebiniz için kullanılır. 7/24 Yusuf Musab Özdemir güvencesindedir.
+          </div>
+
+        </form>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ================= REAL PHOTO GALLERY ================= -->
+  <section id="galeri" class="py-14 sm:py-20 lg:py-24 bg-[#0b0f19] relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center max-w-3xl mx-auto mb-8 sm:mb-10 space-y-3">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-orange-500/20 text-orange-400 border border-orange-500/30 text-xs font-bold uppercase tracking-wider">
+          <i data-lucide="camera" class="w-4 h-4"></i> SAHADAN GERÇEK KARELER
+        </div>
+        <h2 class="font-heading font-black text-2xl sm:text-4xl text-white">
+          Çalışmalarımız ve Operasyon Galerisi
+        </h2>
+        <p class="text-slate-300 text-xs sm:text-base">
+          Yusuf Usta'nın gerçekleştirdiği kapıda motor bakımları, bilgisayarlı arıza teşhisleri, çekici operasyonları ve akü/lastik müdahaleleri.
+        </p>
+
+        <!-- Filter Buttons -->
+        <div class="flex flex-wrap justify-center gap-2 pt-3 sm:pt-4">
+          <button class="gallery-filter-btn px-3 sm:px-4 py-1.5 sm:py-2 rounded-xl text-xs sm:text-sm font-bold bg-orange-500 text-white transition" data-filter="all">Tümü</button>
+          <button class="gallery-filter-btn px-3 sm:px-4 py-1.5 sm:py-2 rounded-xl text-xs sm:text-sm font-bold bg-slate-800 text-slate-300 hover:bg-slate-700 transition" data-filter="bakim">Eve Gelen Usta & Bakım</button>
+          <button class="gallery-filter-btn px-3 sm:px-4 py-1.5 sm:py-2 rounded-xl text-xs sm:text-sm font-bold bg-slate-800 text-slate-300 hover:bg-slate-700 transition" data-filter="cekici">Çekici & Kurtarma</button>
+          <button class="gallery-filter-btn px-3 sm:px-4 py-1.5 sm:py-2 rounded-xl text-xs sm:text-sm font-bold bg-slate-800 text-slate-300 hover:bg-slate-700 transition" data-filter="aku-lastik">Akü & Lastik</button>
+          <button class="gallery-filter-btn px-3 sm:px-4 py-1.5 sm:py-2 rounded-xl text-xs sm:text-sm font-bold bg-slate-800 text-slate-300 hover:bg-slate-700 transition" data-filter="ariza">Bilgisayarlı Arıza</button>
+        </div>
+      </div>
+
+      <!-- Photo Grid with Google SEO Alt & Title Tags -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6">
+        
+        <!-- Photo 1: Eve Gelen Usta Motor -->
+        <div class="gallery-card gallery-item bg-slate-900 border border-slate-800 rounded-2xl group cursor-pointer open-lightbox" data-category="bakim" data-img="https://images.unsplash.com/photo-1578844251758-2f71da64c96f?auto=format&fit=crop&w=1200&q=85" data-caption="Yetkili Servis Belgeli Usta - Yusuf Musab Özdemir">
+          <div class="h-60 sm:h-64 overflow-hidden relative">
+            <img src="https://images.unsplash.com/photo-1578844251758-2f71da64c96f?auto=format&fit=crop&w=800&q=80" 
+                 alt="İzmir Yetkili Servis Belgeli Tamirci ve Baş Mekaniker - Yusuf Musab Özdemir" 
+                 title="İzmir Belgeli Usta - Yusuf Musab Özdemir" 
+                 class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+            <div class="gallery-overlay absolute inset-0 opacity-0 group-hover:opacity-100 flex items-end p-4 transition duration-300">
+              <div class="text-white">
+                <span class="text-[10px] font-bold uppercase bg-amber-500 text-black px-2 py-0.5 rounded">Belgeli Usta</span>
+                <p class="font-bold text-xs sm:text-sm mt-1">Yusuf Musab Özdemir • 15+ Yıl Tecrübe</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Photo 2: Fren ve Balata -->
+        <div class="gallery-card gallery-item bg-slate-900 border border-slate-800 rounded-2xl group cursor-pointer open-lightbox" data-category="aku-lastik" data-img="https://images.unsplash.com/photo-1625047509168-a7026f36de04?auto=format&fit=crop&w=1200&q=80" data-caption="Yerinde Fren Diski ve Balata Yenileme">
+          <div class="h-60 sm:h-64 overflow-hidden relative">
+            <img src="https://images.unsplash.com/photo-1625047509168-a7026f36de04?auto=format&fit=crop&w=800&q=80" 
+                 alt="İzmir Kapıda Ön Arka Fren Balatası ve Disk Yenileme Servisi" 
+                 title="İzmir Yerinde Fren Balatası ve Disk Değişimi" 
+                 class="w-full h-full object-cover">
+            <div class="gallery-overlay absolute inset-0 opacity-0 group-hover:opacity-100 flex items-end p-4 transition duration-300">
+              <div class="text-white">
+                <span class="text-[10px] font-bold uppercase bg-red-600 text-white px-2 py-0.5 rounded">Fren Servisi</span>
+                <p class="font-bold text-xs sm:text-sm mt-1">Yerinde Disk & Balata Değişimi</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Photo 3: Akü Takviye -->
+        <div class="gallery-card gallery-item bg-slate-900 border border-slate-800 rounded-2xl group cursor-pointer open-lightbox" data-category="aku-lastik" data-img="https://images.unsplash.com/photo-1617814076367-b759c7d7e738?auto=format&fit=crop&w=1200&q=80" data-caption="Profesyonel 12V/24V Booster ile Akü Takviyesi">
+          <div class="h-60 sm:h-64 overflow-hidden relative">
+            <img src="https://images.unsplash.com/photo-1617814076367-b759c7d7e738?auto=format&fit=crop&w=800&q=80" 
+                 alt="İzmir Profesyonel 12V 24V Booster Akü Takviye Hizmeti" 
+                 title="İzmir Akü Takviye ve Şarj Kontrolü" 
+                 class="w-full h-full object-cover">
+            <div class="gallery-overlay absolute inset-0 opacity-0 group-hover:opacity-100 flex items-end p-4 transition duration-300">
+              <div class="text-white">
+                <span class="text-[10px] font-bold uppercase bg-emerald-600 text-white px-2 py-0.5 rounded">Akü Takviye</span>
+                <p class="font-bold text-xs sm:text-sm mt-1">Yolda Kalan Araca Akü Desteği</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Photo 4: Bilgisayarlı OBD Teşhis -->
+        <div class="gallery-card gallery-item bg-slate-900 border border-slate-800 rounded-2xl group cursor-pointer open-lightbox" data-category="ariza" data-img="https://images.unsplash.com/photo-1563720223185-11003d516935?auto=format&fit=crop&w=1200&q=80" data-caption="Lisanslı OBD Arıza Tespit Cihazı ile Teşhis">
+          <div class="h-60 sm:h-64 overflow-hidden relative">
+            <img src="https://images.unsplash.com/photo-1563720223185-11003d516935?auto=format&fit=crop&w=800&q=80" 
+                 alt="İzmir Lisanslı Diagnostik Cihazı ile Yerinde Arıza Tespiti ve Hata Silme" 
+                 title="İzmir Lisanslı OBD Arıza Tespit Cihazı" 
+                 class="w-full h-full object-cover">
+            <div class="gallery-overlay absolute inset-0 opacity-0 group-hover:opacity-100 flex items-end p-4 transition duration-300">
+              <div class="text-white">
+                <span class="text-[10px] font-bold uppercase bg-blue-600 text-white px-2 py-0.5 rounded">Diagnostik</span>
+                <p class="font-bold text-xs sm:text-sm mt-1">Motor Beyni Hata Analizi & Silme</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Photo 5: Çekici & Kurtarma -->
+        <div class="gallery-card gallery-item bg-slate-900 border border-slate-800 rounded-2xl group cursor-pointer open-lightbox" data-category="cekici" data-img="https://images.unsplash.com/photo-1730514785075-b065c757b653?auto=format&fit=crop&w=1200&q=85" data-caption="İzmir 7/24 Gerçek Kayar Kasa Oto Çekici ve Kurtarma Operasyonu">
+          <div class="h-60 sm:h-64 overflow-hidden relative">
+            <img src="https://images.unsplash.com/photo-1730514785075-b065c757b653?auto=format&fit=crop&w=800&q=80" 
+                 alt="İzmir Çeşme Aydın Otoyolu 7/24 Acil Araç Kurtarma ve Çekici Operasyonu" 
+                 title="İzmir Otoyol Acil Oto Çekici" 
+                 class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+            <div class="gallery-overlay absolute inset-0 opacity-0 group-hover:opacity-100 flex items-end p-4 transition duration-300">
+              <div class="text-white">
+                <span class="text-[10px] font-bold uppercase bg-orange-600 text-white px-2 py-0.5 rounded">Oto Kurtarma</span>
+                <p class="font-bold text-xs sm:text-sm mt-1">7/24 Kayar Kasa Oto Çekici</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Photo 6: Mekanik Parça Yenileme -->
+        <div class="gallery-card gallery-item bg-slate-900 border border-slate-800 rounded-2xl group cursor-pointer open-lightbox" data-category="bakim" data-img="https://images.unsplash.com/photo-1487754180451-c456f719a1fc?auto=format&fit=crop&w=1200&q=80" data-caption="Yusuf Musab Usta Orijinal Parça Montajı">
+          <div class="h-60 sm:h-64 overflow-hidden relative">
+            <img src="https://images.unsplash.com/photo-1487754180451-c456f719a1fc?auto=format&fit=crop&w=800&q=80" 
+                 alt="İzmir Yetkili Servis Kalitesinde Orijinal Yedek Parça Montajı ve Motor Bakımı" 
+                 title="İzmir Orijinal Yedek Parça Garantili İşçilik" 
+                 class="w-full h-full object-cover">
+            <div class="gallery-overlay absolute inset-0 opacity-0 group-hover:opacity-100 flex items-end p-4 transition duration-300">
+              <div class="text-white">
+                <span class="text-[10px] font-bold uppercase bg-amber-500 text-black px-2 py-0.5 rounded">Yetkili Servis</span>
+                <p class="font-bold text-xs sm:text-sm mt-1">Garantili ve Hassas İşçilik</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ================= IZMIR DISTRICTS / COVERAGE ================= -->
+  <section id="bolgeler" class="py-14 sm:py-20 lg:py-24 bg-[#0e1424] relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center max-w-3xl mx-auto mb-10 sm:mb-14 space-y-3">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-blue-500/20 text-blue-400 border border-blue-500/30 text-xs font-bold uppercase tracking-wider">
+          <i data-lucide="map" class="w-4 h-4"></i> TÜM İZMİR & OTOYOLLAR
+        </div>
+        <h2 class="font-heading font-black text-2xl sm:text-4xl text-white">
+          İzmir'in 30 İlçesine ve Otobanlara 7/24 Ulaşıyoruz
+        </h2>
+        <p class="text-slate-300 text-xs sm:text-base">
+          Nöbetçi çekici araçlarımız ve mobil servis donanımlı usta araçlarımızla İzmir'in her köşesine ortalama 20-30 dakikada varıyoruz.
+        </p>
+      </div>
+
+      <!-- District Grid with Times -->
+      <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-2.5 sm:gap-3">
+        
+        <div class="bg-slate-900 border border-slate-800 p-3 sm:p-3.5 rounded-xl text-center hover:border-orange-500 transition">
+          <div class="text-xs sm:text-sm font-bold text-white">Bornova</div>
+          <div class="text-[10px] sm:text-[11px] text-amber-400 font-semibold mt-1">~15-20 Dakika</div>
+        </div>
+
+        <div class="bg-slate-900 border border-slate-800 p-3 sm:p-3.5 rounded-xl text-center hover:border-orange-500 transition">
+          <div class="text-xs sm:text-sm font-bold text-white">Karşıyaka</div>
+          <div class="text-[10px] sm:text-[11px] text-amber-400 font-semibold mt-1">~15-20 Dakika</div>
+        </div>
+
+        <div class="bg-slate-900 border border-slate-800 p-3 sm:p-3.5 rounded-xl text-center hover:border-orange-500 transition">
+          <div class="text-xs sm:text-sm font-bold text-white">Çiğli</div>
+          <div class="text-[10px] sm:text-[11px] text-amber-400 font-semibold mt-1">~15-25 Dakika</div>
+        </div>
+
+        <div class="bg-slate-900 border border-slate-800 p-3 sm:p-3.5 rounded-xl text-center hover:border-orange-500 transition">
+          <div class="text-xs sm:text-sm font-bold text-white">Bayraklı</div>
+          <div class="text-[10px] sm:text-[11px] text-amber-400 font-semibold mt-1">~15-20 Dakika</div>
+        </div>
+
+        <div class="bg-slate-900 border border-slate-800 p-3 sm:p-3.5 rounded-xl text-center hover:border-orange-500 transition">
+          <div class="text-xs sm:text-sm font-bold text-white">Konak / Alsancak</div>
+          <div class="text-[10px] sm:text-[11px] text-amber-400 font-semibold mt-1">~15-25 Dakika</div>
+        </div>
+
+        <div class="bg-slate-900 border border-slate-800 p-3 sm:p-3.5 rounded-xl text-center hover:border-orange-500 transition">
+          <div class="text-xs sm:text-sm font-bold text-white">Buca</div>
+          <div class="text-[10px] sm:text-[11px] text-amber-400 font-semibold mt-1">~20-25 Dakika</div>
+        </div>
+
+        <div class="bg-slate-900 border border-slate-800 p-3 sm:p-3.5 rounded-xl text-center hover:border-orange-500 transition">
+          <div class="text-xs sm:text-sm font-bold text-white">Karabağlar</div>
+          <div class="text-[10px] sm:text-[11px] text-amber-400 font-semibold mt-1">~20-25 Dakika</div>
+        </div>
+
+        <div class="bg-slate-900 border border-slate-800 p-3 sm:p-3.5 rounded-xl text-center hover:border-orange-500 transition">
+          <div class="text-xs sm:text-sm font-bold text-white">Gaziemir / ADB</div>
+          <div class="text-[10px] sm:text-[11px] text-amber-400 font-semibold mt-1">~20-25 Dakika</div>
+        </div>
+
+        <div class="bg-slate-900 border border-slate-800 p-3 sm:p-3.5 rounded-xl text-center hover:border-orange-500 transition">
+          <div class="text-xs sm:text-sm font-bold text-white">Balçova</div>
+          <div class="text-[10px] sm:text-[11px] text-amber-400 font-semibold mt-1">~20-25 Dakika</div>
+        </div>
+
+        <div class="bg-slate-900 border border-slate-800 p-3 sm:p-3.5 rounded-xl text-center hover:border-orange-500 transition">
+          <div class="text-xs sm:text-sm font-bold text-white">Narlıdere</div>
+          <div class="text-[10px] sm:text-[11px] text-amber-400 font-semibold mt-1">~20-25 Dakika</div>
+        </div>
+
+        <div class="bg-slate-900 border border-slate-800 p-3 sm:p-3.5 rounded-xl text-center hover:border-orange-500 transition">
+          <div class="text-xs sm:text-sm font-bold text-white">Güzelbahçe</div>
+          <div class="text-[10px] sm:text-[11px] text-amber-400 font-semibold mt-1">~25-30 Dakika</div>
+        </div>
+
+        <div class="bg-slate-900 border border-slate-800 p-3 sm:p-3.5 rounded-xl text-center hover:border-orange-500 transition">
+          <div class="text-xs sm:text-sm font-bold text-white">Urla</div>
+          <div class="text-[10px] sm:text-[11px] text-amber-400 font-semibold mt-1">~30-35 Dakika</div>
+        </div>
+
+        <div class="bg-slate-900 border border-slate-800 p-3 sm:p-3.5 rounded-xl text-center hover:border-orange-500 transition">
+          <div class="text-xs sm:text-sm font-bold text-white">Çeşme / Alaçatı</div>
+          <div class="text-[10px] sm:text-[11px] text-amber-400 font-semibold mt-1">~35-45 Dakika</div>
+        </div>
+
+        <div class="bg-slate-900 border border-slate-800 p-3 sm:p-3.5 rounded-xl text-center hover:border-orange-500 transition">
+          <div class="text-xs sm:text-sm font-bold text-white">Menemen</div>
+          <div class="text-[10px] sm:text-[11px] text-amber-400 font-semibold mt-1">~25-30 Dakika</div>
+        </div>
+
+        <div class="bg-slate-900 border border-slate-800 p-3 sm:p-3.5 rounded-xl text-center hover:border-orange-500 transition">
+          <div class="text-xs sm:text-sm font-bold text-white">Aliağa</div>
+          <div class="text-[10px] sm:text-[11px] text-amber-400 font-semibold mt-1">~35-45 Dakika</div>
+        </div>
+
+        <div class="bg-slate-900 border border-slate-800 p-3 sm:p-3.5 rounded-xl text-center hover:border-orange-500 transition">
+          <div class="text-xs sm:text-sm font-bold text-white">Torbalı</div>
+          <div class="text-[10px] sm:text-[11px] text-amber-400 font-semibold mt-1">~30-35 Dakika</div>
+        </div>
+
+        <div class="bg-slate-900 border border-slate-800 p-3 sm:p-3.5 rounded-xl text-center hover:border-orange-500 transition">
+          <div class="text-xs sm:text-sm font-bold text-white">Kemalpaşa</div>
+          <div class="text-[10px] sm:text-[11px] text-amber-400 font-semibold mt-1">~30-35 Dakika</div>
+        </div>
+
+        <div class="bg-slate-900 border border-slate-800 p-3 sm:p-3.5 rounded-xl text-center hover:border-orange-500 transition">
+          <div class="text-xs sm:text-sm font-bold text-white">Seferihisar</div>
+          <div class="text-[10px] sm:text-[11px] text-amber-400 font-semibold mt-1">~35-45 Dakika</div>
+        </div>
+
+      </div>
+
+      <!-- Highway Callout -->
+      <div class="mt-8 bg-gradient-to-r from-slate-900 via-slate-800 to-slate-900 border border-orange-500/30 p-4 sm:p-5 rounded-2xl flex flex-col sm:flex-row items-center justify-between gap-4">
+        <div class="flex items-center space-x-3 text-center sm:text-left">
+          <div class="w-10 h-10 rounded-xl bg-orange-500/20 text-orange-400 flex items-center justify-center flex-shrink-0">
+            <i data-lucide="navigation" class="w-5 h-5"></i>
+          </div>
+          <div>
+            <div class="text-xs sm:text-sm font-bold text-white">İzmir Otoyolları & Çevre Yolu Hattı</div>
+            <div class="text-[11px] sm:text-xs text-slate-300">İzmir-Çeşme Otoyolu, Aydın Otoyolu, Menemen-Aliağa-Çandarlı Otoyolu kesintisiz acil servis.</div>
+          </div>
+        </div>
+
+        <button class="open-location-guide flex items-center gap-2 bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-xs py-2.5 sm:py-3 px-4 rounded-xl transition flex-shrink-0">
+          <i data-lucide="map-pin" class="w-4 h-4"></i>
+          <span>WhatsApp Konum Rehberi</span>
+        </button>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ================= GOOGLE MAPS & LIVE LOCATION SECTION ================= -->
+  <section id="konum" class="py-14 sm:py-20 lg:py-24 bg-gradient-to-b from-[#0e1424] via-[#0b0f19] to-[#0b0f19] relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <!-- Section Header -->
+      <div class="text-center max-w-3xl mx-auto mb-10 sm:mb-14 space-y-3">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-orange-500/20 text-orange-400 border border-orange-500/30 text-xs font-bold uppercase tracking-wider">
+          <i data-lucide="map-pin" class="w-4 h-4"></i> GOOGLE HARİTALAR & CANLI KONUM
+        </div>
+        <h2 class="font-heading font-black text-2xl sm:text-4xl text-white">
+          İzmir Canlı Konumumuz & Hizmet İstasyonları
+        </h2>
+        <p class="text-slate-300 text-xs sm:text-base">
+          Merkez operasyon üssümüz ve İzmir genelinde hazır bekleyen mobil nöbetçi araçlarımızla en yakın noktadan 15-25 dakikada yanınızdayız.
+        </p>
+      </div>
+
+      <!-- Main Map Grid -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch mb-10">
+        
+        <!-- Left: Responsive Interactive Google Map -->
+        <div class="lg:col-span-7 flex flex-col">
+          <div class="relative bg-slate-900 border border-slate-700/80 rounded-3xl overflow-hidden shadow-2xl flex-1 min-h-[360px] sm:min-h-[440px] group">
+            
+            <!-- Live Status Overlay Badge -->
+            <div class="absolute top-4 left-4 z-10 bg-slate-900/90 backdrop-blur-md border border-white/10 px-3.5 py-2 rounded-xl flex items-center space-x-2.5 shadow-lg">
+              <span class="relative flex h-2.5 w-2.5">
+                <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+                <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-emerald-500"></span>
+              </span>
+              <span class="text-xs font-bold text-white">İzmir ve Çevre Yolu Canlı Kapsama Alanı</span>
+            </div>
+
+            <!-- Google Maps Responsive Iframe -->
+            <iframe 
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d100028.98632616231!2d27.060195511019677!3d38.41786015507742!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14bbd862a762cacd%3A0x628011e82e38332!2zxLB6bWly!5e0!3m2!1str!2str!4v1710000000000!5m2!1str!2str" 
+              class="w-full h-full min-h-[360px] sm:min-h-[440px] border-0 filter saturate-150 contrast-105" 
+              allowfullscreen="" 
+              loading="lazy" 
+              referrerpolicy="no-referrer-when-downgrade"
+              title="İzmir Yol Yardım ve Mobil Oto Servis Canlı Harita Konumu">
+            </iframe>
+
+            <!-- Quick Action Bar On Map Bottom -->
+            <div class="p-3 bg-slate-950/95 border-t border-slate-800 flex flex-wrap items-center justify-between gap-2">
+              <div class="text-[11px] text-slate-400">
+                📍 <strong>Koordinatlar:</strong> 38.4237° K, 27.1428° D • İzmir / Türkiye
+              </div>
+              <a href="https://www.google.com/maps/search/?api=1&query=38.4237,27.1428" target="_blank" class="text-xs font-bold text-orange-400 hover:text-orange-300 flex items-center gap-1 transition">
+                <span>Google Haritalar'da Tam Ekran Aç</span>
+                <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Location Details & Quick Direction Buttons -->
+        <div class="lg:col-span-5 flex flex-col justify-between space-y-4">
+          
+          <!-- Station Cards -->
+          <div class="space-y-3">
+            
+            <div class="bg-slate-900/90 border border-slate-800 p-4 rounded-2xl flex items-start space-x-3 hover:border-orange-500/40 transition">
+              <div class="w-10 h-10 rounded-xl bg-orange-500/20 text-orange-400 flex items-center justify-center flex-shrink-0 mt-0.5">
+                <i data-lucide="map-pin" class="w-5 h-5"></i>
+              </div>
+              <div>
+                <h4 class="font-bold text-white text-sm">Merkez & Çevre Yolu Üssü</h4>
+                <p class="text-xs text-slate-300 mt-0.5">Bornova Sanayi Kavşağı, Konak, Alsancak & Bayraklı Hattı</p>
+                <span class="inline-block text-[10px] font-bold text-amber-400 bg-amber-500/10 px-2 py-0.5 rounded mt-1">Ort. Varış: 15 - 20 Dk</span>
+              </div>
+            </div>
+
+            <div class="bg-slate-900/90 border border-slate-800 p-4 rounded-2xl flex items-start space-x-3 hover:border-orange-500/40 transition">
+              <div class="w-10 h-10 rounded-xl bg-blue-500/20 text-blue-400 flex items-center justify-center flex-shrink-0 mt-0.5">
+                <i data-lucide="compass" class="w-5 h-5"></i>
+              </div>
+              <div>
+                <h4 class="font-bold text-white text-sm">Kuzey Nöbetçi Çekici Hattı</h4>
+                <p class="text-xs text-slate-300 mt-0.5">Karşıyaka, Çiğli, Menemen & Kuzey Ege Otoyolu</p>
+                <span class="inline-block text-[10px] font-bold text-blue-400 bg-blue-500/10 px-2 py-0.5 rounded mt-1">Ort. Varış: 15 - 25 Dk</span>
+              </div>
+            </div>
+
+            <div class="bg-slate-900/90 border border-slate-800 p-4 rounded-2xl flex items-start space-x-3 hover:border-orange-500/40 transition">
+              <div class="w-10 h-10 rounded-xl bg-emerald-500/20 text-emerald-400 flex items-center justify-center flex-shrink-0 mt-0.5">
+                <i data-lucide="navigation" class="w-5 h-5"></i>
+              </div>
+              <div>
+                <h4 class="font-bold text-white text-sm">Güney & Havalimanı Hattı</h4>
+                <p class="text-xs text-slate-300 mt-0.5">Gaziemir, Buca, Adnan Menderes Havalimanı & Torbalı</p>
+                <span class="inline-block text-[10px] font-bold text-emerald-400 bg-emerald-500/10 px-2 py-0.5 rounded mt-1">Ort. Varış: 20 - 25 Dk</span>
+              </div>
+            </div>
+
+            <div class="bg-slate-900/90 border border-slate-800 p-4 rounded-2xl flex items-start space-x-3 hover:border-orange-500/40 transition">
+              <div class="w-10 h-10 rounded-xl bg-purple-500/20 text-purple-400 flex items-center justify-center flex-shrink-0 mt-0.5">
+                <i data-lucide="shield" class="w-5 h-5"></i>
+              </div>
+              <div>
+                <h4 class="font-bold text-white text-sm">Yarımada & Çeşme Otobanı</h4>
+                <p class="text-xs text-slate-300 mt-0.5">Balçova, Narlıdere, Güzelbahçe, Urla, Çeşme & Alaçatı Gişeler</p>
+                <span class="inline-block text-[10px] font-bold text-purple-400 bg-purple-500/10 px-2 py-0.5 rounded mt-1">Ort. Varış: 25 - 35 Dk</span>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Instant Location Actions -->
+          <div class="space-y-2.5 pt-2">
+            <!-- Smart GPS Send Button -->
+            <button id="sendCurrentLocationBtn" type="button" class="w-full flex items-center justify-center gap-2 bg-gradient-to-r from-emerald-600 to-teal-600 hover:from-emerald-500 hover:to-teal-500 text-white font-extrabold text-xs sm:text-sm py-3.5 px-4 rounded-2xl shadow-lg shadow-emerald-700/25 transition">
+              <i data-lucide="crosshair" class="w-4 h-4"></i>
+              <span>Canlı GPS Konumumu Bul ve Yusuf Usta'ya Gönder</span>
+            </button>
+
+            <!-- Google Maps Direction Link -->
+            <div class="grid grid-cols-2 gap-2">
+              <a href="https://www.google.com/maps/search/?api=1&query=38.4237,27.1428" target="_blank" class="flex items-center justify-center gap-1.5 bg-slate-800 hover:bg-slate-700 text-white font-bold text-xs py-3 px-3 rounded-xl border border-slate-700 transition">
+                <i data-lucide="map" class="w-4 h-4 text-orange-400"></i>
+                <span>Google Harita</span>
+              </a>
+              <a href="tel:05364290861" class="flex items-center justify-center gap-1.5 bg-orange-600 hover:bg-orange-500 text-white font-bold text-xs py-3 px-3 rounded-xl transition">
+                <i data-lucide="phone-call" class="w-4 h-4"></i>
+                <span>Konum Bildir (Ara)</span>
+              </a>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ================= TESTIMONIALS & REVIEWS ================= -->
+  <section id="yorumlar" class="py-14 sm:py-20 lg:py-24 bg-[#0b0f19] relative">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center max-w-3xl mx-auto mb-10 sm:mb-14 space-y-3">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-500/20 text-amber-400 border border-amber-500/30 text-xs font-bold uppercase tracking-wider">
+          <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i> %100 MÜŞTERİ MEMNUNİYETİ
+        </div>
+        <h2 class="font-heading font-black text-2xl sm:text-4xl text-white">
+          İzmirli Sürücülerin Yusuf Usta Hakkındaki Yorumları
+        </h2>
+        <div class="flex items-center justify-center gap-2 text-amber-400 text-sm font-bold">
+          <div class="flex text-amber-400">
+            <i data-lucide="star" class="w-4 h-4 sm:w-5 sm:h-5 fill-amber-400"></i>
+            <i data-lucide="star" class="w-4 h-4 sm:w-5 sm:h-5 fill-amber-400"></i>
+            <i data-lucide="star" class="w-4 h-4 sm:w-5 sm:h-5 fill-amber-400"></i>
+            <i data-lucide="star" class="w-4 h-4 sm:w-5 sm:h-5 fill-amber-400"></i>
+            <i data-lucide="star" class="w-4 h-4 sm:w-5 sm:h-5 fill-amber-400"></i>
+          </div>
+          <span class="text-white font-black text-base sm:text-lg">5.0 / 5.0</span>
+          <span class="text-slate-400 text-xs">(Google Haritalar Onaylı)</span>
+        </div>
+      </div>
+
+      <!-- 4 Reviews Grid -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5 sm:gap-6">
+        
+        <!-- Review 1 -->
+        <div class="bg-slate-900 border border-slate-800 p-5 sm:p-6 rounded-2xl flex flex-col justify-between space-y-4">
+          <div class="space-y-3">
+            <div class="flex text-amber-400">
+              <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+              <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+              <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+              <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+              <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+            </div>
+            <p class="text-xs sm:text-sm text-slate-300 italic leading-relaxed">
+              "Evin önünde araba bir anda marş basmadı. Sanayiye çekici çağırsam dünya para tutacaktı. Yusuf Usta'yı aradım, 25 dakikada geldi. Marş dinamosundaki elektrik temassızlığını kapımda çözdü. Çekici masrafından kurtuldum, helal olsun."
+            </p>
+          </div>
+          <div class="pt-3 border-t border-slate-800 flex items-center space-x-3">
+            <div class="w-8 h-8 sm:w-9 sm:h-9 rounded-full bg-orange-500/20 text-orange-400 font-bold flex items-center justify-center text-xs">
+              EK
+            </div>
+            <div>
+              <div class="text-xs font-bold text-white">Emre K.</div>
+              <div class="text-[11px] text-slate-400">Karşıyaka / Mavişehir</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Review 2 -->
+        <div class="bg-slate-900 border border-slate-800 p-5 sm:p-6 rounded-2xl flex flex-col justify-between space-y-4">
+          <div class="space-y-3">
+            <div class="flex text-amber-400">
+              <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+              <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+              <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+              <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+              <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+            </div>
+            <p class="text-xs sm:text-sm text-slate-300 italic leading-relaxed">
+              "Periyodik bakım için randevu aldım. Evimin otoparkına geldi; yağını, polenini, hava filtresini gözümün önünde orijinal kutularından açarak değiştirdi. Sanayide 4 saat sıra beklemek yerine evimde kahvemi içtim."
+            </p>
+          </div>
+          <div class="pt-3 border-t border-slate-800 flex items-center space-x-3">
+            <div class="w-8 h-8 sm:w-9 sm:h-9 rounded-full bg-amber-500/20 text-amber-400 font-bold flex items-center justify-center text-xs">
+              SA
+            </div>
+            <div>
+              <div class="text-xs font-bold text-white">Selin A.</div>
+              <div class="text-[11px] text-slate-400">Bornova / Evka 3</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Review 3 -->
+        <div class="bg-slate-900 border border-slate-800 p-5 sm:p-6 rounded-2xl flex flex-col justify-between space-y-4">
+          <div class="space-y-3">
+            <div class="flex text-amber-400">
+              <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+              <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+              <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+              <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+              <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+            </div>
+            <p class="text-xs sm:text-sm text-slate-300 italic leading-relaxed">
+              "Çeşme otobanında gece 02:00'de lastiğim yarıldı, jant yere oturdu. Konum attım, tam 20 dakikada yanıma ulaştılar. Güvenli şekilde yol kenarında lastiği taktılar. Gerçekten 7/24 dedikleri gibi."
+            </p>
+          </div>
+          <div class="pt-3 border-t border-slate-800 flex items-center space-x-3">
+            <div class="w-8 h-8 sm:w-9 sm:h-9 rounded-full bg-emerald-500/20 text-emerald-400 font-bold flex items-center justify-center text-xs">
+              BD
+            </div>
+            <div>
+              <div class="text-xs font-bold text-white">Barış D.</div>
+              <div class="text-[11px] text-slate-400">Urla - Çeşme Otobanı</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Review 4 -->
+        <div class="bg-slate-900 border border-slate-800 p-5 sm:p-6 rounded-2xl flex flex-col justify-between space-y-4">
+          <div class="space-y-3">
+            <div class="flex text-amber-400">
+              <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+              <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+              <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+              <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+              <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+            </div>
+            <p class="text-xs sm:text-sm text-slate-300 italic leading-relaxed">
+              "Yetkili servis geçmişi olduğu her halinden belli. Passat aracımın arıza lambası için geldi, diagnostik cihazını bağlayıp sensör hatasını ve sebebini tek tek açıkladı. Dürüst, belgeli ve saygılı bir usta."
+            </p>
+          </div>
+          <div class="pt-3 border-t border-slate-800 flex items-center space-x-3">
+            <div class="w-8 h-8 sm:w-9 sm:h-9 rounded-full bg-blue-500/20 text-blue-400 font-bold flex items-center justify-center text-xs">
+              MY
+            </div>
+            <div>
+              <div class="text-xs font-bold text-white">Murat Y.</div>
+              <div class="text-[11px] text-slate-400">Gaziemir / Buca</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ================= FAQ SECTION ================= -->
+  <section class="py-14 sm:py-20 lg:py-24 bg-[#0e1424] relative">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center space-y-3 mb-10 sm:mb-12">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-orange-500/20 text-orange-400 border border-orange-500/30 text-xs font-bold uppercase tracking-wider">
+          <i data-lucide="help-circle" class="w-4 h-4"></i> AKLINIZA TAKILANLAR
+        </div>
+        <h2 class="font-heading font-black text-2xl sm:text-4xl text-white">
+          Sıkça Sorulan Sorular
+        </h2>
+        <p class="text-slate-400 text-xs sm:text-base">
+          Yol yardım ve eve gelen usta hizmetimiz hakkında en çok merak edilen soruların yanıtları.
+        </p>
+      </div>
+
+      <div class="space-y-3">
+        
+        <!-- FAQ 1 -->
+        <div class="bg-slate-900 border border-slate-800 rounded-2xl overflow-hidden">
+          <button class="accordion-btn w-full p-4 sm:p-5 text-left font-bold text-slate-200 hover:text-orange-400 flex items-center justify-between transition text-xs sm:text-sm">
+            <span>Eve gelen tamirci hizmeti hangi arızaları kapsar?</span>
+            <i data-lucide="chevron-down" class="accordion-icon w-4 h-4 sm:w-5 sm:h-5 text-orange-500 flex-shrink-0"></i>
+          </button>
+          <div class="accordion-content px-4 sm:px-5 pb-4 sm:pb-5 text-xs sm:text-sm text-slate-300 leading-relaxed">
+            Yusuf Musab Özdemir Usta; periyodik bakım (yağ ve tüm filtrelerin değişimi), bilgisayarlı arıza tespiti (OBD hata analizi ve silme), fren balatası ve disk değişimi, akü değişimi ve testleri, marş ve şarj dinamosu tamiri, buji ve ateşleme bobini kontrolleri, antifriz ve hortum kaçaklarını evinizin önünde veya otoparkınızda çözer.
+          </div>
+        </div>
+
+        <!-- FAQ 2 -->
+        <div class="bg-slate-900 border border-slate-800 rounded-2xl overflow-hidden">
+          <button class="accordion-btn w-full p-4 sm:p-5 text-left font-bold text-slate-200 hover:text-orange-400 flex items-center justify-between transition text-xs sm:text-sm">
+            <span>Gece saatlerinde acil çekici ve yol yardım çağırabilir miyim?</span>
+            <i data-lucide="chevron-down" class="accordion-icon w-4 h-4 sm:w-5 sm:h-5 text-orange-500 flex-shrink-0"></i>
+          </button>
+          <div class="accordion-content px-4 sm:px-5 pb-4 sm:pb-5 text-xs sm:text-sm text-slate-300 leading-relaxed">
+            Evet! İzmir Yol Yardım 7 gün 24 saat kesintisiz aktiftir. Gece 03:00'te de arasanız 0536 429 08 61 numaralı hattımız anında yanıtlanır ve en yakın nöbetçi kurtarıcı veya mobil ekibimiz konuma yönlendirilir.
+          </div>
+        </div>
+
+        <!-- FAQ 3 -->
+        <div class="bg-slate-900 border border-slate-800 rounded-2xl overflow-hidden">
+          <button class="accordion-btn w-full p-4 sm:p-5 text-left font-bold text-slate-200 hover:text-orange-400 flex items-center justify-between transition text-xs sm:text-sm">
+            <span>Fiyatlandırma nasıl yapılıyor, sürpriz masraf çıkar mı?</span>
+            <i data-lucide="chevron-down" class="accordion-icon w-4 h-4 sm:w-5 sm:h-5 text-orange-500 flex-shrink-0"></i>
+          </button>
+          <div class="accordion-content px-4 sm:px-5 pb-4 sm:pb-5 text-xs sm:text-sm text-slate-300 leading-relaxed">
+            Kesinlikle sürpriz fiyat çıkmaz! Bizi aradığınızda arızayı veya çekici mesafenizi belirtirsiniz; Yusuf Usta veya yetkilimiz yapılacak işlemin ve parça maliyetinin net tutarını size bildirir. Onayınız olmadan hiçbir işleme başlanmaz.
+          </div>
+        </div>
+
+        <!-- FAQ 4 -->
+        <div class="bg-slate-900 border border-slate-800 rounded-2xl overflow-hidden">
+          <button class="accordion-btn w-full p-4 sm:p-5 text-left font-bold text-slate-200 hover:text-orange-400 flex items-center justify-between transition text-xs sm:text-sm">
+            <span>Hangi ödeme yöntemleri geçerlidir?</span>
+            <i data-lucide="chevron-down" class="accordion-icon w-4 h-4 sm:w-5 sm:h-5 text-orange-500 flex-shrink-0"></i>
+          </button>
+          <div class="accordion-content px-4 sm:px-5 pb-4 sm:pb-5 text-xs sm:text-sm text-slate-300 leading-relaxed">
+            Nakit, mobil POS cihazımızla kredi kartı / banka kartı (tek çekim veya taksit imkanı) ve anında FAST / Havale / EFT ile ödeme yapabilirsiniz.
+          </div>
+        </div>
+
+        <!-- FAQ 5 -->
+        <div class="bg-slate-900 border border-slate-800 rounded-2xl overflow-hidden">
+          <button class="accordion-btn w-full p-4 sm:p-5 text-left font-bold text-slate-200 hover:text-orange-400 flex items-center justify-between transition text-xs sm:text-sm">
+            <span>Yusuf Usta'nın ustalık belgesi ve tecrübesi nedir?</span>
+            <i data-lucide="chevron-down" class="accordion-icon w-4 h-4 sm:w-5 sm:h-5 text-orange-500 flex-shrink-0"></i>
+          </button>
+          <div class="accordion-content px-4 sm:px-5 pb-4 sm:pb-5 text-xs sm:text-sm text-slate-300 leading-relaxed">
+            Yusuf Musab Özdemir Usta, Mesleki Yeterlilik Kurumu (MYK) onaylı otomotiv mekanikeri belgesine sahiptir. 15 yılı aşkın süredir Audi, Volkswagen, BMW, Mercedes ve diğer yetkili servislerde baş mekaniker ve diagnostik uzmanı olarak çalışmıştır.
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ================= EMERGENCY FOOTER & CONTACT (Safe Bottom Padding for Mobile Bar) ================= -->
+  <footer id="iletisim" class="bg-slate-950 border-t border-slate-800 pt-12 sm:pt-16 pb-28 lg:pb-12 text-slate-400 text-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <!-- Top Call to Action Box inside Footer -->
+      <div class="bg-gradient-to-r from-orange-600 to-amber-600 rounded-3xl p-6 sm:p-8 text-white mb-10 sm:mb-12 shadow-2xl flex flex-col md:flex-row items-center justify-between gap-6">
+        <div>
+          <span class="text-xs uppercase font-extrabold tracking-wider bg-black/30 px-3 py-1 rounded-full">YOLDA KALMAYIN</span>
+          <h3 class="font-heading font-black text-xl sm:text-3xl mt-2">İzmir'de 7/24 Güvenilir Yol Yardım & Mobil Servis</h3>
+          <p class="text-orange-100 text-xs sm:text-sm mt-1">Usta: Yusuf Musab Özdemir | Yetkili Servis Belgeli</p>
+        </div>
+        <div class="flex items-center gap-3 w-full sm:w-auto">
+          <a href="tel:05364290861" class="w-full sm:w-auto flex items-center justify-center gap-2 bg-black hover:bg-slate-900 text-white font-extrabold text-sm sm:text-base py-3 sm:py-3.5 px-6 rounded-xl transition shadow">
+            <i data-lucide="phone-call" class="w-5 h-5 text-orange-400"></i>
+            0536 429 08 61
+          </a>
+        </div>
+      </div>
+
+      <!-- 4 Columns -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-10 sm:mb-12">
+        
+        <!-- Brand Info -->
+        <div class="space-y-4">
+          <div class="flex items-center space-x-2">
+            <div class="w-9 h-9 sm:w-10 sm:h-10 rounded-lg bg-orange-500 flex items-center justify-center text-white flex-shrink-0">
+              <i data-lucide="wrench" class="w-5 h-5"></i>
+            </div>
+            <div>
+              <span class="font-heading font-black text-base sm:text-lg text-white">İZMİR YOL SERVİS</span>
+              <div class="text-[10px] text-amber-400 font-bold">Yusuf Musab Özdemir Usta</div>
+            </div>
+          </div>
+          <p class="text-xs text-slate-400 leading-relaxed">
+            7/24 Kesintisiz Oto Kurtarma, Çekici, Akü Takviye, Lastik Yol Yardım ve İzmir geneli eve gelen belgeli tamir ustası hizmeti.
+          </p>
+          <div class="text-xs text-slate-300">
+            <strong>Doğrudan İletişim:</strong> <a href="tel:05364290861" class="text-amber-400 font-bold hover:underline">0536 429 08 61</a>
+          </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="space-y-3">
+          <h4 class="font-heading font-bold text-white text-sm sm:text-base">Hızlı Menü</h4>
+          <ul class="space-y-2 text-xs">
+            <li><a href="#eve-gelen-tamirci" class="hover:text-orange-400 transition">Eve Gelen Tamirci (VIP)</a></li>
+            <li><a href="#hizmetler" class="hover:text-orange-400 transition">Tüm Hizmetlerimiz</a></li>
+            <li><a href="#yusuf-usta" class="hover:text-orange-400 transition">Yusuf Usta Özgeçmiş & Belgeler</a></li>
+            <li><a href="#talep-robotu" class="hover:text-orange-400 transition">Fiyat & Usta Talep Robotu</a></li>
+            <li><a href="#galeri" class="hover:text-orange-400 transition">Gerçek Fotoğraflar Galerisi</a></li>
+            <li><a href="#bolgeler" class="hover:text-orange-400 transition">Hizmet Bölgelerimiz</a></li>
+          </ul>
+        </div>
+
+        <!-- Hizmetlerimiz -->
+        <div class="space-y-3">
+          <h4 class="font-heading font-bold text-white text-sm sm:text-base">Hizmetlerimiz</h4>
+          <ul class="space-y-2 text-xs">
+            <li>• 7/24 Acil Oto Çekici & Kurtarma</li>
+            <li>• Kapıda Periyodik Bakım (Yağ & Filtreler)</li>
+            <li>• Bilgisayarlı OBD Arıza Tespiti</li>
+            <li>• Akü Takviye & Sıfır Akü Montajı</li>
+            <li>• Mobil Lastik Tamiri & Stepne</li>
+            <li>• Fren Balatası & Disk Değişimi</li>
+            <li>• Marş & Şarj Dinamosu Tamiri</li>
+          </ul>
+        </div>
+
+        <!-- İletişim Bilgileri -->
+        <div class="space-y-3">
+          <h4 class="font-heading font-bold text-white text-sm sm:text-base">İletişim & Konum</h4>
+          <ul class="space-y-2.5 text-xs">
+            <li class="flex items-start space-x-2">
+              <i data-lucide="map-pin" class="w-4 h-4 text-orange-400 mt-0.5 flex-shrink-0"></i>
+              <span>İzmir Geneli, Çevre Yolları ve Otoyollar (Tüm İlçeler)</span>
+            </li>
+            <li class="flex items-center space-x-2">
+              <i data-lucide="phone" class="w-4 h-4 text-orange-400 flex-shrink-0"></i>
+              <a href="tel:05364290861" class="text-white hover:text-orange-400 font-bold">0536 429 08 61</a>
+            </li>
+            <li class="flex items-center space-x-2">
+              <i data-lucide="message-circle" class="w-4 h-4 text-emerald-400 flex-shrink-0"></i>
+              <a href="https://wa.me/905364290861" target="_blank" class="hover:text-emerald-400">WhatsApp 7/24 Aktif</a>
+            </li>
+            <li class="flex items-center space-x-2">
+              <i data-lucide="clock" class="w-4 h-4 text-amber-400 flex-shrink-0"></i>
+              <span>7 Gün 24 Saat Açık & Sahada</span>
+            </li>
+          </ul>
+        </div>
+
+      </div>
+
+      <!-- Copyright -->
+      <div class="pt-6 sm:pt-8 border-t border-slate-900 text-center text-xs text-slate-400 flex flex-col sm:flex-row items-center justify-between gap-3 sm:gap-4">
+        <div>
+          © 2026 İzmir Yol Servis & Yol Yardım. Tüm hakları saklıdır. Usta: Yusuf Musab Özdemir.
+        </div>
+        <div class="text-slate-400">
+          Yetkili Servis Tecrübeli • Mesleki Yeterlilik Belgeli Oto Mekanik & Yol Yardım
+        </div>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- ================= MOBILE FIXED BOTTOM ACTION BAR ================= -->
+  <div class="mobile-sticky-bar">
+    <div class="grid grid-cols-2 gap-2">
+      <a href="tel:05364290861" class="flex items-center justify-center gap-2 bg-gradient-to-r from-red-600 to-orange-600 text-white font-extrabold text-xs sm:text-sm py-3 px-3 rounded-xl shadow-lg shadow-red-600/30">
+        <i data-lucide="phone-call" class="w-4 h-4 animate-bounce"></i>
+        <span>Hemen Ara (0536 429 08 61)</span>
+      </a>
+
+      <a href="https://wa.me/905364290861?text=Merhaba%20Yusuf%20Usta,%20acil%20yol%20yardım%20için%20yazıyorum." target="_blank" class="flex items-center justify-center gap-2 bg-emerald-600 text-white font-extrabold text-xs sm:text-sm py-3 px-3 rounded-xl shadow-lg shadow-emerald-700/30">
+        <i data-lucide="message-circle" class="w-4 h-4"></i>
+        <span>WhatsApp Konum</span>
+      </a>
+    </div>
+  </div>
+
+  <!-- ================= LIGHTBOX MODAL ================= -->
+  <div id="lightboxModal" class="fixed inset-0 z-50 hidden bg-black/90 backdrop-blur-md items-center justify-center p-4">
+    <div class="relative max-w-4xl w-full bg-slate-900 rounded-3xl overflow-hidden border border-slate-700 shadow-2xl">
+      <button id="closeLightbox" aria-label="Kapat" class="absolute top-4 right-4 z-10 bg-slate-800 text-white hover:bg-red-600 p-2 rounded-full transition">
+        <i data-lucide="x" class="w-6 h-6"></i>
+      </button>
+      <div class="max-h-[75vh] overflow-hidden flex items-center justify-center bg-black">
+        <img id="lightboxImg" src="" alt="Büyütülmüş Fotoğraf" class="max-h-[75vh] w-auto object-contain">
+      </div>
+      <div class="p-4 bg-slate-900 border-t border-slate-800 flex items-center justify-between">
+        <span id="lightboxCaption" class="text-sm font-bold text-white"></span>
+        <a href="tel:05364290861" class="text-xs bg-orange-500 hover:bg-orange-600 text-white font-bold py-1.5 px-3 rounded-lg">Usta Çağır</a>
       </div>
     </div>
+  </div>
 
-    <!-- WhatsApp Butonu -->
-    <a href="https://wa.me/905416769078" class="whatsapp-float" target="_blank">
-        <svg viewBox="0 0 32 32" class="whatsapp-icon">
-            <path d="M29.56 16.27c0 4.67-2.31 7.21-6.73 7.21-3.6 0-5.1-2.27-5.1-4.14 0-1.85 1.48-2.77 2.38-2.77 0.88 0 1.25 0.55 1.25 1.25 0 0.44-0.19 1.13-0.56 1.77 0.99 0.48 2.22 0.77 3.55 0.77 2.66 0 4.41-1.39 4.41-4.08 0-2.37-1.57-3.66-3.88-3.66-3.13 0-5.06 2.37-5.06 5.37 0 2.21 1.05 4.34 2.92 4.34 1.34 0 2.16-0.84 2.16-1.95 0-1.38-0.96-2.07-1.48-2.07-0.42 0-0.72 0.35-0.72 0.77 0 0.42 0.3 0.83 0.72 0.83 0.28 0 0.51-0.18 0.51-0.42 0-0.15-0.08-0.27-0.23-0.27-0.2 0-0.34 0.17-0.34 0.45 0 0.65 0.57 1.05 1.34 1.05 1.08 0 1.83-0.89 1.83-2.37 0-2.31-1.63-4.21-4.25-4.21-3.23 0-5.46 2.5-5.46 5.86 0 3.32 2.34 5.92 5.57 5.92 2.5 0 4.1-1.28 4.9-2.5l0.1 2.33h2.17l-0.38-5.34c-0.1-1.48-1.55-2.02-2.58-2.02zM16 32c8.84 0 16-7.16 16-16s-7.16-16-16-16-16 7.16-16 16c0 3.25 0.94 6.27 2.56 8.84l-1.47 5.39 5.56-1.47c2.47 1.63 5.43 2.57 8.64 2.57z"></path>
-        </svg>
-        <span class="whatsapp-text">Bize Ulaşın</span>
-    </a>
+  <!-- ================= LOCATION SHARING GUIDE MODAL ================= -->
+  <div id="locationGuideModal" class="fixed inset-0 z-50 hidden bg-black/85 backdrop-blur-md items-center justify-center p-4">
+    <div class="relative max-w-md w-full bg-slate-900 rounded-3xl overflow-hidden border border-slate-700 shadow-2xl p-6 space-y-4">
+      <button id="closeLocationGuide" aria-label="Kapat" class="absolute top-4 right-4 text-slate-400 hover:text-white p-1">
+        <i data-lucide="x" class="w-6 h-6"></i>
+      </button>
+      
+      <div class="flex items-center space-x-3 text-emerald-400">
+        <i data-lucide="map-pin" class="w-7 h-7"></i>
+        <h3 class="font-heading font-black text-xl text-white">WhatsApp Konum Gönderme</h3>
+      </div>
 
-    <script>
-    // Öncesi-Sonrası kaydırıcı fonksiyonu (1. Kutu)
-    document.addEventListener('DOMContentLoaded', function() {
-      const kaydirici = document.getElementById('mermerKaydirici');
-      const oncesiResim = document.querySelector('.resim-oncesi');
+      <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
+        Yolda kaldığınızda Yusuf Usta'nın en hızlı şekilde yanınıza ulaşması için aşağıdaki 3 adımla anlık konumunuzu paylaşabilirsiniz:
+      </p>
 
-      if(kaydirici && oncesiResim) {
-          kaydirici.addEventListener('input', function(e) {
-            const deger = e.target.value;
-            oncesiResim.style.clipPath = `polygon(0 0, ${deger}% 0, ${deger}% 100%, 0 100%)`;
-          });
-      }
+      <ol class="space-y-2 text-xs sm:text-sm text-slate-300 list-decimal list-inside bg-slate-950 p-4 rounded-xl border border-slate-800">
+        <li>Aşağıdaki <strong>WhatsApp'ı Aç</strong> butonuna tıklayın.</li>
+        <li>Sohbet ekranında mesaj yazma kısmındaki <strong>ataç (📎)</strong> veya <strong>artı (+)</strong> simgesine dokunun.</li>
+        <li><strong>"Konum"</strong> seçeneğini seçin ve <strong>"Mevcut Konumu Paylaş"</strong>a basın.</li>
+      </ol>
 
-      // 2. Kutu için kaydırıcı
-      const kaydirici2 = document.getElementById('kaydirici2');
-      const oncesiResim2 = document.getElementById('oncesi2');
+      <div class="pt-2 flex flex-col gap-2">
+        <a href="https://wa.me/905364290861?text=Merhaba%20Yusuf%20Usta,%20yolda%20kaldım.%20Konumumu%20iletiyorum." target="_blank" class="w-full flex items-center justify-center gap-2 bg-emerald-600 hover:bg-emerald-500 text-white font-bold py-3.5 rounded-xl transition">
+          <i data-lucide="message-circle" class="w-5 h-5"></i>
+          <span>WhatsApp'ı Aç ve Konum At</span>
+        </a>
+        <a href="tel:05364290861" class="w-full flex items-center justify-center gap-2 bg-slate-800 hover:bg-slate-700 text-orange-400 font-bold py-3 rounded-xl transition text-xs">
+          <i data-lucide="phone" class="w-4 h-4"></i>
+          <span>Doğrudan Telefonla Tarif Et: 0536 429 08 61</span>
+        </a>
+      </div>
+    </div>
+  </div>
 
-      if(kaydirici2 && oncesiResim2) {
-          kaydirici2.addEventListener('input', function(e) {
-            const deger2 = e.target.value;
-            oncesiResim2.style.clipPath = `polygon(0 0, ${deger2}% 0, ${deger2}% 100%, 0 100%)`;
-          });
-      }
-    });
+  <!-- Back to Top Button -->
+  <button id="backToTop" aria-label="Yukarı Çık" class="fixed bottom-20 lg:bottom-6 right-6 z-40 bg-orange-600 hover:bg-orange-500 text-white p-3 rounded-full shadow-xl transition-all duration-300 opacity-0 pointer-events-none">
+    <i data-lucide="arrow-up" class="w-5 h-5"></i>
+  </button>
 
-    // 3 Çizgi Hizmet Bölgeleri Menüsünü Aç/Kapat Fonksiyonu
-    function toggleSilimMenu() {
-        var dropdown = document.getElementById("silimDropdown");
-        dropdown.classList.toggle("show");
-    }
-    </script>
+  <!-- Initialize Lucide Icons -->
+  <script>
+    lucide.createIcons();
+  </script>
+
+  <!-- Interactive JavaScript Logic -->
+  <script src="script.js"></script>
 </body>
 </html>
