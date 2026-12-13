@@ -5,280 +5,101 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Projelerimiz ve Koleksiyon | Özkar Mermer</title>
     <meta name="description" content="Özkar Mermer olarak tamamladığımız başarılı zemin restorasyonu, mermer temizleme ve parlatma projelerimizi inceleyin. Profesyonel işçiliğimizin örnekleri burada.">
-    <link rel="canonical" href="https://harunozdemir3504-create.github.io/mermersilimozkargithub/" />
-    
-    <style>
-        /* GENEL SIFIRLAMA VE TASARIM */
-        body { 
-            font-family: 'Arial', sans-serif; 
-            background: hsl(0, 10%, 94%); 
-            margin: 0; 
-            padding: 0; 
-        }
-        
-        /* HEADER - NAVBAR ALANI */
-        .navbar {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            padding: 15px 5%;
-            background-color: #111;
-            color: white;
-        }
-
-        .logo {
-            font-weight: 800;
-            font-size: 32px;
-            letter-spacing: 1px;
-            color: #ffffff;
-            text-decoration: none;
-        }
-
-        .logo-ozkar { color: #ffffff; }
-        .logo-mermer { color: #b08d57; }
-
-        .nav-links {
-            list-style: none;
-            display: flex;
-            gap: 30px;
-            align-items: center;
-            margin: 0;
-            padding: 0;
-        }
-
-        .nav-links li a {
-            text-decoration: none;
-            color: #ccc;
-            font-size: 15px;
-            transition: 0.3s;
-            font-weight: bold;
-        }
-
-        .nav-links li a:hover, .nav-links li a.active {
-            color: #b08d57;
-        }
-
-        .contact-btn {
-            background-color: #b08d57;
-            padding: 10px 20px;
-            border-radius: 4px;
-            color: #fff !important;
-        }
-
-        .contact-btn:hover { background-color: #8c6e40; }
-
-        /* KOLEKSİYON ALANI */
-        .urunler { 
-            max-width: 1200px; 
-            margin: 40px auto; 
-            text-align: center; 
-            padding: 0 20px;
-        }
-        
-        .baslik-alani h2 { color: #1a1a1a; text-transform: uppercase; margin-bottom: 5px;}
-        .alt-cizgi { width: 60px; height: 4px; background: #b08d57; margin: 10px auto 40px; }
-
-        /* GALERİ KARTLARI (3'LÜ IZGARA) */
-        .galeri { 
-            display: grid; 
-            grid-template-columns: repeat(3, 1fr); 
-            gap: 25px; 
-            margin-bottom: 50px;
-        }
-        
-        .kart { 
-            background: #fff; 
-            padding: 15px; 
-            border-radius: 8px; 
-            box-shadow: 0 4px 15px rgba(0,0,0,0.05); 
-            display: flex;
-            flex-direction: column;
-        }
-        
-        .resim-alani img { 
-            width: 100%; 
-            height: 220px; 
-            object-fit: cover; 
-            cursor: pointer; 
-            transition: transform 0.3s, opacity 0.3s; 
-            border-radius: 6px;
-            background-color: #eee; 
-        }
-        
-        .resim-alani img:hover { 
-            opacity: 0.8; 
-            transform: scale(1.02);
-        }
-
-        .kart h3 { color: #1a1a1a; margin: 15px 0 10px; font-size: 1.2rem;}
-        .kart p { color: #666; font-size: 0.95rem; line-height: 1.5; margin: 0; }
-
-        /* ÖNE ÇIKAN PROJE KESİN ÇÖZÜM */
-        .one-cikan-proje {
-            max-width: 1000px;
-            margin: 0 auto 50px;
-            background: #fff;
-            border-radius: 12px;
-            overflow: hidden;
-            box-shadow: 0 10px 30px rgba(0,0,0,0.08);
-            display: flex;
-            flex-wrap: wrap;
-            text-align: left;
-        }
-
-        .proje-resim {
-            flex: 1 1 50%;
-            min-width: 300px;
-            min-height: 350px; 
-            position: relative;
-        }
-
-        .proje-resim img {
-            position: absolute;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            object-fit: cover; 
-            cursor: pointer;
-            transition: 0.3s;
-            background-color: #eee;
-        }
-
-        .proje-resim img:hover { opacity: 0.85; }
-
-        .proje-metin {
-            flex: 1 1 50%;
-            padding: 50px 40px;
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
-            box-sizing: border-box;
-        }
-
-        .proje-metin .ust-baslik {
-            color: #999;
-            text-transform: uppercase;
-            letter-spacing: 2px;
-            font-size: 0.85rem;
-            margin-bottom: 10px;
-            display: block;
-        }
-
-        .proje-metin h3 {
-            color: #b08d57;
-            font-size: 1.8rem;
-            margin-top: 0;
-            margin-bottom: 15px;
-        }
-
-        .proje-metin p {
-            color: #555;
-            line-height: 1.7;
-            font-size: 1.05rem;
-            margin: 0;
-        }
-
-        /* MODAL (BÜYÜTME EKRANI) AYARLARI */
-        .modal {
-            display: none; 
-            position: fixed;
-            z-index: 9999;
-            left: 0; top: 0;
-            width: 100%; height: 100%;
-            background-color: rgba(0, 0, 0, 0.85); 
-        }
-        
-        .modal-icerik {
-            margin: auto;
-            display: block;
-            max-width: 90%;
-            max-height: 85vh; 
-            margin-top: 5vh;
-            border: 3px solid #fff;
-            border-radius: 8px;
-            box-shadow: 0 0 30px rgba(0,0,0,0.5);
-            object-fit: contain;
-        }
-        
-        .kapat {
-            position: absolute;
-            top: 15px; right: 35px;
-            color: #fff;
-            font-size: 50px;
-            font-weight: bold;
-            cursor: pointer;
-            transition: 0.3s;
-        }
-        
-        .kapat:hover { color: #b08d57; }
-
-        /* MOBİL UYUMLULUK */
-        @media (max-width: 992px) {
-            .galeri { grid-template-columns: repeat(2, 1fr); }
-        }
-        @media (max-width: 768px) {
-            .navbar { flex-direction: column; gap: 15px; padding: 20px; }
-            .nav-links { flex-wrap: wrap; justify-content: center; gap: 15px; }
-            .galeri { grid-template-columns: 1fr; }
-            .proje-resim { min-height: 250px; position: relative; }
-            .proje-metin { padding: 30px 20px; text-align: center; }
-        }
-    </style>
+    <link rel="canonical" href="https://izmirozkamermersilim.com.tr/koleksiyon.html" />
+    <link rel="stylesheet" href="style.css">
+    <script src="site.js" defer></script>
 </head>
 <body>
-
-    <header class="navbar">
-        <a href="index.html" class="logo">
-            <span class="logo-ozkar">ÖZKAR</span><span class="logo-mermer">MERMER</span>
-        </a>
-        <nav>
-            <ul class="nav-links">
-                <li><a href="index.html">Anasayfa</a></li>
-                <li><a href="koleksiyon.html" class="active">Koleksiyon</a></li>
+    <nav class="navbar" aria-label="Ana menü">
+        <div class="nav-icerik">
+            <a href="index.html" class="logo" aria-label="Özkar Mermer ana sayfa"><svg width="42" height="44" viewBox="0 0 42 44" aria-hidden="true" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" fill="none"><path d="M2 12 21 2l19 10v20L21 42 2 32Zm0 0 19 10 19-10M21 22v20M8 15v14l7 4V19m12 0v14l7-4V15M8 9l19 10m7-4L15 5"/></svg><span>ÖZKAR <b>MERMER</b></span></a>
+            <div class="dropdown-menu-container">
+                <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="silimDropdown">
+                    <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0ZM15 10a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/></svg> <span>Hizmet bölgeleri</span> <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+                </button>
+                <div id="silimDropdown" class="dropdown-content" hidden>
+                    <a href="index.html#izmir-merkez">İzmir Merkez</a>
+                    <a href="index.html#ege-mermer-silim">Ege</a>
+                    <a href="index.html#konak-silim">Konak</a>
+                    <a href="index.html#karsiyaka-silim">Karşıyaka</a>
+                    <a href="index.html#bornova-silim">Bornova</a>
+                    <a href="index.html#bayrakli-silim">Bayraklı</a>
+                    <a href="index.html#buca-silim">Buca</a>
+                    <a href="index.html#cigli-silim">Çiğli</a>
+                    <a href="index.html#gaziemir-silim">Gaziemir</a>
+                    <a href="index.html#narlidere-balcova-silim">Narlıdere & Balçova</a>
+                    <a href="index.html#guzelbahce-silim">Güzelbahçe</a>
+                    <a href="index.html#cesme-silim">Çeşme</a>
+                    <a href="index.html#urla-silim">Urla</a>
+                    <a href="index.html#seferihisar-silim">Seferihisar</a>
+                    <a href="index.html#foca-silim">Foça</a>
+                    <a href="index.html#menderes-silim">Menderes</a>
+                    <a href="index.html#torbali-silim">Torbalı</a>
+                    <a href="index.html#menemen-silim">Menemen</a>
+                    <a href="index.html#kemalpasa-silim">Kemalpaşa</a>
+                    <a href="index.html#komsu-iller-silim">Komşu İller</a>
+                    <a href="index.html#aydin-silim">Aydın</a>
+                    <a href="index.html#manisa-silim">Manisa</a>
+                    <a href="index.html#kusadasi-didim-silim">Kuşadası & Didim</a>
+                    <a href="index.html#ayvalik-silim">Ayvalık & Edremit</a>
+                    <a href="index.html#bodrum-silim">Bodrum</a>
+                    <a href="index.html#istanbul-silim">İstanbul</a>
+                </div>
+            </div>
+            <ul class="menu">
+                <li><a href="index.html">Ana sayfa</a></li>
+                <li><a href="koleksiyon.html" aria-current="page">Koleksiyon</a></li>
                 <li><a href="hakkimizda.html">Hakkımızda</a></li>
-                <li><a href="iletisim.html" class="contact-btn">İletişim</a></li>
+                <li><a href="iletisim.html" class="btn-iletisim">İletişim <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12"/></svg></a></li>
             </ul>
-        </nav>
-    </header>
+        </div>
+    </nav>
 
     <section id="koleksiyon" class="urunler">
         <div class="baslik-alani">
-            <h2>Özel Koleksiyonumuz</h2>
-            <div class="alt-cizgi"></div>
+            <div>
+                <span class="ust-etiket">Uygulamalarımız</span>
+                <h1>Özel koleksiyonumuz</h1>
+            </div>
+            <a href="iletisim.html" class="metin-link">Teklif alın <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12"/></svg></a>
         </div>
-        
         <!-- ÜST 3'LÜ GALERİ -->
         <div class="galeri">
             <div class="kart">
-                <div class="resim-alani">
-                    <img src="traven.jpg" alt="Dolgulu ve Cilalı Traverten" class="buyutulebilir">
-                </div>
+                <button class="resim-alani" type="button" aria-label="Dolgulu ve Cilalı Traverten fotoğrafını büyüt">
+                    <img loading="lazy" src="traven.jpg" alt="Dolgulu ve Cilalı Traverten" class="buyutulebilir">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/></svg>
+                </button>
                 <h3>Dolgulu ve Cilalı Traverten</h3>
                 <p>Travertenin doğal zarafetini, pürüzsüz ve cam gibi bir yüzeyle buluşturuyoruz.</p>
             </div>
 
             <div class="kart">
-                <div class="resim-alani">
-                    <img src="reno.jpg" alt="Nero Marquina" class="buyutulebilir">
-                </div>
+                <button class="resim-alani" type="button" aria-label="Nero Marquina fotoğrafını büyüt">
+                    <img loading="lazy" src="reno.jpg" alt="Nero Marquina" class="buyutulebilir">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/></svg>
+                </button>
                 <h3>Nero Marquina</h3>
-                <p>Koyu tonların asaleti.</p>
+                <p>Koyu mermerin ince damarlarını ortaya çıkaran parlak bir yüzey.</p>
             </div>
 
             <div class="kart">
-                <div class="resim-alani">
-                    <img src="karma.jpg" alt="Lüks Doğal Taş Kaplamalar" class="buyutulebilir">
-                </div>
+                <button class="resim-alani" type="button" aria-label="Lüks Doğal Taş Kaplamalar fotoğrafını büyüt">
+                    <img loading="lazy" src="karma.jpg" alt="Lüks Doğal Taş Kaplamalar" class="buyutulebilir">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/></svg>
+                </button>
                 <h3>Lüks Doğal Taş Kaplamalar</h3>
-                <p>Tüm doğal yüzeylerde cam gibi şeffaf bir parlaklık.</p>
+                <p>Doğal taş zeminlerde silim ve cila ile kazandırılan parlaklık.</p>
             </div>
         </div>
 
         <!-- ÖNE ÇIKAN PROJE BÖLÜMÜ (BÜYÜK YATAY KART) -->
         <div class="one-cikan-proje">
             <div class="proje-resim">
-                <img src="parlakmermer.jpg" alt="İzmir mermer silim - Havuz Kenarı" class="buyutulebilir">
+                <button class="resim-alani" type="button" aria-label="İzmir mermer silim - Havuz Kenarı fotoğrafını büyüt">
+                    <img loading="lazy" src="parlakmermer.jpg" alt="İzmir mermer silim - Havuz Kenarı" class="buyutulebilir">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/></svg>
+                </button>
             </div>
             <div class="proje-metin">
                 <span class="ust-baslik">Öne Çıkan Referansımız</span>
@@ -290,25 +111,28 @@
         <!-- ALT 3'LÜ GALERİ (YENİ EKLENEN RESİMLER) -->
         <div class="galeri">
             <div class="kart">
-                <div class="resim-alani">
-                    <img src="Medya (2).jpg" alt="Açık Alan Zemin Silimi" class="buyutulebilir">
-                </div>
+                <button class="resim-alani" type="button" aria-label="Açık Alan Zemin Silimi fotoğrafını büyüt">
+                    <img loading="lazy" src="Medya (2).jpg" alt="Açık Alan Zemin Silimi" class="buyutulebilir">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/></svg>
+                </button>
                 <h3>Açık Alan Zemin Silimi</h3>
                 <p>Havuz kenarı ve teras gibi dış mekan zeminlerinizi zorlu hava koşullarına karşı koruyor, ilk günkü temizliğine ve parlaklığına kavuşturuyoruz.</p>
             </div>
 
             <div class="kart">
-                <div class="resim-alani">
-                    <img src="Medya (4).jpg" alt="Özel Tasarım Mermer Masa Parlatma" class="buyutulebilir">
-                </div>
+                <button class="resim-alani" type="button" aria-label="Özel Tasarım Mermer Masa Parlatma fotoğrafını büyüt">
+                    <img loading="lazy" src="Medya (4).jpg" alt="Özel Tasarım Mermer Masa Parlatma" class="buyutulebilir">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/></svg>
+                </button>
                 <h3>Mermer Masa Restorasyonu</h3>
                 <p>Koyu renkli özel tasarım mermer masalarınızdaki matlaşmayı ve çizikleri gideriyor, ayna gibi yansıma sağlayan özel cila uyguluyoruz.</p>
             </div>
 
             <div class="kart">
-                <div class="resim-alani">
-                    <img src="Medya (3).jpg" alt="Kapalı Alan Salon Zemin Silimi" class="buyutulebilir">
-                </div>
+                <button class="resim-alani" type="button" aria-label="Kapalı Alan Salon Zemin Silimi fotoğrafını büyüt">
+                    <img loading="lazy" src="Medya (3).jpg" alt="Kapalı Alan Salon Zemin Silimi" class="buyutulebilir">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/></svg>
+                </button>
                 <h3>Kapalı Alan Zemin Silimi</h3>
                 <p>Geniş metrekareli kapalı alanlarınızda, çevreye ve eşyalarınıza zarar vermeden tozsuz, pürüzsüz ve kusursuz bir silim işlemi gerçekleştiriyoruz.</p>
             </div>
@@ -316,41 +140,15 @@
 
     </section>
 
-    <!-- Modal (Resim Büyütme) Ekranı -->
-    <div id="resimModal" class="modal">
-        <span class="kapat">&times;</span>
-        <img class="modal-icerik" id="buyukResim">
-    </div>
+    <dialog id="resimModal" aria-label="Büyütülmüş proje fotoğrafı">
+        <button type="button" class="kapat" aria-label="Fotoğrafı kapat"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5l14 14M5 19 19 5"/></svg></button>
+        <img id="buyukResim" alt="">
+    </dialog>
 
-    <script>
-        // Modal elemanlarını seçiyoruz
-        var modal = document.getElementById("resimModal");
-        var modalImg = document.getElementById("buyukResim");
-        var kapatButonu = document.getElementsByClassName("kapat")[0];
-
-        // "buyutulebilir" class'ına sahip tüm resimleri bul
-        var resimler = document.querySelectorAll(".buyutulebilir");
-
-        // Her resme tıklandığında çalışacak fonksiyon
-        resimler.forEach(function(img) {
-            img.onclick = function(){
-                modal.style.display = "block";
-                modalImg.src = this.src; 
-            }
-        });
-
-        // Kapat (X) butonuna tıklandığında modalı gizle
-        kapatButonu.onclick = function() { 
-            modal.style.display = "none";
-        }
-
-        // Resmin dışındaki siyah alana tıklandığında da kapansın
-        window.onclick = function(event) {
-            if (event.target == modal) {
-                modal.style.display = "none";
-            }
-        }
-    </script>
-
+    <footer>
+        <a href="index.html" class="logo" aria-label="Özkar Mermer ana sayfa"><svg width="42" height="44" viewBox="0 0 42 44" aria-hidden="true" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" fill="none"><path d="M2 12 21 2l19 10v20L21 42 2 32Zm0 0 19 10 19-10M21 22v20M8 15v14l7 4V19m12 0v14l7-4V15M8 9l19 10m7-4L15 5"/></svg><span>ÖZKAR <b>MERMER</b></span></a>
+        <a href="tel:+905416769078">+90 (541) 676 90 78</a>
+        <a href="iletisim.html">İletişim <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12"/></svg></a>
+    </footer>
 </body>
 </html>
