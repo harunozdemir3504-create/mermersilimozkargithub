@@ -4,7 +4,9 @@
     --surface: #1b1c19;
     --text: #faf7f0;
     --muted: #c4c1b9;
-    --gold: #e1bf85;
+    --gold-rgb: 247, 204, 99;
+    --gold: rgb(var(--gold-rgb));
+    --gold-light: #ffdf8b;
     --line: #ffffff24;
     --serif: Georgia, "Times New Roman", serif;
     --width: min(86%, 1240px);
@@ -66,7 +68,7 @@ strong { color: var(--text); }
 .menu a:not(.btn-iletisim)[aria-current] { box-shadow: inset 0 -1px var(--gold); }
 .menu .btn-iletisim {
     color: var(--gold);
-    border: 1px solid #e1bf85a6;
+    border: 1px solid rgba(var(--gold-rgb), .65);
     border-radius: 5px;
     padding: 0 20px;
     gap: 16px;
@@ -101,7 +103,7 @@ strong { color: var(--text); }
     min-height: 40px;
     font-weight: 500;
     color: var(--gold);
-    border-bottom: 1px solid #e1bf857a;
+    border-bottom: 1px solid rgba(var(--gold-rgb), .48);
 }
 .metin-link:hover, .film-metin a:hover { color: var(--text); border-color: currentColor; }
 footer { padding: 34px 0 80px; border-top: 1px solid var(--line); margin-top: var(--space); }
@@ -153,7 +155,7 @@ footer .logo { gap: 12px; }
     transform-origin: center;
 }
 .ara-dalga use:last-child {
-    color: #dca964;
+    color: #e9ae42;
     opacity: .53;
     transform: translateX(-25%) scaleY(.72);
 }
@@ -197,7 +199,7 @@ footer .logo { gap: 12px; }
     background: var(--gold);
     color: #171712;
 }
-.btn-hero:hover, .mermer-btn:hover { background: #f0d5a5; color: #10110f; }
+.btn-hero:hover, .mermer-btn:hover { background: var(--gold-light); color: #10110f; }
 .film-link { gap: 10px; font-weight: 500; min-height: 48px; }
 .film-link svg { stroke-width: 1.2; }
 .slayt {
@@ -282,11 +284,11 @@ html:has(dialog[open]) { overflow: hidden; }
     justify-content: center;
     gap: clamp(32px, 7vw, 104px);
     background: radial-gradient(ellipse at 20% 45%, #383227, transparent 64%), #1b1b18;
-    border: 1px solid #e1bf8533;
+    border: 1px solid rgba(var(--gold-rgb), .2);
     border-radius: 14px;
 }
 .film-metin { grid-column: 2; }
-.film-etiket span { padding-left: 14px; border-left: 1px solid #dfc39080; letter-spacing: .1em; }
+.film-etiket span { padding-left: 14px; border-left: 1px solid rgba(var(--gold-rgb), .5); letter-spacing: .1em; }
 .film-metin h2 { margin-block: 20px; }
 .film-metin em { display: block; }
 #film-aciklama { max-width: 39ch; }
@@ -301,7 +303,7 @@ html:has(dialog[open]) { overflow: hidden; }
     overflow: hidden;
     background: #171613;
     border-radius: 12px;
-    box-shadow: 0 16px 40px #0006, 0 0 0 1px #dfc39059;
+    box-shadow: 0 16px 40px #0006, 0 0 0 1px rgba(var(--gold-rgb), .35);
 }
 .film-oynatici video, .film-kapak {
     display: block;
@@ -332,8 +334,8 @@ html:has(dialog[open]) { overflow: hidden; }
     place-items: center;
     cursor: pointer;
 }
-.film-kontrol button:hover { color: #ffe1a1; border-color: currentColor; }
-.tanitim :focus-visible { outline: 3px solid #ffd977; outline-offset: 3px; }
+.film-kontrol button:hover { color: var(--gold-light); border-color: currentColor; }
+.tanitim :focus-visible { outline: 3px solid var(--gold-light); outline-offset: 3px; }
 .film-kontrol svg { width: 22px; height: 22px; }
 .film-oynat:not(.aktif) .duraklat, .film-oynat.aktif .oynat,
 .film-ses:not(.aktif) .sesli, .film-ses.aktif .sessiz { display: none; }
@@ -341,7 +343,7 @@ html:has(dialog[open]) { overflow: hidden; }
 .film-ilerleme span {
     display: block;
     height: 100%;
-    background: #f1d193;
+    background: var(--gold);
     transform-origin: left;
     transform: scaleX(0);
 }
@@ -479,7 +481,7 @@ html:has(dialog[open]) { overflow: hidden; }
 .cerceve img { width: 100%; max-height: 620px; object-fit: cover; border-radius: 12px; }
 .iletisim-konteynir { margin: 40px 0; align-items: start; }
 .iletisim-kart { padding-block: 26px; align-items: flex-start; }
-.kart-ikon { border-radius: 50%; border: 1px solid #dfc3906b; display: grid; place-items: center; width: 46px; height: 46px; flex: none; }
+.kart-ikon { border-radius: 50%; border: 1px solid rgba(var(--gold-rgb), .42); display: grid; place-items: center; width: 46px; height: 46px; flex: none; }
 .kart-yazi { overflow-wrap: anywhere; }
 .kart-yazi h4 { font: 1.5rem var(--serif); margin-bottom: 9px; }
 .iletisim-whatsapp {
@@ -488,7 +490,7 @@ html:has(dialog[open]) { overflow: hidden; }
     align-content: center;
     justify-items: start;
     padding: clamp(22px, 3.5vw, 48px);
-    border: 1px solid #e1bf8533;
+    border: 1px solid rgba(var(--gold-rgb), .2);
     border-radius: 14px;
     background: radial-gradient(ellipse at top right, #352e23, transparent 74%), var(--surface);
 }
