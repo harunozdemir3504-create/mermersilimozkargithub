@@ -126,72 +126,59 @@ footer .logo { gap: 12px; }
     background: linear-gradient(90deg, #0b0c0bf5, #0b0c0bba 32%, #11120f30 75%, #11120f18),
                 linear-gradient(to top, #090a09a6, transparent 34%);
 }
-/* Mermer damarları gibi birbirini kesen iki ince dalga. */
-.mermer-dalga {
-    --dalga-yukseklik: clamp(98px, 10vw, 166px);
-    position: absolute;
-    inset: auto 0 calc(var(--dalga-yukseklik) * -.3);
+/* Goodkatz, Simple CSS Waves (MIT) — LICENSE-waves.txt */
+.waves {
+    display: block;
     width: 100%;
-    height: var(--dalga-yukseklik);
-    z-index: -1;
-    pointer-events: none;
     overflow: hidden;
-    background: linear-gradient(transparent, var(--bg) 70%);
+    pointer-events: none;
+    user-select: none;
 }
-.mermer-dalga path, .ara-dalga path { vector-effect: non-scaling-stroke; }
-.ara-dalga {
+.waves-hero {
+    position: absolute;
+    z-index: -1;
+    left: 0;
+    top: calc(100% - 45px);
+    height: clamp(80px, 6vw, 104px);
+    background: linear-gradient(transparent, var(--bg) 44px);
+}
+.waves-divider {
     width: var(--width);
     height: var(--space);
     margin-inline: auto;
-    overflow: hidden;
-    pointer-events: none;
-    mask-image: linear-gradient(90deg, transparent, #000 22% 78%, transparent);
+    opacity: .48;
+    -webkit-mask-image: linear-gradient(90deg, transparent, #000 24% 76%, transparent);
+    mask-image: linear-gradient(90deg, transparent, #000 24% 76%, transparent);
 }
-.ara-dalga + .tanitim { margin-top: 0; }
-
-.dalga-ana, .dalga-ince, .ara-dalga use {
-    transform-box: view-box;
-    transform-origin: center;
-    animation: dalga-akisi var(--sure) linear var(--gecikme, -1s) infinite;
+.waves-divider + .tanitim { margin-top: 0; }
+.parallax > use {
+    stroke: var(--gold-light);
+    stroke-opacity: .38;
+    stroke-width: .75;
+    animation: move-forever 22s cubic-bezier(.55,.5,.45,.5) -2s infinite paused;
 }
-.dalga-ana { --sure: 18s; --gecikme: -1s; }
-.dalga-ince { --sure: 27s; --gecikme: -4s; }
-.ara-dalga use {
-    --mesafe: -50%;
-    --sure: 9s;
-    color: var(--gold);
-    opacity: .76;
+.parallax > use:nth-child(2) { animation-duration: 29s; animation-delay: -12s; }
+.parallax > use:nth-child(3) { animation-duration: 18s; animation-delay: -13s; }
+.parallax > use:nth-child(4) { animation-duration: 36s; animation-delay: -8s; }
+.parallax > use:last-child { stroke-opacity: .72; }
+@media (prefers-reduced-motion: no-preference) {
+    .waves.is-visible .parallax > use { animation-play-state: running; }
 }
-.ara-dalga use:last-child {
-    --genlik: .72;
-    --sure: 14s;
-    color: #e9ae42;
-    opacity: .53;
+/* One full repeat of the source curve spans 176 SVG units. */
+@keyframes move-forever {
+    from { transform: translate3d(-88px, 0, 0); }
+    to { transform: translate3d(88px, 0, 0); }
 }
-.ozkar-silim-container { --gecikme: -3s; }
-.tehlike-bilgi-container { --gecikme: -6s; }
-.mermer-rehberi { --gecikme: -9s; }
-@keyframes dalga-akisi {
-    from { transform: translateX(0) scaleY(var(--genlik, 1)); }
-    to { transform: translateX(var(--mesafe, -100%)) scaleY(var(--genlik, 1)); }
-}
-@media (max-width: 920px) {
-    .dalga-ana { --sure: 9s; }
-    .dalga-ince { --sure: 14s; }
-    .ara-dalga use { --sure: 5s; }
-    .ara-dalga use:last-child { --sure: 8s; }
-}
-@media (prefers-reduced-motion: reduce) {
-    .mermer-dalga g, .ara-dalga use {
-        animation: dalga-isigi 12s linear var(--gecikme, -1s) infinite;
-        mask-image: linear-gradient(90deg, #000, #0005, #000, #0005, #000);
-        mask-size: 200% 100%;
+@media (max-width: 768px) {
+    .waves-hero {
+        height: clamp(54px, 13vw, 72px);
+        top: calc(100% - 30px);
+        background: linear-gradient(transparent, var(--bg) 29px);
     }
-    .ara-dalga use:last-child { transform: translateX(-25%) scaleY(.72); }
-    @keyframes dalga-isigi {
-        from { mask-position: 0% 0; }
-        to { mask-position: 100% 0; }
-    }
+    .parallax > use:nth-child(1) { animation-duration: 13s; }
+    .parallax > use:nth-child(2) { animation-duration: 17s; }
+    .parallax > use:nth-child(3) { animation-duration: 11s; }
+    .parallax > use:nth-child(4) { animation-duration: 22s; }
 }
 .hero-yazi { width: var(--width); margin: auto; padding: 62px 0 76px; }
 .hero .ust-etiket { margin-bottom: 22px; }
@@ -437,7 +424,7 @@ html:has(dialog[open]) { overflow: hidden; }
 /* Hizmetler ve bakım rehberi */
 .ozkar-silim-container, .tehlike-bilgi-container, .mermer-rehberi { position: relative; padding-top: var(--space); }
 /* Çizgileri bölümler arasındaki mevcut boşluğa ortala. */
-:is(.ozkar-silim-container, .tehlike-bilgi-container, .mermer-rehberi) > .ara-dalga {
+:is(.ozkar-silim-container, .tehlike-bilgi-container, .mermer-rehberi) > .waves-divider {
     position: absolute;
     inset: 0 0 auto;
     width: 100%;
@@ -556,11 +543,6 @@ html:has(dialog[open]) { overflow: hidden; }
     .menu .btn-iletisim { padding: 0 10px; gap: 5px; }
     .menu .btn-iletisim svg { width: 14px; }
     .hero { min-height: clamp(480px, 65svh, 590px); }
-    .mermer-dalga {
-        --dalga-yukseklik: 76px;
-        bottom: -42px;
-        background: linear-gradient(transparent, var(--bg) 44%);
-    }
     .hero-yazi { padding-block: 58px 102px; }
     .hero h1 { font-size: clamp(2.5rem, 12.3vw, 4.6rem); }
     .hero p { max-width: 39ch; font-size: 1rem; margin: 22px 0 26px; }

@@ -53,6 +53,16 @@
         });
     }
 
+    const waves = document.querySelectorAll('.waves');
+    if (waves.length && 'IntersectionObserver' in window) {
+        const waveObserver = new IntersectionObserver(entries => {
+            for (const entry of entries) {
+                entry.target.classList.toggle('is-visible', entry.isIntersecting);
+            }
+        });
+        waves.forEach(wave => waveObserver.observe(wave));
+    }
+
     // Kapak ve oynatıcı kodunu da yalnızca film yaklaşınca iste.
     const filmContent = document.getElementById('film-icerik');
     if (filmContent) {
