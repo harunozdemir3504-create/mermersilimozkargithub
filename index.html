@@ -8,9 +8,8 @@
     <meta name="description" content="Mermer, traverten ve granit yüzeyleriniz için profesyonel silim, parlatma ve bakım hizmetleri. Özkar Mermer ile zeminlerinizi ilk günkü parlaklığına kavuşturun.">
     <meta name="keywords" content="izmir mermer silim, mermer parlatma izmir, mermer temizleme, özkar mermer, mermer restorasyon">
     <link rel="preload" as="image" href="media/mermer-zemin.webp" type="image/webp" fetchpriority="high">
-    <link rel="stylesheet" href="style.css?v=83f3ab1d6c55">
-    <script src="site.js?v=2d0823731917" defer></script>
-    <script src="tanitim.js?v=3ba36c839120" defer></script>
+    <link rel="stylesheet" href="style.css?v=3fea9dc322fa">
+    <script src="site.js?v=bed0aecd9384" defer></script>
 </head>
 <body>
     <nav class="navbar" aria-label="Ana menü">
@@ -200,8 +199,11 @@
                 <source data-src="media/ozkar-mermer.mp4" type="video/mp4">
                 <source data-src="media/ozkar-mermer.webm" type='video/webm; codecs="vp9, opus"'>
             </video>
-            <img class="film-kapak" loading="lazy" decoding="async" fetchpriority="low"
-                 src="media/ozkar-mermer.webp" width="478" height="850" alt="">
+            <template id="film-icerik">
+                <img class="film-kapak" decoding="async"
+                     src="media/ozkar-mermer.webp" width="478" height="850" alt="">
+                <script src="tanitim.js?v=6b546b536e88"></script>
+            </template>
             <div class="film-kontrol" hidden>
                 <button type="button" class="film-oynat" aria-controls="film" aria-label="Oynat">
                     <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor">

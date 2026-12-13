@@ -337,9 +337,10 @@ html:has(dialog[open]) { overflow: hidden; }
     display: flex;
     align-items: center;
     gap: 10px;
-    background: linear-gradient(transparent, #0009);
+    background: linear-gradient(transparent, #080907bf);
 }
 .film-kontrol button {
+    flex: none;
     color: #fff;
     background: #111b;
     border: 1px solid #ffffff6b;
@@ -350,12 +351,18 @@ html:has(dialog[open]) { overflow: hidden; }
     place-items: center;
     cursor: pointer;
 }
-.film-kontrol button:hover { color: var(--gold-light); border-color: currentColor; }
+.film-kontrol .film-oynat {
+    background: var(--gold);
+    border-color: transparent;
+    color: var(--bg);
+}
+.film-oynat:hover { background: var(--gold-light); }
+.film-ses:hover, .film-ses.aktif { color: var(--gold-light); border-color: currentColor; }
 .tanitim :focus-visible { outline: 3px solid var(--gold-light); outline-offset: 3px; }
 .film-kontrol svg { width: 22px; height: 22px; }
 .film-oynat:not(.aktif) .duraklat, .film-oynat.aktif .oynat,
 .film-ses:not(.aktif) .sesli, .film-ses.aktif .sessiz { display: none; }
-.film-ilerleme { flex: 1; height: 3px; background: #ffffff52; }
+.film-ilerleme { flex: 1; height: 3px; border-radius: 3px; overflow: hidden; background: #ffffff52; }
 .film-ilerleme span {
     display: block;
     height: 100%;

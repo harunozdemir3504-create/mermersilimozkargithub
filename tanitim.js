@@ -7,7 +7,7 @@
     const sound = player.querySelector('.film-ses');
     const progress = player.querySelector('.film-ilerleme span');
     const fallback = player.querySelector('.film-yedek');
-    const sources = video.querySelectorAll('source');
+    const sources = video.querySelectorAll('source[data-src]');
     const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
 
     let loaded = false;
@@ -43,7 +43,8 @@
     function syncPlayback() {
         if (!visible || document.hidden) {
             video.pause();
-        } else if (!manualPause && !video.ended && !reducedMotion.matches) {
+        } else if (video.paused && !manualPause && !video.ended && !reducedMotion.matches) {
+            video.muted = true;
             startFilm();
         }
     }
@@ -81,11 +82,8 @@
     // Eski tarayıcılarda film yalnızca oynat düğmesiyle yüklenir.
     if (!('IntersectionObserver' in window)) return;
 
-    const nearby = new IntersectionObserver(([entry]) => {
-        if (!entry.isIntersecting) return;
-        nearby.disconnect();
-        loadFilm();
-    }, { rootMargin: '160px 0px' });
+    // site.js bu dosyayı yalnızca oynatıcıya yaklaşınca etkinleştirir.
+    if (!reducedMotion.matches && !document.hidden) loadFilm();
 
     const playback = new IntersectionObserver(entries => {
         const entry = entries[entries.length - 1];
@@ -94,7 +92,10 @@
         syncPlayback();
     }, { threshold: [0, 0.5] });
 
-    nearby.observe(video);
     playback.observe(video);
     document.addEventListener('visibilitychange', syncPlayback);
+    reducedMotion.addEventListener?.('change', () => {
+        if (reducedMotion.matches) video.pause();
+        else syncPlayback();
+    });
 })();

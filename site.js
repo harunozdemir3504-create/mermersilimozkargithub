@@ -53,6 +53,22 @@
         });
     }
 
+    // Kapak ve oynatıcı kodunu da yalnızca film yaklaşınca iste.
+    const filmContent = document.getElementById('film-icerik');
+    if (filmContent) {
+        const mount = () => filmContent.replaceWith(document.importNode(filmContent.content, true));
+        if ('IntersectionObserver' in window) {
+            const nearby = new IntersectionObserver(entries => {
+                if (!entries[entries.length - 1].isIntersecting) return;
+                nearby.disconnect();
+                mount();
+            }, { rootMargin: '200px 0px' });
+            nearby.observe(document.getElementById('film'));
+        } else {
+            mount();
+        }
+    }
+
     const modal = document.querySelector('#resimModal');
     if (modal) {
         const large = modal.querySelector('img');
