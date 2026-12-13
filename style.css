@@ -182,8 +182,11 @@ footer .logo { gap: 12px; }
 }
 .hero-yazi { width: var(--width); margin: auto; padding: 62px 0 76px; }
 .hero .ust-etiket { margin-bottom: 22px; }
-.hero h1 { font-size: clamp(4.3rem, 6.6vw, 6.5rem); line-height: .98; letter-spacing: -.045em; }
-.hero h1 em { display: block; }
+.hero h1 {
+    font: 650 clamp(4rem, 6.2vw, 6.1rem)/1.04 system-ui, "Segoe UI", sans-serif;
+    letter-spacing: -.055em;
+}
+.hero h1 em { display: block; font-weight: 500; font-style: normal; }
 .hero p { margin: 24px 0 30px; color: #f4f1eb; font-size: clamp(1rem, 1.25vw, 1.18rem); max-width: min(46ch, 55%); text-wrap: pretty; }
 .hero-butonlar, .film-link, .slayt { display: flex; align-items: center; gap: 30px; }
 .btn-hero, .mermer-btn {
@@ -539,7 +542,7 @@ html:has(dialog[open]) { overflow: hidden; }
         background: linear-gradient(transparent, var(--bg) 52%);
     }
     .hero-yazi { padding-block: 58px 102px; }
-    .hero h1 { font-size: clamp(3rem, 12.6vw, 4.6rem); }
+    .hero h1 { font-size: clamp(2.5rem, 12.3vw, 4.6rem); }
     .hero p { max-width: 39ch; font-size: 1rem; margin: 22px 0 26px; }
     .hero::before { background: linear-gradient(90deg, #0b0c0bcb, #0b0c0b60), linear-gradient(to top, #10100fab, #10100f30); }
     .hero .ust-etiket, .ust-etiket, .film-etiket { font-size: .66rem; gap: 10px; margin-bottom: 14px; }
