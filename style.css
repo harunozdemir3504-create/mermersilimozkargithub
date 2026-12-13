@@ -148,61 +148,50 @@ footer .logo { gap: 12px; }
     mask-image: linear-gradient(90deg, transparent, #000 22% 78%, transparent);
 }
 .ara-dalga + .tanitim { margin-top: 0; }
-.ara-dalga use {
-    color: var(--gold);
-    opacity: .76;
+
+.dalga-ana, .dalga-ince, .ara-dalga use {
     transform-box: view-box;
     transform-origin: center;
+    animation: dalga-akisi var(--sure) linear var(--gecikme, -1s) infinite;
 }
-.ara-dalga use:last-child {
-    color: #e9ae42;
-    opacity: .53;
-    transform: translateX(-25%) scaleY(.72);
+.dalga-ana { --sure: 18s; --gecikme: -1s; }
+.dalga-ince { --sure: 27s; --gecikme: -4s; }
+.ara-dalga use {
+    --mesafe: -50%;
+    --sure: 9s;
+    color: var(--gold);
+    opacity: .76;
 }
-.dalga-ana { animation: dalga-akisi 11s ease-in-out -3s infinite alternate; }
-.dalga-ince { animation: dalga-akisi 15s ease-in-out -5s infinite alternate-reverse; }
-.ara-dalga use { animation: damar-akisi 8s linear var(--gecikme, -1s) infinite; }
 .ara-dalga use:last-child {
     --genlik: .72;
-    animation-duration: 11s;
-    animation-direction: reverse;
+    --sure: 14s;
+    color: #e9ae42;
+    opacity: .53;
 }
 .ozkar-silim-container { --gecikme: -3s; }
 .tehlike-bilgi-container { --gecikme: -6s; }
 .mermer-rehberi { --gecikme: -9s; }
-@keyframes damar-akisi {
-    from { transform: translateX(0) scaleY(var(--genlik, 1)); }
-    to { transform: translateX(-50%) scaleY(var(--genlik, 1)); }
-}
 @keyframes dalga-akisi {
-    from { transform: translate(calc(-1 * var(--akim, 9%)), 4%); }
-    to { transform: translate(var(--akim, 9%), -4%); }
+    from { transform: translateX(0) scaleY(var(--genlik, 1)); }
+    to { transform: translateX(var(--mesafe, -100%)) scaleY(var(--genlik, 1)); }
 }
-@media (max-width: 920px), (pointer: coarse) {
-    .mermer-dalga { --akim: 14%; }
-    .dalga-ana { animation-duration: 4.8s; animation-delay: -1.6s; }
-    .dalga-ince { animation-duration: 6.4s; animation-delay: -3s; }
-    .ara-dalga use { animation-duration: 5s; }
-    .ara-dalga use:last-child { animation-duration: 7s; }
+@media (max-width: 920px) {
+    .dalga-ana { --sure: 9s; }
+    .dalga-ince { --sure: 14s; }
+    .ara-dalga use { --sure: 5s; }
+    .ara-dalga use:last-child { --sure: 8s; }
 }
-.dalga-dugme {
-    position: absolute;
-    top: 24px;
-    right: 7%;
-    width: 44px;
-    height: 44px;
-    border: 1px solid currentColor;
-    border-radius: 50%;
-    display: grid;
-    place-items: center;
-    color: var(--gold);
-    background: #111c;
-}
-.dalga-dugme .dalga-duraklat, .dalga-aktif .dalga-oynat { display: none; }
-.dalga-aktif .dalga-duraklat { display: block; }
 @media (prefers-reduced-motion: reduce) {
-    :root:not(.dalga-aktif) .mermer-dalga g,
-    :root:not(.dalga-aktif) .ara-dalga use { animation: none; }
+    .mermer-dalga g, .ara-dalga use {
+        animation: dalga-isigi 12s linear var(--gecikme, -1s) infinite;
+        mask-image: linear-gradient(90deg, #000, #0005, #000, #0005, #000);
+        mask-size: 200% 100%;
+    }
+    .ara-dalga use:last-child { transform: translateX(-25%) scaleY(.72); }
+    @keyframes dalga-isigi {
+        from { mask-position: 0% 0; }
+        to { mask-position: 100% 0; }
+    }
 }
 .hero-yazi { width: var(--width); margin: auto; padding: 62px 0 76px; }
 .hero .ust-etiket { margin-bottom: 22px; }
@@ -562,8 +551,8 @@ html:has(dialog[open]) { overflow: hidden; }
     .hero { min-height: clamp(480px, 65svh, 590px); }
     .mermer-dalga {
         --dalga-yukseklik: 76px;
-        bottom: -36px;
-        background: linear-gradient(transparent, var(--bg) 52%);
+        bottom: -42px;
+        background: linear-gradient(transparent, var(--bg) 44%);
     }
     .hero-yazi { padding-block: 58px 102px; }
     .hero h1 { font-size: clamp(2.5rem, 12.3vw, 4.6rem); }
@@ -575,7 +564,6 @@ html:has(dialog[open]) { overflow: hidden; }
     .btn-hero { min-height: 48px; padding: 0 16px; }
     .film-link svg { width: 25px; }
     .slayt { left: 20px; right: auto; bottom: 22px; gap: 9px; }
-    .dalga-dugme { top: auto; right: 20px; bottom: 22px; }
     .slayt-cizgi { width: 36px; }
     .slayt button:first-of-type { margin-left: 5px; }
     .baslik-alani { align-items: flex-start; flex-direction: column; gap: 10px; margin-bottom: 24px; }

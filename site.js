@@ -34,22 +34,6 @@
         showRegion();
     }
 
-    const waveButton = document.querySelector('.dalga-dugme');
-    if (waveButton) {
-        const reduced = window.matchMedia('(prefers-reduced-motion: reduce)');
-        function setWaves(enabled) {
-            document.documentElement.classList.toggle('dalga-aktif', enabled);
-            waveButton.setAttribute('aria-label', enabled ? 'Dalga animasyonunu duraklat' : 'Dalga animasyonunu oynat');
-        }
-        function syncMotion() {
-            waveButton.hidden = !reduced.matches;
-            setWaves(false);
-        }
-        syncMotion();
-        reduced.addEventListener?.('change', syncMotion);
-        waveButton.addEventListener('click', () => setWaves(!document.documentElement.classList.contains('dalga-aktif')));
-    }
-
     const hero = document.querySelector('.hero');
     if (hero) {
         const photos = ['media/mermer-zemin.webp', 'after2.jpeg', 'Medya (3).jpg'];
