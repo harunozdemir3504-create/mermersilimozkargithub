@@ -159,26 +159,50 @@ footer .logo { gap: 12px; }
     opacity: .53;
     transform: translateX(-25%) scaleY(.72);
 }
-@media (prefers-reduced-motion: no-preference) {
-    .dalga-ana { animation: dalga-akisi 11s ease-in-out -3s infinite alternate; }
-    .dalga-ince { animation: dalga-akisi 15s ease-in-out -5s infinite alternate-reverse; }
-    .ara-dalga use { animation: damar-akisi 8s linear var(--gecikme, -1s) infinite; }
-    .ara-dalga use:last-child {
-        --genlik: .72;
-        animation-duration: 11s;
-        animation-direction: reverse;
-    }
-    .ozkar-silim-container { --gecikme: -3s; }
-    .tehlike-bilgi-container { --gecikme: -6s; }
-    .mermer-rehberi { --gecikme: -9s; }
-    @keyframes damar-akisi {
-        from { transform: translateX(0) scaleY(var(--genlik, 1)); }
-        to { transform: translateX(-50%) scaleY(var(--genlik, 1)); }
-    }
-    @keyframes dalga-akisi {
-        from { transform: translate(-9%, 4%); }
-        to { transform: translate(9%, -4%); }
-    }
+.dalga-ana { animation: dalga-akisi 11s ease-in-out -3s infinite alternate; }
+.dalga-ince { animation: dalga-akisi 15s ease-in-out -5s infinite alternate-reverse; }
+.ara-dalga use { animation: damar-akisi 8s linear var(--gecikme, -1s) infinite; }
+.ara-dalga use:last-child {
+    --genlik: .72;
+    animation-duration: 11s;
+    animation-direction: reverse;
+}
+.ozkar-silim-container { --gecikme: -3s; }
+.tehlike-bilgi-container { --gecikme: -6s; }
+.mermer-rehberi { --gecikme: -9s; }
+@keyframes damar-akisi {
+    from { transform: translateX(0) scaleY(var(--genlik, 1)); }
+    to { transform: translateX(-50%) scaleY(var(--genlik, 1)); }
+}
+@keyframes dalga-akisi {
+    from { transform: translate(calc(-1 * var(--akim, 9%)), 4%); }
+    to { transform: translate(var(--akim, 9%), -4%); }
+}
+@media (max-width: 920px), (pointer: coarse) {
+    .mermer-dalga { --akim: 14%; }
+    .dalga-ana { animation-duration: 4.8s; animation-delay: -1.6s; }
+    .dalga-ince { animation-duration: 6.4s; animation-delay: -3s; }
+    .ara-dalga use { animation-duration: 5s; }
+    .ara-dalga use:last-child { animation-duration: 7s; }
+}
+.dalga-dugme {
+    position: absolute;
+    top: 24px;
+    right: 7%;
+    width: 44px;
+    height: 44px;
+    border: 1px solid currentColor;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    color: var(--gold);
+    background: #111c;
+}
+.dalga-dugme .dalga-duraklat, .dalga-aktif .dalga-oynat { display: none; }
+.dalga-aktif .dalga-duraklat { display: block; }
+@media (prefers-reduced-motion: reduce) {
+    :root:not(.dalga-aktif) .mermer-dalga g,
+    :root:not(.dalga-aktif) .ara-dalga use { animation: none; }
 }
 .hero-yazi { width: var(--width); margin: auto; padding: 62px 0 76px; }
 .hero .ust-etiket { margin-bottom: 22px; }
@@ -551,6 +575,7 @@ html:has(dialog[open]) { overflow: hidden; }
     .btn-hero { min-height: 48px; padding: 0 16px; }
     .film-link svg { width: 25px; }
     .slayt { left: 20px; right: auto; bottom: 22px; gap: 9px; }
+    .dalga-dugme { top: auto; right: 20px; bottom: 22px; }
     .slayt-cizgi { width: 36px; }
     .slayt button:first-of-type { margin-left: 5px; }
     .baslik-alani { align-items: flex-start; flex-direction: column; gap: 10px; margin-bottom: 24px; }
